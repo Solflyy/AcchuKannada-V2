@@ -317,7 +317,7 @@
       "id": "acchu_kannada",
       "name": "ಅಚ್ಚು ಕನ್ನಡ (COMING SOON)",
       "fonts": [
-        { "label": "Acchu Font 1", "value": "Acchu1", "file": "Acchu1.ttf", "isPremium": true },
+        { "label": "NammaSignboard", "value": "NammaSignboard", "file": "NammaSignboardBrush-Regular.ttf", "isPremium": true },
         { "label": "Karavali Font 1", "value": "Karavali1", "file": "Karavali1.ttf", "isPremium": true },
         { "label": "Malenaadu Font 1", "value": "Malenaadu1", "file": "Malenaadu1.ttf", "isPremium": true },
         { "label": "Samudra Font 1", "value": "Samudra1", "file": "Samudra1.ttf", "isPremium": true },
