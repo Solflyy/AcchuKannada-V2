@@ -1,237 +1,2612 @@
 {
+  "version": "2027.1",
   "specialDays": [
-    { "id": "sankranti", "date": "01-14", "label": "ಮಕರ ಸಂಕ್ರಾಂತಿ" },
-    { "id": "republic_day", "date": "01-26", "label": "ಗಣರಾಜ್ಯೋತ್ಸವ" },
-    { "id": "ugadi", "date": "03-18", "label": "ಉಗಾದಿ" },
-    { "id": "mahavir_jayanti", "date": "03-31", "label": "ಮಹಾವೀರ ಜಯಂತಿ" },
-    { "id": "good_friday", "date": "04-03", "label": "ಗುಡ್ ಫ್ರೈಡೇ" },
-    { "id": "ambedkar_jayanti", "date": "04-13", "label": "ಡಾ. ಬಿ.ಆರ್. ಅಂಬೇಡ್ಕರ್ ಜಯಂತಿ" },
-    { "id": "basava_jayanti", "date": "04-19", "label": "ಬಸವ ಜಯಂತಿ" },
-    { "id": "bakrid", "date": "05-28", "label": "ಬಕ್ರೀದ್" },
-    { "id": "moharram", "date": "06-26", "label": "ಮೊಹರಂ" },
-    { "id": "independence_day", "date": "08-15", "label": "ಸ್ವಾತಂತ್ರ್ಯ ದಿನ" },
-    { "id": "varamahalaxmi", "date": "08-20", "label": "ವರಮಹಾಲಕ್ಷ್ಮಿ ವ್ರತ" },
-    { "id": "eid_e_milad", "date": "08-26", "label": "ಈದ್ ಮಿಲಾದ್" },
-    { "id": "ganesh_chaturthi", "date": "09-13", "label": "ಗಣೇಶ ಚತುರ್ಥಿ" },
-    { "id": "gandhi_jayanti", "date": "10-02", "label": "ಗಾಂಧಿ ಜಯಂತಿ" },
-    { "id": "ayudha_pooja", "date": "10-19", "label": "ಆಯುಧ ಪೂಜೆ" },
-    { "id": "vijayadashami", "date": "10-20", "label": "ವಿಜಯದಶಮಿ" },
-    { "id": "kannada_rajyotsava", "date": "11-01", "label": "ಕನ್ನಡ ರಾಜ್ಯೋತ್ಸವ" },
-    { "id": "deepavali", "date": "11-10", "label": "ದೀಪಾವಳಿ" },
-    { "id": "kanakadasa_jayanti", "date": "11-27", "label": "ಕನಕದಾಸ ಜಯಂತಿ" },
-    { "id": "christmas", "date": "12-25", "label": "ಕ್ರಿಸ್ಮಸ್" },
-    { "id": "rcb", "date": "04-27", "label": "RCB vs DC" },
-    { "id": "rcb", "date": "04-30", "label": "RCB vs GT" },
-    { "id": "rcb", "date": "05-07", "label": "RCB vs LSG" },
-    { "id": "rcb", "date": "05-10", "label": "RCB vs MI" },
-    { "id": "rcb", "date": "05-13", "label": "RCB vs KKR" },
-    { "id": "rcb", "date": "05-17", "label": "RCB vs PBKS" },
-    { "id": "rcb", "date": "05-22", "label": "RCB vs SRH" },
-    { "id": "yoga_day", "date": "06-21", "label": "ವಿಶ್ವ ಯೋಗ ದಿನ" },
-    { "id": "womens_t20_india", "date": "06-21", "label": "IND vs SA (Women's T20)" },
-    { "id": "womens_t20_india", "date": "06-25", "label": "BAN vs IND (Women's T20)" },
-    { "id": "womens_t20_india", "date": "06-28", "label": "AUS vs IND (Women's T20)" }
+    {
+      "id": "vaikuntha_ekadashi",
+      "date": "2026-12-20",
+      "label": "ವೈಕುಂಠ ಏಕಾದಶಿ · ಗೀತಾ ಜಯಂತಿ"
+    },
+    {
+      "id": "datta_jayanti",
+      "date": "2026-12-23",
+      "label": "ಶ್ರೀ ದತ್ತ ಜಯಂತಿ"
+    },
+    {
+      "id": "new_year",
+      "date": "01-01",
+      "label": "ಹೊಸ ವರ್ಷ"
+    },
+    {
+      "id": "kambara_jayanti",
+      "date": "01-02",
+      "label": "ಚಂದ್ರಶೇಖರ ಕಂಬಾರ ಜಯಂತಿ"
+    },
+    {
+      "id": "bm_shri_jayanti",
+      "date": "01-03",
+      "label": "ಬಿ.ಎಂ. ಶ್ರೀಕಂಠಯ್ಯ ಜಯಂತಿ"
+    },
+    {
+      "id": "vivekananda_youth_day",
+      "date": "01-12",
+      "label": "ಸ್ವಾಮಿ ವಿವೇಕಾನಂದ ಜಯಂತಿ · ಯುವ ದಿನ"
+    },
+    {
+      "id": "pattadakal_utsav",
+      "date": "01-14",
+      "label": "ಪಟ್ಟದಕಲ್ಲು ಉತ್ಸವ · ಭೋಗಿ"
+    },
+    {
+      "id": "sankranti",
+      "date": "2027-01-15",
+      "label": "ಮಕರ ಸಂಕ್ರಾಂತಿ"
+    },
+    {
+      "id": "subhas_bose_jayanti",
+      "date": "01-23",
+      "label": "ನೇತಾಜಿ ಜಯಂತಿ"
+    },
+    {
+      "id": "republic_day",
+      "date": "01-26",
+      "label": "ಗಣರಾಜ್ಯೋತ್ಸವ"
+    },
+    {
+      "id": "ks_narasimha_jayanti",
+      "date": "01-26",
+      "label": "ಕೆ.ಎಸ್. ನರಸಿಂಹಸ್ವಾಮಿ ಜಯಂತಿ"
+    },
+    {
+      "id": "bendre_jayanti",
+      "date": "01-31",
+      "label": "ದ.ರಾ. ಬೇಂದ್ರೆ ಜಯಂತಿ"
+    },
+    {
+      "id": "siddalingaiah_jayanti",
+      "date": "02-03",
+      "label": "ಡಾ. ಸಿದ್ದಲಿಂಗಯ್ಯ ಜಯಂತಿ"
+    },
+    {
+      "id": "nissar_ahmed_jayanti",
+      "date": "02-05",
+      "label": "ಕೆ.ಎಸ್. ನಿಸಾರ್ ಅಹಮದ್ ಜಯಂತಿ"
+    },
+    {
+      "id": "purandara_aradhana",
+      "date": "2027-02-06",
+      "label": "ಪುರಂದರದಾಸ ಆರಾಧನೆ"
+    },
+    {
+      "id": "shivarudrappa_jayanti",
+      "date": "02-07",
+      "label": "ಜಿ.ಎಸ್. ಶಿವರುದ್ರಪ್ಪ ಜಯಂತಿ"
+    },
+    {
+      "id": "vaidehi_jayanti",
+      "date": "02-12",
+      "label": "ಲೇಖಕಿ ವೈದೇಹಿ ಜಯಂತಿ"
+    },
+    {
+      "id": "ratha_saptami",
+      "date": "2027-02-13",
+      "label": "ರಥ ಸಪ್ತಮಿ"
+    },
+    {
+      "id": "valentines",
+      "date": "02-14",
+      "label": "ಪ್ರೇಮಿಗಳ ದಿನ"
+    },
+    {
+      "id": "madhva_navami",
+      "date": "2027-02-15",
+      "label": "ಮಧ್ವ ನವಮಿ"
+    },
+    {
+      "id": "adiga_jayanti",
+      "date": "02-18",
+      "label": "ಗೋಪಾಲಕೃಷ್ಣ ಅಡಿಗ ಜಯಂತಿ"
+    },
+    {
+      "id": "sarvajna_jayanti",
+      "date": "02-20",
+      "label": "ಕವಿ ಸರ್ವಜ್ಞ ಜಯಂತಿ"
+    },
+    {
+      "id": "mother_language_day",
+      "date": "02-21",
+      "label": "ವಿಶ್ವ ಮಾತೃಭಾಷಾ ದಿನ"
+    },
+    {
+      "id": "science_day",
+      "date": "02-28",
+      "label": "ರಾಷ್ಟ್ರೀಯ ವಿಜ್ಞಾನ ದಿನ"
+    },
+    {
+      "id": "shivaratri",
+      "date": "2027-03-06",
+      "label": "ಮಹಾ ಶಿವರಾತ್ರಿ"
+    },
+    {
+      "id": "shishunala_sharif_jayanti",
+      "date": "03-07",
+      "label": "ಸಂತ ಶಿಶುನಾಳ ಶರೀಫ ಜಯಂತಿ"
+    },
+    {
+      "id": "womens_day",
+      "date": "03-08",
+      "label": "ಮಹಿಳಾ ದಿನಾಚರಣೆ"
+    },
+    {
+      "id": "lankesh_jayanti",
+      "date": "03-08",
+      "label": "ಪಿ. ಲಂಕೇಶ್ ಜಯಂತಿ"
+    },
+    {
+      "id": "ramzan_eid",
+      "date": "2027-03-10",
+      "label": "ರಂಜಾನ್ · ಈದ್-ಉಲ್-ಫಿತರ್"
+    },
+    {
+      "id": "dvg_jayanti",
+      "date": "03-17",
+      "label": "ಡಿ.ವಿ. ಗುಂಡಪ್ಪ (ಡಿವಿಜಿ) ಜಯಂತಿ"
+    },
+    {
+      "id": "puthina_jayanti",
+      "date": "03-17",
+      "label": "ಪು.ತಿ. ನರಸಿಂಹಾಚಾರ್ ಜಯಂತಿ"
+    },
+    {
+      "id": "puneeth_jayanti",
+      "date": "03-17",
+      "label": "ಪುನೀತ್ ರಾಜ್‌ಕುಮಾರ್ ಜಯಂತಿ"
+    },
+    {
+      "id": "holi",
+      "date": "2027-03-22",
+      "label": "ಹೋಳಿ ಹಬ್ಬ"
+    },
+    {
+      "id": "govinda_pai_jayanti",
+      "date": "03-23",
+      "label": "ಎಂ. ಗೋವಿಂದ ಪೈ ಜಯಂತಿ"
+    },
+    {
+      "id": "good_friday",
+      "date": "2027-03-26",
+      "label": "ಗುಡ್ ಫ್ರೈಡೇ"
+    },
+    {
+      "id": "easter",
+      "date": "2027-03-28",
+      "label": "ಈಸ್ಟರ್ ಹಬ್ಬ"
+    },
+    {
+      "id": "ugadi",
+      "date": "2027-04-07",
+      "label": "ಯುಗಾದಿ ಹಬ್ಬ"
+    },
+    {
+      "id": "ambedkar_jayanti",
+      "date": "04-14",
+      "label": "ಡಾ. ಬಿ.ಆರ್. ಅಂಬೇಡ್ಕರ್ ಜಯಂತಿ"
+    },
+    {
+      "id": "rama_navami",
+      "date": "2027-04-15",
+      "label": "ಶ್ರೀ ರಾಮ ನವಮಿ"
+    },
+    {
+      "id": "mahavir_jayanti",
+      "date": "2027-04-19",
+      "label": "ಮಹಾವೀರ ಜಯಂತಿ"
+    },
+    {
+      "id": "bengaluru_karaga",
+      "date": "2027-04-20",
+      "label": "ಬೆಂಗಳೂರು ಕರಗ · ಹನುಮ ಜಯಂತಿ"
+    },
+    {
+      "id": "akkamahadevi_jayanti",
+      "date": "2027-04-20",
+      "label": "ಅಕ್ಕಮಹಾದೇವಿ ಜಯಂತಿ"
+    },
+    {
+      "id": "earth_day",
+      "date": "04-22",
+      "label": "ವಿಶ್ವ ಭೂಮಿ ದಿನ"
+    },
+    {
+      "id": "rajkumar_jayanti",
+      "date": "04-24",
+      "label": "ಡಾ. ರಾಜ್‌ಕುಮಾರ್ ಜಯಂತಿ"
+    },
+    {
+      "id": "labour_day",
+      "date": "05-01",
+      "label": "ಕಾರ್ಮಿಕ ದಿನ"
+    },
+    {
+      "id": "kasapa_day",
+      "date": "05-05",
+      "label": "ಕನ್ನಡ ಸಾಹಿತ್ಯ ಪರಿಷತ್ ದಿನ"
+    },
+    {
+      "id": "basava_jayanti",
+      "date": "2027-05-09",
+      "label": "ಬಸವ ಜಯಂತಿ"
+    },
+    {
+      "id": "akshaya_tritiya",
+      "date": "2027-05-09",
+      "label": "ಅಕ್ಷಯ ತೃತೀಯ"
+    },
+    {
+      "id": "mothers_day",
+      "date": "2027-05-09",
+      "label": "ಅಮ್ಮಂದಿರ ದಿನ"
+    },
+    {
+      "id": "shankara_ramanuja_jayanti",
+      "date": "2027-05-10",
+      "label": "ಶಂಕರ · ರಾಮಾನುಜ ಜಯಂತಿ"
+    },
+    {
+      "id": "bakrid",
+      "date": "2027-05-17",
+      "label": "ಬಕ್ರೀದ್ · ಈದ್-ಉಲ್-ಅಧಾ"
+    },
+    {
+      "id": "karnad_jayanti",
+      "date": "05-19",
+      "label": "ಗಿರೀಶ್ ಕಾರ್ನಾಡ್ ಜಯಂತಿ"
+    },
+    {
+      "id": "buddha_purnima",
+      "date": "2027-05-20",
+      "label": "ಬುದ್ಧ ಪೂರ್ಣಿಮೆ"
+    },
+    {
+      "id": "nalwadi_jayanti",
+      "date": "06-04",
+      "label": "ನಾಲ್ವಡಿ ಕೃಷ್ಣರಾಜ ಒಡೆಯರ್ ಜಯಂತಿ"
+    },
+    {
+      "id": "environment_day",
+      "date": "06-05",
+      "label": "ವಿಶ್ವ ಪರಿಸರ ದಿನ"
+    },
+    {
+      "id": "masti_jayanti",
+      "date": "06-06",
+      "label": "ಮಾಸ್ತಿ ವೆಂಕಟೇಶ ಅಯ್ಯಂಗಾರ್ ಜಯಂತಿ"
+    },
+    {
+      "id": "muharram",
+      "date": "2027-06-16",
+      "label": "ಮೊಹರಂ"
+    },
+    {
+      "id": "fathers_day",
+      "date": "2027-06-20",
+      "label": "ಅಪ್ಪಂದಿರ ದಿನ"
+    },
+    {
+      "id": "yoga_day",
+      "date": "06-21",
+      "label": "ಅಂತಾರಾಷ್ಟ್ರೀಯ ಯೋಗ ದಿನ"
+    },
+    {
+      "id": "kempegowda_jayanti",
+      "date": "06-27",
+      "label": "ನಾಡಪ್ರಭು ಕೆಂಪೇಗೌಡ ಜಯಂತಿ"
+    },
+    {
+      "id": "kanavi_jayanti",
+      "date": "06-28",
+      "label": "ಚೆನ್ನವೀರ ಕಣವಿ ಜಯಂತಿ"
+    },
+    {
+      "id": "aluru_jayanti",
+      "date": "07-12",
+      "label": "ಆಲೂರು ವೆಂಕಟರಾವ್ ಜಯಂತಿ"
+    },
+    {
+      "id": "ashadha_ekadashi",
+      "date": "2027-07-14",
+      "label": "ಆಷಾಢ ಏಕಾದಶಿ"
+    },
+    {
+      "id": "guru_purnima",
+      "date": "2027-07-18",
+      "label": "ಗುರು ಪೂರ್ಣಿಮೆ"
+    },
+    {
+      "id": "kailasam_jayanti",
+      "date": "07-29",
+      "label": "ಟಿ.ಪಿ. ಕೈಲಾಸಂ ಜಯಂತಿ"
+    },
+    {
+      "id": "friendship_day",
+      "date": "2027-08-01",
+      "label": "ಸ್ನೇಹಿತರ ದಿನ"
+    },
+    {
+      "id": "bheemana_amavasye",
+      "date": "2027-08-02",
+      "label": "ಭೀಮನ ಅಮಾವಾಸ್ಯೆ"
+    },
+    {
+      "id": "naga_panchami",
+      "date": "2027-08-06",
+      "label": "ನಾಗ ಪಂಚಮಿ"
+    },
+    {
+      "id": "gokak_jayanti",
+      "date": "08-09",
+      "label": "ವಿ.ಕೃ. ಗೋಕಾಕ ಜಯಂತಿ"
+    },
+    {
+      "id": "varamahalakshmi",
+      "date": "2027-08-13",
+      "label": "ವರಮಹಾಲಕ್ಷ್ಮಿ ವ್ರತ"
+    },
+    {
+      "id": "independence_day",
+      "date": "08-15",
+      "label": "ಸ್ವಾತಂತ್ರ್ಯ ದಿನ"
+    },
+    {
+      "id": "sangolli_rayanna_jayanti",
+      "date": "08-15",
+      "label": "ಕ್ರಾಂತಿವೀರ ಸಂಗೊಳ್ಳಿ ರಾಯಣ್ಣ ಜಯಂತಿ"
+    },
+    {
+      "id": "milad_un_nabi",
+      "date": "2027-08-15",
+      "label": "ಈದ್-ಎ-ಮಿಲಾದ್"
+    },
+    {
+      "id": "raksha_bandhan",
+      "date": "2027-08-17",
+      "label": "ರಕ್ಷಾ ಬಂಧನ"
+    },
+    {
+      "id": "bhyrappa_jayanti",
+      "date": "08-20",
+      "label": "ಎಸ್.ಎಲ್. ಭೈರಪ್ಪ ಜಯಂತಿ"
+    },
+    {
+      "id": "janmashtami",
+      "date": "2027-08-25",
+      "label": "ಶ್ರೀ ಕೃಷ್ಣ ಜನ್ಮಾಷ್ಟಮಿ"
+    },
+    {
+      "id": "triveni_jayanti",
+      "date": "09-01",
+      "label": "ಲೇಖಕಿ ತ್ರಿವೇಣಿ ಜಯಂತಿ"
+    },
+    {
+      "id": "gowri_habba",
+      "date": "2027-09-03",
+      "label": "ಸ್ವರ್ಣ ಗೌರಿ ಹಬ್ಬ"
+    },
+    {
+      "id": "kailpodh",
+      "date": "2027-09-03",
+      "label": "ಕೊಡಗು ಕೈಲ್‌ಪೊದ್"
+    },
+    {
+      "id": "ganesha_chaturthi",
+      "date": "2027-09-04",
+      "label": "ಗಣೇಶ ಚತುರ್ಥಿ"
+    },
+    {
+      "id": "teachers_day",
+      "date": "09-05",
+      "label": "ಶಿಕ್ಷಕರ ದಿನ"
+    },
+    {
+      "id": "tejaswi_jayanti",
+      "date": "09-08",
+      "label": "ಪೂರ್ಣಚಂದ್ರ ತೇಜಸ್ವಿ ಜಯಂತಿ"
+    },
+    {
+      "id": "onam",
+      "date": "2027-09-12",
+      "label": "ಓಣಂ ಹಬ್ಬ"
+    },
+    {
+      "id": "visvesvaraya_jayanti",
+      "date": "09-15",
+      "label": "ಸರ್ ಎಂ. ವಿಶ್ವೇಶ್ವರಯ್ಯ ಜಯಂತಿ"
+    },
+    {
+      "id": "vishwakarma_jayanti",
+      "date": "09-17",
+      "label": "ವಿಶ್ವಕರ್ಮ ಜಯಂತಿ"
+    },
+    {
+      "id": "mahalaya_amavasye",
+      "date": "2027-09-29",
+      "label": "ಮಹಾಲಯ ಅಮಾವಾಸ್ಯೆ"
+    },
+    {
+      "id": "navratri_start",
+      "date": "2027-09-30",
+      "label": "ಶರನ್ನವರಾತ್ರಿ ಆರಂಭ"
+    },
+    {
+      "id": "gandhi_jayanti",
+      "date": "10-02",
+      "label": "ಗಾಂಧಿ ಜಯಂತಿ"
+    },
+    {
+      "id": "ayudha_pooja",
+      "date": "2027-10-08",
+      "label": "ಆಯುಧ ಪೂಜೆ · ಮಹಾನವಮಿ"
+    },
+    {
+      "id": "dasara",
+      "date": "2027-10-09",
+      "label": "ಮೈಸೂರು ದಸರಾ · ವಿಜಯದಶಮಿ"
+    },
+    {
+      "id": "karanth_jayanti",
+      "date": "10-10",
+      "label": "ಶಿವರಾಮ ಕಾರಂತ ಜಯಂತಿ"
+    },
+    {
+      "id": "valmiki_jayanti",
+      "date": "2027-10-15",
+      "label": "ಮಹರ್ಷಿ ವಾಲ್ಮೀಕಿ ಜಯಂತಿ"
+    },
+    {
+      "id": "tula_sankramana",
+      "date": "2027-10-18",
+      "label": "ಕೊಡಗು ತುಲಾ ಸಂಕ್ರಮಣ · ಕಾವೇರಿ ತೀರ್ಥೋದ್ಭವ"
+    },
+    {
+      "id": "kittur_utsav",
+      "date": "10-23",
+      "label": "ಕಿತ್ತೂರು ಉತ್ಸವ · ರಾಣಿ ಚೆನ್ನಮ್ಮ ಜಯಂತಿ"
+    },
+    {
+      "id": "naraka_chaturdashi",
+      "date": "2027-10-28",
+      "label": "ನರಕ ಚತುರ್ದಶಿ · ದೀಪಾವಳಿ"
+    },
+    {
+      "id": "deepavali",
+      "date": "2027-10-29",
+      "label": "ದೀಪಾವಳಿ ಲಕ್ಷ್ಮಿ ಪೂಜೆ"
+    },
+    {
+      "id": "balipadyami",
+      "date": "2027-10-30",
+      "label": "ದೀಪಾವಳಿ ಬಲಿಪಾಡ್ಯಮಿ"
+    },
+    {
+      "id": "rajyotsava",
+      "date": "11-01",
+      "label": "ಕನ್ನಡ ರಾಜ್ಯೋತ್ಸವ"
+    },
+    {
+      "id": "karthika_somavara",
+      "date": "2027-11-01",
+      "label": "ಕಾರ್ತಿಕ ಸೋಮವಾರ"
+    },
+    {
+      "id": "hampi_utsava",
+      "date": "11-03",
+      "label": "ಹಂಪಿ ಉತ್ಸವ"
+    },
+    {
+      "id": "shankarnag_jayanti",
+      "date": "11-09",
+      "label": "ಶಂಕರ್ ನಾಗ್ ಜಯಂತಿ"
+    },
+    {
+      "id": "tulsi_vivaha",
+      "date": "2027-11-11",
+      "label": "ತುಳಸಿ ವಿವಾಹ"
+    },
+    {
+      "id": "childrens_day",
+      "date": "11-14",
+      "label": "ಮಕ್ಕಳ ದಿನ"
+    },
+    {
+      "id": "guru_nanak_jayanti",
+      "date": "2027-11-14",
+      "label": "ಗುರು ನಾನಕ್ ಜಯಂತಿ"
+    },
+    {
+      "id": "kanaka_jayanti",
+      "date": "2027-11-16",
+      "label": "ಕನಕದಾಸ ಜಯಂತಿ"
+    },
+    {
+      "id": "kadalekai_parishe",
+      "date": "2027-11-22",
+      "label": "ಕಡಲೆಕಾಯಿ ಪರಿಷೆ · ಕಡೆ ಕಾರ್ತಿಕ"
+    },
+    {
+      "id": "puttanna_jayanti",
+      "date": "12-01",
+      "label": "ಪುಟ್ಟಣ್ಣ ಕಣಗಾಲ್ ಜಯಂತಿ"
+    },
+    {
+      "id": "datta_jayanti",
+      "date": "2027-12-13",
+      "label": "ಶ್ರೀ ದತ್ತ ಜಯಂತಿ"
+    },
+    {
+      "id": "ananthamurthy_jayanti",
+      "date": "12-21",
+      "label": "ಯು.ಆರ್. ಅನಂತಮೂರ್ತಿ ಜಯಂತಿ"
+    },
+    {
+      "id": "kisan_diwas",
+      "date": "12-23",
+      "label": "ರೈತರ ದಿನಾಚರಣೆ (ಕಿಸಾನ್ ದಿವಸ್)"
+    },
+    {
+      "id": "christmas_eve",
+      "date": "12-24",
+      "label": "ಕ್ರಿಸ್ಮಸ್ ಮುನ್ನಾದಿನ"
+    },
+    {
+      "id": "christmas",
+      "date": "12-25",
+      "label": "ಕ್ರಿಸ್ಮಸ್ · ತುಳಸಿ ಪೂಜೆ"
+    },
+    {
+      "id": "veer_bal_diwas",
+      "date": "12-26",
+      "label": "ವೀರ ಬಾಲ ದಿನ"
+    },
+    {
+      "id": "kuvempu_jayanti",
+      "date": "12-29",
+      "label": "ಕುವೆಂಪು ಜಯಂತಿ · ವಿಶ್ವಮಾನವ ದಿನ"
+    },
+    {
+      "id": "year_end",
+      "date": "12-31",
+      "label": "ವರ್ಷಾಂತ್ಯ · ಹೊಸ ವರ್ಷದ ಸ್ವಾಗತ"
+    }
   ],
+  "months": {
+    "1": [
+      {
+        "text": "ಜನವರಿ ಶುಭಾಶಯಗಳು · ಹೊಸ ಭರವಸೆ ✨",
+        "font": "KarnataGTNBold",
+        "weight": 700,
+        "color": "#FACC15"
+      },
+      {
+        "text": "ಚಳಿಗಾಲದ ಮಂಜು, ಹೊಸ ಕನಸಿನ ಹೆಜ್ಜೆ",
+        "font": "TiroKannadaRegular",
+        "weight": 600,
+        "color": "#F8FAFC"
+      },
+      {
+        "text": "ಸುಗ್ಗಿಯ ಸಡಗರ, ಹೊಸ ಆರಂಭ 🌾",
+        "font": "BenneRegular",
+        "weight": 700,
+        "color": "#FDE68A"
+      }
+    ],
+    "2": [
+      {
+        "text": "ಫೆಬ್ರವರಿ ವಸಂತದ ತಂಗಾಳಿ 🌸",
+        "font": "Narasimha",
+        "weight": 600,
+        "color": "#F472B6"
+      },
+      {
+        "text": "ಚಿಗುರೊಡೆದ ಪ್ರೀತಿ, ಹೂವಿನ ಹಾದಿ",
+        "font": "Bendre",
+        "weight": 700,
+        "color": "#FDE68A"
+      },
+      {
+        "text": "ತಂಪು ಮುಂಜಾನೆಯ ಸವಿ ನೆನಪು",
+        "font": "ಕನ್ನಡ ಕೈ ಬರಹ",
+        "weight": 600,
+        "color": "#FFFFFF"
+      }
+    ],
+    "3": [
+      {
+        "text": "ಬಣ್ಣಗಳ ಮಾಸ, ಹೊಸ ಚೈತನ್ಯ 🎨",
+        "font": "SRIRAJU_Bold",
+        "weight": 800,
+        "color": "#FB923C"
+      },
+      {
+        "text": "ವಸಂತ ಋತುವಿನ ಸಂಭ್ರಮ 🌿",
+        "font": "Anek-Bold",
+        "weight": 700,
+        "color": "#34D399"
+      },
+      {
+        "text": "ಬೇಸಿಗೆಯ ಬಿಸಿಲು, ಸಿಹಿ ಬೆಲ್ಲ",
+        "font": "Nishchaya",
+        "weight": 700,
+        "color": "#FACC15"
+      }
+    ],
+    "4": [
+      {
+        "text": "ಯುಗಾದಿಯ ಹೊಸ ಹುರುಪು 🌿",
+        "font": "Padyakke",
+        "weight": 800,
+        "color": "#A7F3D0"
+      },
+      {
+        "text": "ಮಾವಿನ ಚಿಗುರು, ಕೋಗಿಲೆಯ ಹಾಡು",
+        "font": "TiroKannadaRegular",
+        "weight": 600,
+        "color": "#FDE68A"
+      },
+      {
+        "text": "ಹೊಸ ವರುಷ, ಹೊಸ ಹೆಜ್ಜೆ ✨",
+        "font": "KarnataGTNExtraBold",
+        "weight": 800,
+        "color": "#FFFFFF"
+      }
+    ],
+    "5": [
+      {
+        "text": "ಬೇಸಿಗೆ ರಜೆ, ಸವಿ ನೆನಪುಗಳು ☀️",
+        "font": "Akaya",
+        "weight": 700,
+        "color": "#FACC15"
+      },
+      {
+        "text": "ಸುಡುವ ಬಿಸಿಲಲ್ಲೂ ಸಿಹಿ ನಗು 😊",
+        "font": "Anek-SemiBold",
+        "weight": 600,
+        "color": "#FFFFFF"
+      },
+      {
+        "text": "ಮೊದಲ ಮಳೆ ಹನಿಯ ನಿರೀಕ್ಷೆ",
+        "font": "ATSChikkamagaluru",
+        "weight": 600,
+        "color": "#38BDF8"
+      }
+    ],
+    "6": [
+      {
+        "text": "ಮೊದಲ ಮಳೆಯ ಮಣ್ಣಿನ ಪರಿಮಳ 🌧️",
+        "font": "Puchamthe",
+        "weight": 700,
+        "color": "#38BDF8"
+      },
+      {
+        "text": "ಮುಂಗಾರಿನ ಸಿಹಿ ತುಂತುರು ಹನಿ",
+        "font": "ಕನ್ನಡ ಕೈ ಬರಹ",
+        "weight": 600,
+        "color": "#A7F3D0"
+      },
+      {
+        "text": "ಹಸಿರು ಹೊದ್ದು ನಿಂತ ಮಲೆನಾಡು 🌿",
+        "font": "ATSBandipura",
+        "weight": 700,
+        "color": "#34D399"
+      }
+    ],
+    "7": [
+      {
+        "text": "ಮಲೆನಾಡ ಮಳೆ, ಬಿಸಿ ಕಾಫಿ ☕",
+        "font": "ATSChikkamagaluru",
+        "weight": 700,
+        "color": "#FDE68A"
+      },
+      {
+        "text": "ಆಷಾಢದ ಗಾಳಿ, ಕಿಟಕಿ ಪಕ್ಕ ಮಳೆ 🌧️",
+        "font": "BenneRegular",
+        "weight": 600,
+        "color": "#BAE6FD"
+      },
+      {
+        "text": "ಹಸಿರು ತುಂಬಿದ ಕನ್ನಡ ನಾಡು 💚",
+        "font": "BandipurOne",
+        "weight": 700,
+        "color": "#34D399"
+      }
+    ],
+    "8": [
+      {
+        "text": "ಶ್ರಾವಣ ಮಾಸದ ಶುಭ ಸಡಗರ 🪔",
+        "font": "KarnataGTNBold",
+        "weight": 700,
+        "color": "#FACC15"
+      },
+      {
+        "text": "ಹಬ್ಬಗಳ ಸಾಲು, ಮನೆಯಲ್ಲೆಲ್ಲಾ ಖುಷಿ",
+        "font": "AnchuKannadaRegular",
+        "weight": 700,
+        "color": "#FDE68A"
+      },
+      {
+        "text": "ಹಸಿರು ಸಿರಿ, ಶ್ರಾವಣದ ಸಂಭ್ರಮ 🌿",
+        "font": "TiroKannadaRegular",
+        "weight": 600,
+        "color": "#34D399"
+      }
+    ],
+    "9": [
+      {
+        "text": "ಭಾದ್ರಪದದ ಮೋಡ, ಹಬ್ಬದ ಸಂಭ್ರಮ",
+        "font": "NudiUni05k",
+        "weight": 700,
+        "color": "#FFFFFF"
+      },
+      {
+        "text": "ತಂಪಾದ ಸಂಜೆ, ಶುಭ ಪ್ರಾರ್ಥನೆ 🙏",
+        "font": "AnchuKannadaRegular",
+        "weight": 700,
+        "color": "#FDE68A"
+      },
+      {
+        "text": "ಬೆಳಕಿನ ಹಾದಿಯ ಹೆಜ್ಜೆ ✨",
+        "font": "Anek-Bold",
+        "weight": 700,
+        "color": "#FACC15"
+      }
+    ],
+    "10": [
+      {
+        "text": "ಶರದೃತುವಿನ ನವರಾತ್ರಿ ಸೊಬಗು ✨",
+        "font": "SRIRAJU_Bold",
+        "weight": 800,
+        "color": "#FACC15"
+      },
+      {
+        "text": "ದಸರಾ ದೀಪಾಲಂಕಾರದ ವೈಭವ 👑",
+        "font": "KarnataGTNBlack",
+        "weight": 800,
+        "color": "#FB923C"
+      },
+      {
+        "text": "ಹಬ್ಬದೂಟ, ಕುಟುಂಬದ ಸಂತೋಷ ❤️",
+        "font": "Hubballi",
+        "weight": 700,
+        "color": "#FDE68A"
+      }
+    ],
+    "11": [
+      {
+        "text": "ಕನ್ನಡ ರಾಜ್ಯೋತ್ಸವದ ತಿಂಗಳು 💛❤️",
+        "font": "Kuvempu",
+        "weight": 800,
+        "color": "#FACC15"
+      },
+      {
+        "text": "ಕಾರ್ತಿಕ ದೀಪಗಳ ಸಾಲು 🪔",
+        "font": "TiroKannadaRegular",
+        "weight": 600,
+        "color": "#FDE68A"
+      },
+      {
+        "text": "ಸಿರಿಗನ್ನಡಂ ಗೆಲ್ಗೆ · ನವೆಂಬರ್ ಸಂಭ್ರಮ",
+        "font": "KarnataGTNExtraBold",
+        "weight": 800,
+        "color": "#FF6B6B"
+      }
+    ],
+    "12": [
+      {
+        "text": "ಡಿಸೆಂಬರ್ ಮಂಜು, ಬೆಚ್ಚಗಿನ ನೆನಪು ❄️",
+        "font": "ATSChikkamagaluru",
+        "weight": 700,
+        "color": "#BAE6FD"
+      },
+      {
+        "text": "ವರ್ಷದ ಕೊನೆಯ ಸುಂದರ ಕ್ಷಣಗಳು ✨",
+        "font": "BenneRegular",
+        "weight": 600,
+        "color": "#FDE68A"
+      },
+      {
+        "text": "ಚಳಿಯ ಸಂಜೆ, ಬಿಸಿ ಕಾಫಿ ಸವಿ ☕",
+        "font": "ಕನ್ನಡ ಕೈ ಬರಹ",
+        "weight": 600,
+        "color": "#FFFFFF"
+      },
+      {
+        "text": "ಕ್ರಿಸ್ಮಸ್ ಮತ್ತು ಹೊಸ ವರ್ಷದ ಸಂಭ್ರಮ 🎄",
+        "font": "BerkshireSwashRegular",
+        "weight": 700,
+        "color": "#FACC15"
+      }
+    ]
+  },
+  "weekdays": {
+    "monday": [
+      {
+        "text": "ಶುಭ ಸೋಮವಾರ · ಹೊಸ ವಾರ, ಹೊಸ ಶಕ್ತಿ 💪",
+        "font": "KarnataGTNBold",
+        "weight": 700,
+        "color": "#FFFFFF"
+      },
+      {
+        "text": "ಓಂ ನಮಃ ಶಿವಾಯ · ಶುಭ ದಿನ 🔱",
+        "font": "AnchuKannadaRegular",
+        "weight": 700,
+        "color": "#FDE68A"
+      }
+    ],
+    "tuesday": [
+      {
+        "text": "ಶುಭ ಮಂಗಳವಾರ · ಎಲ್ಲವೂ ಮಂಗಳವಾಗಲಿ 🙏",
+        "font": "TiroKannadaRegular",
+        "weight": 700,
+        "color": "#FB923C"
+      },
+      {
+        "text": "ಜೈ ಹನುಮಾನ್ · ಧೈರ್ಯವೇ ಬಲ 💪",
+        "font": "SRIRAJU_Bold",
+        "weight": 800,
+        "color": "#FACC15"
+      }
+    ],
+    "wednesday": [
+      {
+        "text": "ಶುಭ ಬುಧವಾರ · ನಗುವಿನಿಂದ ದಿನ ಗೆಲ್ಲಿ 😊",
+        "font": "Anek-Bold",
+        "weight": 700,
+        "color": "#34D399"
+      },
+      {
+        "text": "ಶಾಂತ ಮನಸ್ಸು, ಸಂತೋಷದ ದಿನ ✨",
+        "font": "BenneRegular",
+        "weight": 600,
+        "color": "#FFFFFF"
+      }
+    ],
+    "thursday": [
+      {
+        "text": "ಶುಭ ಗುರುವಾರ · ಗುರು ಕೃಪೆ ಸದಾ ಇರಲಿ 🙏",
+        "font": "NotoSerifKannadaBold",
+        "weight": 700,
+        "color": "#FACC15"
+      },
+      {
+        "text": "ಓಂ ಶ್ರೀ ರಾಘವೇಂದ್ರಾಯ ನಮಃ 🪔",
+        "font": "AnchuKannadaRegular",
+        "weight": 700,
+        "color": "#FDE68A"
+      }
+    ],
+    "friday": [
+      {
+        "text": "ಶುಭ ಶುಕ್ರವಾರ · ಸಿರಿಸಂಪದ ತುಂಬಲಿ 🪔",
+        "font": "Padyakke",
+        "weight": 800,
+        "color": "#FACC15"
+      },
+      {
+        "text": "ವರಲಕ್ಷ್ಮಿ ಕೃಪೆ, ಶುಭ ಶುಕ್ರವಾರ 🌸",
+        "font": "TiroKannadaRegular",
+        "weight": 600,
+        "color": "#F472B6"
+      }
+    ],
+    "saturday": [
+      {
+        "text": "ಶುಭ ಶನಿವಾರ · ವೀಕೆಂಡ್ ವೈಬ್ಸ್ ✨",
+        "font": "ATSSquareBold",
+        "weight": 700,
+        "color": "#38BDF8"
+      },
+      {
+        "text": "ಜೈ ಶನೇಶ್ವರ · ಒಳ್ಳೆಯದಾಗಲಿ 🙏",
+        "font": "KarnataGTNMedium",
+        "weight": 600,
+        "color": "#F8FAFC"
+      }
+    ],
+    "sunday": [
+      {
+        "text": "ಸುಂದರ ಭಾನುವಾರ · ನಿರಾಳ ವಿಶ್ರಾಂತಿ ☕",
+        "font": "Akaya",
+        "weight": 700,
+        "color": "#FDE68A"
+      },
+      {
+        "text": "ಕುಟುಂಬದೊಡನೆ ಭಾನುವಾರದ ಸಂತೋಷ ❤️",
+        "font": "ಕನ್ನಡ ಕೈ ಬರಹ",
+        "weight": 600,
+        "color": "#FFFFFF"
+      }
+    ]
+  },
   "categories": {
-    "morning": [
-      { "text": "ಶುಭೋದಯ" },
-      { "text": "ಒಳ್ಳೆಯ ಬೆಳಿಗ್ಗೆ" },
-      { "text": "ಹೊಸ ದಿನ ಹೊಸ ಆರಂಭ" },
-      { "text": "ನಿಮ್ಮ ದಿನ ಶುಭವಾಗಲಿ" }
+    "vaikuntha_ekadashi": [
+      {
+        "text": "ವೈಕುಂಠ ಏಕಾದಶಿಯ ಹಾರ್ದಿಕ ಶುಭಾಶಯಗಳು 🙏",
+        "font": "AnchuKannadaRegular",
+        "weight": 700,
+        "color": "#FACC15"
+      },
+      {
+        "text": "ಓಂ ನಮೋ ವೆಂಕಟೇಶಾಯ · ಶುಭ ಗೀತಾ ಜಯಂತಿ ✨",
+        "font": "NotoSerifKannadaBold",
+        "weight": 700,
+        "color": "#FDE68A"
+      }
     ],
-    "afternoon": [
-      { "text": "ಶುಭ ಮಧ್ಯಾಹ್ನ" },
-      { "text": "ಊಟ ಆಯಿತಾ?" },
-      { "text": "ನಗು ಮುಖದಿಂದಿರಿ" }
+    "datta_jayanti": [
+      {
+        "text": "ಶ್ರೀ ಗುರು ದತ್ತಾತ್ರೇಯ ಜಯಂತಿ ಶುಭಾಶಯಗಳು 🙏",
+        "font": "AnchuKannadaRegular",
+        "weight": 700,
+        "color": "#FACC15"
+      },
+      {
+        "text": "ದಿಗಂಬರ ದಿಗಂಬರ ಶ್ರೀಪಾದ ವಲ್ಲಭ ದಿಗಂಬರ 🪔",
+        "font": "TiroKannadaRegular",
+        "weight": 700,
+        "color": "#FB923C"
+      },
+      {
+        "text": "ಶ್ರೀ ದತ್ತ ಗುರು ಕೃಪೆ ಸದಾ ನಿಮ್ಮ ಮೇಲಿರಲಿ ✨",
+        "font": "KarnataGTNBold",
+        "weight": 700,
+        "color": "#FDE68A"
+      }
     ],
-    "evening": [
-      { "text": "ಶುಭ ಸಂಜೆ" },
-      { "text": "ಸುಂದರ ಸಂಜೆ" },
-      { "text": "ನೆಮ್ಮದಿಯ ಸಂಜೆ" }
+    "kisan_diwas": [
+      {
+        "text": "ರೈತ ದೇಶದ ಬೆನ್ನೆಲುಬು · ಕಿಸಾನ್ ದಿವಸ್ ನಮನ 🌾",
+        "font": "KarnataGTNExtraBold",
+        "weight": 800,
+        "color": "#34D399"
+      },
+      {
+        "text": "ಅನ್ನದಾತ ಸುಖೀ ಭವ · ರಾಷ್ಟ್ರೀಯ ರೈತರ ದಿನ 🙏",
+        "font": "Karantha",
+        "weight": 700,
+        "color": "#FACC15"
+      },
+      {
+        "text": "ಮಣ್ಣನ್ನು ನಂಬಿ ಬದುಕುವ ಶ್ರಮಜೀವಿಗಳಿಗೆ ವಂದನೆ",
+        "font": "BenneRegular",
+        "weight": 600,
+        "color": "#FFFFFF"
+      }
     ],
-    "night": [
-      { "text": "ಶುಭ ರಾತ್ರಿ" },
-      { "text": "ಇಂದಿನ ದಿನ ಚೆನ್ನಾಗಿತ್ತು" },
-      { "text": "ನಿದ್ರೆ ಮಾಡಿ ಹಾಯಾಗಿ" }
-    ],
-    "general": [
-      { "text": "ಒಳ್ಳೆಯ ದಿನ" },
-      { "text": "ನಗು ಬದುಕಿನ ಸೌಂದರ್ಯ" },
-      { "text": "ಪ್ರೀತಿಯಿಂದ" },
-      { "text": "ಜೀವನ ಸುಂದರ" },
-      { "text": "ಕನ್ನಡ ನಾಡು" }
-    ],
-    "rcb": [
-      { "text": "ಈ ಸಲ ಕಪ್ ನಮ್ದೇ" },
-      { "text": "RCB RCB RCB" },
-      { "text": "ನಮ್ ಹುಡುಗ್ರು ಬಂದ್ರು ಮೈದಾನಕ್ಕೆ" },
-      { "text": "Play Bold" },
-      { "text": "ಕೊಹ್ಲಿ ಫ್ಯಾನ್ಸ್ ಎಲ್ಲಿದ್ದೀರಾ?" },
-      { "text": "ಒಂದ್ ರೂಮ್, ಒಂದ್ ಟೀವಿ, RCB ಮ್ಯಾಚ್" },
-      { "text": "ನಮ್ ಬೆಂಗಳೂರು ನಮ್ RCB" },
-      { "text": "12th Man Army ಫುಲ್ ಸಪೋರ್ಟ್" },
-      { "text": "ಚಿನ್ನಸ್ವಾಮಿ ಫುಲ್ ಜನ" },
-      { "text": "ಇವತ್ತು RCB ಗೆಲ್ಲುತ್ತೆ 🏆✨" },
-      { "text": "We bleed RED and GOLD" },
-      { "text": "ನಮ್ ಹುಡುಗ್ರು ಸಿಕ್ಸ್ ಹೊಡೆದ್ರು" }
-    ],
-    "kannada_male": [
-      { "text": "ಏನ್ ಮಾಚ, ಹೇಗಿದ್ದೀಯ?" },
-      { "text": "ಲೈಫ್ ಅಂದ್ರೆ ಹೀಗೇ ಗುರು" },
-      { "text": "ಫುಲ್ ಮಸ್ತ್ ಇದೀನಿ ಬ್ರೋ" },
-      { "text": "ಬಿಡು ಮಗಾ, ಮಜಾ ಮಾಡು" },
-      { "text": "ಏನ್ ಗುರು, ಸಖತ್ ಆಗಿದೆ" },
-      { "text": "ಮಚ್ಚಿ ಬಾರೋ ಚಹಾ ಕುಡಿಯೋಣ" },
-      { "text": "ಏನಪ್ಪಾ ಏನ್ ಸಮಾಚಾರ?" }
-    ],
-    "kannada_female": [
-      { "text": "ಅಯ್ಯೋ, ತುಂಬಾ ಚೆನ್ನಾಗಿದೆ" },
-      { "text": "ಹೇಗಿದ್ದೀಯಾ ಗೆಳತಿ?" },
-      { "text": "ಫುಲ್ ಖುಷ್ ಇದ್ಧೀನಿ" },
-      { "text": "ಸೆಲ್ಫಿ ಟೈಮ್" },
-      { "text": "ಅಕ್ಕಾ ಹೇಳಿದ್ರೆ ಹೇಳಿದ್ದೇ" },
-      { "text": "ಇವತ್ತು ನನ್ ದಿನ" }
-    ],
-    "karnataka_pride": [
-      { "text": "ನಮ್ ಕರ್ನಾಟಕ ನಮ್ ಹೆಮ್ಮೆ" },
-      { "text": "ಕನ್ನಡವೇ ಸತ್ಯ, ಕನ್ನಡವೇ ನಿತ್ಯ" },
-      { "text": "ಸಿರಿಗನ್ನಡಂ ಗೆಲ್ಗೆ" },
-      { "text": "ಒಂದೇ ಭಾಷೆ ಒಂದೇ ನಾಡು" }
-    ],
-    "ugadi": [
-      { "text": "ಉಗಾದಿ ಹಬ್ಬದ ಶುಭಾಶಯಗಳು" },
-      { "text": "ಹೊಸ ವರ್ಷದ ಶುಭಾಶಯ" },
-      { "text": "ಬೇವು ಬೆಲ್ಲದಂತೆ ಬದುಕು ಸಿಹಿಯಾಗಿರಲಿ" }
-    ],
-    "kannada_rajyotsava": [
-      { "text": "ಕನ್ನಡ ರಾಜ್ಯೋತ್ಸವದ ಶುಭಾಶಯಗಳು" },
-      { "text": "ಜೈ ಕರ್ನಾಟಕ ಮಾತೆ" }
-    ],
-    "deepavali": [
-      { "text": "ದೀಪಾವಳಿ ಹಬ್ಬದ ಶುಭಾಶಯಗಳು" },
-      { "text": "ಬೆಳಕಿನ ಹಬ್ಬ ದೀಪಾವಳಿಯ ಶುಭಾಶಯಗಳು" }
-    ],
-    "sankranti": [
-      { "text": "ಎಳ್ಳು ಬೆಲ್ಲ ತಿಂದು ಒಳ್ಳೆ ಮಾತಾಡಿ" },
-      { "text": "ಮಕರ ಸಂಕ್ರಾಂತಿ ಹಬ್ಬದ ಶುಭಾಶಯಗಳು" }
-    ],
-    "ganesh_chaturthi": [
-      { "text": "ಗೌರಿ ಗಣೇಶ ಹಬ್ಬದ ಶುಭಾಶಯಗಳು" },
-      { "text": "ವಿಘ್ನವಿನಾಶಕ ಗಣಪತಿ ಎಲ್ಲರಿಗೂ ಒಳಿತು ಮಾಡಲಿ" }
-    ],
-    "independence_day": [
-      { "text": "ಸ್ವಾತಂತ್ರ್ಯ ದಿನಾಚರಣೆಯ ಶುಭಾಶಯಗಳು" },
-      { "text": "ವಂದೇ ಮಾತರಂ 🇮🇳" }
-    ],
-    "republic_day": [
-      { "text": "ಗಣರಾಜ್ಯೋತ್ಸವದ ಹಾರ್ದಿಕ ಶುಭಾಶಯಗಳು" },
-      { "text": "ನಮ್ಮ ಸಂವಿಧಾನ ನಮ್ಮ ಹೆಮ್ಮೆ" }
-    ],
-    "yoga_day": [
-      { "text": "ವಿಶ್ವ ಯೋಗ ದಿನದ ಶುಭಾಶಯಗಳು" },
-      { "text": "ಯೋಗ ಮಾಡಿ, ಆರೋಗ್ಯವಾಗಿರಿ" },
-      { "text": "ದೇಹ ಮತ್ತು ಮನಸ್ಸಿನ ಸಮತೋಲನವೇ ಯೋಗ" },
-      { "text": "ದಿನಕ್ಕೊಂದು ಯೋಗ, ದೂರವಾಗುವುದು ರೋಗ" },
-      { "text": "ಉಸಿರಾಟವೇ ಜೀವನ, ಯೋಗವೇ ಸಾಧನ" }
-    ],
-    "womens_t20_india": [
-      { "text": "ಭಾರತೀಯ ಮಹಿಳಾ ತಂಡಕ್ಕೆ ಜಯವಾಗಲಿ 🇮🇳" },
-      { "text": "ನಮ್ಮ ಹುಡುಗಿಯರು ಕಪ್ ಗೆಲ್ಲೋದು ಪಕ್ಕಾ" },
-      { "text": "ಚಕ್ ದೇ ಇಂಡಿಯಾ! ವಿಮೆನ್ಸ್ ಟೀಮ್" },
-      { "text": "ಭಾರತದ ಹೆಮ್ಮೆಯ ಮಹಿಳಾ ಕ್ರಿಕೆಟ್ ತಂಡ" },
-      { "text": "ಮೈದಾನದಲ್ಲಿ ನಮ್ಮ ಹುಡುಗಿಯರದ್ದೇ ದರ್ಬಾರ್" },
-      { "text": "ಆಲ್ ದಿ ಬೆಸ್ಟ್ ಟೀಮ್ ಇಂಡಿಯಾ" },
-      { "text": "ಸ್ಮೃತಿ ಮಂಧಾನ ಅವರ ಸೊಗಸಾದ ಬೌಂಡರಿಗಳು" },
-      { "text": "ಮೈದಾನದಲ್ಲಿ ಸ್ಮೃತಿ ಆಟವೇ ಆಕರ್ಷಣೆ" },
-      { "text": "ಓಪನಿಂಗ್ ಬಂದ್ರೆ ಬೌಲರ್‌ಗಳಿಗೆ ನಡುಕ" },
-      { "text": "ನಮ್ಮ ಹೆಮ್ಮೆಯ ಆರಂಭಿಕ ಆಟಗಾರ್ತಿ ಸ್ಮೃತಿ" },
-      { "text": "ಕ್ಲಾಸಿಕ್ ಬ್ಯಾಟಿಂಗ್ ಅಂದ್ರೆ ಸ್ಮೃತಿ ಮಂಧಾನ" },
-      { "text": "ದೀಪ್ತಿ ಶರ್ಮಾ ಅವರ ಸ್ಪಿನ್ ಮ್ಯಾಜಿಕ್" },
-      { "text": "ಪಂದ್ಯ ಗೆಲ್ಲಿಸುವ ಸರದಾರ ದೀಪ್ತಿ" },
-      { "text": "ವಿಕೆಟ್ ಕೀಳುವುದರಲ್ಲಿ ದೀಪ್ತಿ ಶರ್ಮಾ ಎಕ್ಸ್‌ಪರ್ಟ್" },
-      { "text": "ಬ್ಯಾಟಿಂಗ್ ಮತ್ತು ಬೌಲಿಂಗ್ ಎರಡರಲ್ಲೂ ಕಮಾಲ್" },
-      { "text": "ಟೀಮ್ ಇಂಡಿಯಾದ ಬೆಸ್ಟ್ ಆಲ್-ರೌಂಡರ್" },
-      { "text": "ಕ್ಯಾಪ್ಟನ್ ಹರ್ಮನ್‌ಪ್ರೀತ್ ಕೌರ್ ಪವರ್ ಹಿಟ್ಟಿಂಗ್ 🔥" },
-      { "text": "ಸಿಕ್ಸರ್‌ಗಳ ಸರದಾರ ನಮ್ಮ ಕ್ಯಾಪ್ಟನ್" },
-      { "text": "ಹರ್ಮನ್‌ಪ್ರೀತ್ ಕ್ರೀಸ್‌ಗೆ ಬಂದ್ರೆ ರನ್‌ಗಳ ಸುರಿಮಳೆ" },
-      { "text": "ಟಿ20 ವಿಶ್ವಕಪ್‌ನ ರನ್ ಮಷಿನ್ ಹರ್ಮನ್" },
-      { "text": "ಕ್ಯಾಪ್ಟನ್ ಕೂಲ್, ಬ್ಯಾಟಿಂಗ್‌ ಫುಲ್ ಫೈರ್" },
-      { "text": "ಜೆಮಿಮಾ ರಾಡ್ರಿಗಸ್ ಮೈದಾನದಲ್ಲಿ ಚಿರತೆ ಇದ್ದಂಗೆ" },
-      { "text": "ಮಿಡ್ಲ್ ಆರ್ಡರ್‌ನ ಆಧಾರಸ್ತಂಭ ಜೆಮಿಮಾ" },
-      { "text": "ಬಿರುಸಿನ ಓಟ, ಚುರುಕಿನ ಫೀಲ್ಡಿಂಗ್" },
-      { "text": "ಒತ್ತಡದಲ್ಲಿ ಬೆಸ್ಟ್ ಆಟ ಆಡುವ ಜೆಮಿಮಾ" },
-      { "text": "ಗ್ಯಾಪ್‌ನಲ್ಲಿ ಬೌಂಡರಿ ಹೊಡೆಯೋದ್ರಲ್ಲಿ ಎಕ್ಸ್‌ಪರ್ಟ್" },
-      { "text": "ರಿಚಾ ಘೋಷ್ ಕ್ರೀಸ್‌ಗೆ ಬಂದ್ರೆ ಸಿಕ್ಸರ್‌ಗಳ ಸುರಿಮಳೆ" },
-      { "text": "ಡೆತ್ ಓವರ್‌ಗಳ ಡೇಂಜರಸ್ ಬ್ಯಾಟರ್ ರಿಚಾ" },
-      { "text": "ವಿಕೆಟ್ ಕೀಪಿಂಗ್ ಮತ್ತು ಬ್ಯಾಟಿಂಗ್ ಎರಡರಲ್ಲೂ ಸೂಪರ್" },
-      { "text": "ಮೊದಲ ಬಾಲ್‌ನಿಂದಲೇ ಅಟ್ಯಾಕ್ ಮಾಡೋ ರಿಚಾ" },
-      { "text": "ಟೀಮ್ ಇಂಡಿಯಾದ ಪವರ್ ಹಿಟ್ಟರ್" },
-      { "text": "ಶೆಫಾಲಿ ವರ್ಮಾ ಬಂದ್ರೆ ಬೌಲರ್‌ಗಳಿಗೆ ನಡುಕ" },
-      { "text": "ಪವರ್‌ಪ್ಲೇಯಲ್ಲಿ ಶೆಫಾಲಿ ಅಬ್ಬರದ ಬ್ಯಾಟಿಂಗ್" },
-      { "text": "ಭಯವಿಲ್ಲದ ಆಟ, ಬೌಂಡರಿಗಳೇ ಉತ್ತರ" },
-      { "text": "ಟೀಮ್ ಇಂಡಿಯಾದ ಡ್ಯಾಶಿಂಗ್ ಓಪನರ್" },
-      { "text": "ಮೊದಲ ಓವರ್‌ನಿಂದಲೇ ಸಿಕ್ಸರ್ ಹೊಡೆಯೋ ತಾಕತ್ತು" },
-      { "text": "ರೇಣುಕಾ ಠಾಕೂರ್ ಸ್ವಿಂಗ್‌ಗೆ ವಿಕೆಟ್ ಗ್ಯಾರಂಟಿ" },
-      { "text": "ಹೊಸ ಬಾಲ್‌ನಲ್ಲಿ ರೇಣುಕಾ ಮ್ಯಾಜಿಕ್" },
-      { "text": "ಟೀಮ್ ಇಂಡಿಯಾದ ಬೆಸ್ಟ್ ವೇಗದ ಬೌಲರ್" },
-      { "text": "ಆರಂಭದಲ್ಲೇ ವಿಕೆಟ್ ಕೀಳುವ ರೇಣುಕಾ" },
-      { "text": "ರೇಣುಕಾ ಬೌಲಿಂಗ್‌ಗೆ ಎದುರಾಳಿಗಳು ಗಪ್‌ಚುಪ್" },
-      { "text": "ಪೂಜಾ ವಸ್ತ್ರಕರ್ ಆಲ್-ರೌಂಡರ್ ಆಟಕ್ಕೆ ಜೈ" },
-      { "text": "ವಿಕೆಟ್ ಕೀಳುವ ಮತ್ತು ಸಿಕ್ಸರ್ ಹೊಡೆಯುವ ಪೂಜಾ" },
-      { "text": "ಟೀಮ್ ಇಂಡಿಯಾದ ಫಿಟ್ನೆಸ್ ಕ್ವೀನ್" },
-      { "text": "ವೇಗದ ಬೌಲಿಂಗ್ ಮತ್ತು ಬಿರುಸಿನ ಬ್ಯಾಟಿಂಗ್" },
-      { "text": "ಪೂಜಾ ವಸ್ತ್ರಕರ್ ಆಟ ನೋಡೋದೇ ಮಜಾ" }
-    ],
-    "mahavir_jayanti": [
-      { "text": "ಮಹಾವೀರ ಜಯಂತಿಯ ಹಾರ್ದಿಕ ಶುಭಾಶಯಗಳು" },
-      { "text": "ಅಹಿಂಸೆಯೇ ಪರಮ ಧರ್ಮ" }
-    ],
-    "good_friday": [
-      { "text": "ಗುಡ್ ಫ್ರೈಡೇ ಶುಭಾಶಯಗಳು" },
-      { "text": "ಯೇಸು ಕ್ರಿಸ್ತನ ತ್ಯಾಗ ಮತ್ತು ಕರುಣೆ ಸದಾ ನೆನಪಿರಲಿ" }
-    ],
-    "ambedkar_jayanti": [
-      { "text": "ಡಾ. ಬಿ.ಆರ್. ಅಂಬೇಡ್ಕರ್ ಜಯಂತಿಯ ಶುಭಾಶಯಗಳು" },
-      { "text": "ಸಂವಿಧಾನ ಶಿಲ್ಪಿಗೆ ನಮನಗಳು" }
-    ],
-    "basava_jayanti": [
-      { "text": "ಬಸವ ಜಯಂತಿಯ ಹಾರ್ದಿಕ ಶುಭಾಶಯಗಳು" },
-      { "text": "ಕಾಯಕವೇ ಕೈಲಾಸ" }
-    ],
-    "bakrid": [
-      { "text": "ಬಕ್ರೀದ್ ಹಬ್ಬದ ಶುಭಾಶಯಗಳು" },
-      { "text": "ಈದ್ ಅಲ್-ಅಧಾ ಮುಬಾರಕ್" }
-    ],
-    "moharram": [
-      { "text": "ಮೊಹರಂ ಶುಭಾಶಯಗಳು" }
-    ],
-    "varamahalaxmi": [
-      { "text": "ವರಮಹಾಲಕ್ಷ್ಮಿ ಹಬ್ಬದ ಶುಭಾಶಯಗಳು" },
-      { "text": "ತಾಯಿ ವರಮಹಾಲಕ್ಷ್ಮಿ ಎಲ್ಲರಿಗೂ ಸಕಲ ಸಂಪತ್ತು ಕರುಣಿಸಲಿ" }
-    ],
-    "eid_e_milad": [
-      { "text": "ಈದ್ ಮಿಲಾದ್ ಶುಭಾಶಯಗಳು" },
-      { "text": "ಈದ್-ಎ-ಮಿಲಾದ್-ಉನ್-ನಬಿ ಮುಬಾರಕ್" }
-    ],
-    "gandhi_jayanti": [
-      { "text": "ಗಾಂಧಿ ಜಯಂತಿಯ ಹಾರ್ದಿಕ ಶುಭಾಶಯಗಳು" },
-      { "text": "ಸತ್ಯ ಮತ್ತು ಅಹಿಂಸೆಯೇ ನಮ್ಮ ದಾರಿ" }
-    ],
-    "ayudha_pooja": [
-      { "text": "ಆಯುಧ ಪೂಜೆ ಹಬ್ಬದ ಶುಭಾಶಯಗಳು" },
-      { "text": "ಮಹಾನವಮಿ ಆಯುಧ ಪೂಜೆಯ ಹಾರ್ದಿಕ ಶುಭಾಶಯಗಳು" }
-    ],
-    "vijayadashami": [
-      { "text": "ವಿಜಯದಶಮಿ ಹಬ್ಬದ ಶುಭಾಶಯಗಳು" },
-      { "text": "ನಾಡಹಬ್ಬ ದಸರಾದ ಹಾರ್ದಿಕ ಶುಭಾಶಯಗಳು" }
-    ],
-    "kanakadasa_jayanti": [
-      { "text": "ಕನಕದಾಸ ಜಯಂತಿಯ ಶುಭಾಶಯಗಳು" },
-      { "text": "ಶ್ರೀ ಕನಕದಾಸರ ತತ್ವಗಳು ನಮಗೆಲ್ಲ ಆದರ್ಶ" }
+    "christmas_eve": [
+      {
+        "text": "ಶಾಂತಿ ಮತ್ತು ಪ್ರೀತಿಯ ಕ್ರಿಸ್ಮಸ್ ಸಂಜೆ ✨",
+        "font": "BerkshireSwashRegular",
+        "weight": 700,
+        "color": "#FDE68A"
+      },
+      {
+        "text": "ಕ್ರಿಸ್ಮಸ್ ಮುನ್ನಾದಿನದ ಹಾರ್ದಿಕ ಶುಭಾಶಯಗಳು 🎄",
+        "font": "CroissantOneRegular",
+        "weight": 700,
+        "color": "#F8FAFC"
+      }
     ],
     "christmas": [
-      { "text": "ಕ್ರಿಸ್ಮಸ್ ಹಬ್ಬದ ಶುಭಾಶಯಗಳು" },
-      { "text": "ಮೆರ್ರಿ ಕ್ರಿಸ್ಮಸ್ 🎄" }
+      {
+        "text": "ಮೆರ್ರಿ ಕ್ರಿಸ್ಮಸ್ · ಶಾಂತಿ ಮತ್ತು ಪ್ರೀತಿ ಹರಡಲಿ 🎄",
+        "font": "BerkshireSwashRegular",
+        "weight": 700,
+        "color": "#FACC15"
+      },
+      {
+        "text": "ಕ್ರಿಸ್ಮಸ್ ಹಬ್ಬದ ಹಾರ್ದಿಕ ಶುಭಾಶಯಗಳು ✨",
+        "font": "KarnataGTNBold",
+        "weight": 700,
+        "color": "#FFFFFF"
+      },
+      {
+        "text": "ತುಳಸಿ ಪೂಜಾ ದಿನದ ಶುಭಾಶಯಗಳು 🌿🪔",
+        "font": "TiroKannadaRegular",
+        "weight": 700,
+        "color": "#34D399"
+      }
+    ],
+    "veer_bal_diwas": [
+      {
+        "text": "ವೀರ ಬಾಲ ದಿನ · ಧೈರ್ಯ ಮತ್ತು ತ್ಯಾಗಕ್ಕೆ ನಮನ 🙏",
+        "font": "KarnataGTNBlack",
+        "weight": 800,
+        "color": "#FB923C"
+      },
+      {
+        "text": "ಸಾಹಸಿ ಸಾಹಿಬ್‌ಜಾದಾಗಳಿಗೆ ಶತ ಶತ ನಮನಗಳು",
+        "font": "NotoSerifKannadaBold",
+        "weight": 700,
+        "color": "#FACC15"
+      }
+    ],
+    "kuvempu_jayanti": [
+      {
+        "text": "ವಿಶ್ವಮಾನವ ಸಂದೇಶ ಸಾರಿದ ಕುವೆಂಪು ಜಯಂತಿ 🙏",
+        "font": "Kuvempu",
+        "weight": 800,
+        "color": "#FACC15"
+      },
+      {
+        "text": "ಎಲ್ಲಾದರು ಇರು ಎಂತಾದರು ಇರು ಎಂದೆಂದಿಗೂ ನೀ ಕನ್ನಡವಾಗಿರು 💛❤️",
+        "font": "KarnataGTNExtraBold",
+        "weight": 800,
+        "color": "#FF6B6B"
+      },
+      {
+        "text": "ಓ ನನ್ನ ಚೇತನ, ಆಗು ನೀ ಅನಿಕೇತನ ✨",
+        "font": "TiroKannadaRegular",
+        "weight": 700,
+        "color": "#FDE68A"
+      },
+      {
+        "text": "ಮನುಜ ಮತ, ವಿಶ್ವಪಥ · ರಾಷ್ಟ್ರಕವಿ ಕುವೆಂಪು",
+        "font": "Padyakke",
+        "weight": 800,
+        "color": "#FFFFFF"
+      }
+    ],
+    "year_end": [
+      {
+        "text": "ಧನ್ಯವಾದಗಳು 2026 · ಸ್ವಾಗತ 2027 ✨",
+        "font": "DynaPuffBold",
+        "weight": 800,
+        "color": "#FACC15"
+      },
+      {
+        "text": "ಕಳೆದ ನೆನಪು ಸಿಹಿ, ಬರುವ ವರ್ಷ ಸವಿ 🎉",
+        "font": "SRIRAJU_Bold",
+        "weight": 700,
+        "color": "#38BDF8"
+      },
+      {
+        "text": "Goodbye 2026 · Welcome New Dreams ✨",
+        "font": "BerkshireSwashRegular",
+        "weight": 700,
+        "color": "#FDE68A"
+      }
+    ],
+    "new_year": [
+      {
+        "text": "ಹೊಸ ವರ್ಷ 2027 ರ ಹಾರ್ದಿಕ ಶುಭಾಶಯಗಳು ✨",
+        "font": "KarnataGTNBlack",
+        "weight": 800,
+        "color": "#FACC15"
+      },
+      {
+        "text": "ನವ ವರುಷ, ನವ ಹರುಷ, ನವ ಕನಸು 🌟",
+        "font": "SRIRAJU_Bold",
+        "weight": 700,
+        "color": "#FFFFFF"
+      },
+      {
+        "text": "Happy New Year 2027 · Fresh Chapter",
+        "font": "DynaPuffBold",
+        "weight": 700,
+        "color": "#38BDF8"
+      }
+    ],
+    "kambara_jayanti": [
+      {
+        "text": "ಜ್ಞಾನಪೀಠ ಪ್ರಶಸ್ತಿ ಪುರಸ್ಕೃತ ಚಂದ್ರಶೇಖರ ಕಂಬಾರ ಜಯಂತಿ 🙏",
+        "font": "Bendre",
+        "weight": 700,
+        "color": "#FACC15"
+      },
+      {
+        "text": "ಜಾನಪದ ಲೋಕದ ಮೇರು ಕವಿ ಕಂಬಾರರಿಗೆ ನಮನ ✨",
+        "font": "TiroKannadaRegular",
+        "weight": 700,
+        "color": "#FDE68A"
+      }
+    ],
+    "bm_shri_jayanti": [
+      {
+        "text": "ಕನ್ನಡ ಕಣ್ವ ಬಿ.ಎಂ. ಶ್ರೀಕಂಠಯ್ಯ ಜಯಂತಿ 🙏",
+        "font": "NotoSerifKannadaBlack",
+        "weight": 800,
+        "color": "#FACC15"
+      },
+      {
+        "text": "ಹೊಸಗನ್ನಡ ಸಾಹಿತ್ಯದ ಆಚಾರ್ಯ ಪುರುಷರಿಗೆ ನಮನ",
+        "font": "TiroKannadaRegular",
+        "weight": 700,
+        "color": "#F8FAFC"
+      }
+    ],
+    "vivekananda_youth_day": [
+      {
+        "text": "ಏಳಿ ಎದ್ದೇಳಿ ಗುರಿ ಮುಟ್ಟುವ ತನಕ ನಿಲ್ಲದಿರಿ 🔥",
+        "font": "KarnataGTNExtraBold",
+        "weight": 800,
+        "color": "#FB923C"
+      },
+      {
+        "text": "ಸ್ವಾಮಿ ವಿವೇಕಾನಂದ ಜಯಂತಿ · ರಾಷ್ಟ್ರೀಯ ಯುವ ದಿನ 🙏",
+        "font": "Anek-ExtraBold",
+        "weight": 800,
+        "color": "#FACC15"
+      }
+    ],
+    "pattadakal_utsav": [
+      {
+        "text": "ಪಟ್ಟದಕಲ್ಲು ನೃತ್ಯೋತ್ಸವ · ಚಾಲುಕ್ಯ ವೈಭವ 🏛️",
+        "font": "Kanishka",
+        "weight": 700,
+        "color": "#FDE68A"
+      },
+      {
+        "text": "ಭೋಗಿ ಹಬ್ಬದ ಸಂಭ್ರಮ, ಹೊಸ ಬೆಳಕಿನ ಸ್ವಾಗತ ✨",
+        "font": "AnchuKannadaRegular",
+        "weight": 700,
+        "color": "#FACC15"
+      }
+    ],
+    "sankranti": [
+      {
+        "text": "ಮಕರ ಸಂಕ್ರಾಂತಿಯ ಹಾರ್ದಿಕ ಶುಭಾಶಯಗಳು 🪁",
+        "font": "KarnataGTNBlack",
+        "weight": 800,
+        "color": "#FACC15"
+      },
+      {
+        "text": "ಎಳ್ಳು ಬೆಲ್ಲ ತಿಂದು ಒಳ್ಳೆಯ ಮಾತನಾಡಿ 🌾",
+        "font": "BenneRegular",
+        "weight": 700,
+        "color": "#FDE68A"
+      },
+      {
+        "text": "ಸುಗ್ಗಿ ಹಬ್ಬದ ಸಂಭ್ರಮ ಮನೆ ತುಂಬಲಿ ✨",
+        "font": "SRIRAJU_Bold",
+        "weight": 700,
+        "color": "#34D399"
+      }
+    ],
+    "subhas_bose_jayanti": [
+      {
+        "text": "ಜೈ ಹಿಂದ್ · ನೇತಾಜಿ ಸುಭಾಷ್ ಚಂದ್ರ ಬೋಸ್ ಜಯಂತಿ 🇮🇳",
+        "font": "KarnataGTNBlack",
+        "weight": 800,
+        "color": "#FB923C"
+      }
+    ],
+    "republic_day": [
+      {
+        "text": "ಗಣರಾಜ್ಯೋತ್ಸವದ ಹಾರ್ದಿಕ ಶುಭಾಶಯಗಳು 🇮🇳",
+        "font": "KarnataGTNExtraBold",
+        "weight": 800,
+        "color": "#FACC15"
+      },
+      {
+        "text": "ಜಯ ಭಾರತ ಜನನಿಯ ತನುಜಾತೆ 💛❤️",
+        "font": "Kuvempu",
+        "weight": 700,
+        "color": "#FFFFFF"
+      },
+      {
+        "text": "ನಮ್ಮ ಸಂವಿಧಾನ, ನಮ್ಮ ಹೆಮ್ಮೆ",
+        "font": "Anek-Bold",
+        "weight": 700,
+        "color": "#34D399"
+      }
+    ],
+    "ks_narasimha_jayanti": [
+      {
+        "text": "ಮೈಸೂರು ಮಲ್ಲಿಗೆ ಕವಿ ಕೆ.ಎಸ್. ನರಸಿಂಹಸ್ವಾಮಿ ಜಯಂತಿ 🌸",
+        "font": "Narasimha",
+        "weight": 700,
+        "color": "#FDE68A"
+      },
+      {
+        "text": "ಬಳೆಗಾರ ಚೆನ್ನಯ್ಯ ಬಾಗಿಲಿಗೆ ಬಂದಿಹನು · ಪ್ರೇಮ ಕವಿ ನಮನ",
+        "font": "ಕನ್ನಡ ಕೈ ಬರಹ",
+        "weight": 600,
+        "color": "#F472B6"
+      }
+    ],
+    "bendre_jayanti": [
+      {
+        "text": "ವರಕವಿ ದ.ರಾ. ಬೇಂದ್ರೆ ಜಯಂತಿ · ಅಂಬಿಕಾತನಯದತ್ತ 🙏",
+        "font": "Bendre",
+        "weight": 800,
+        "color": "#FACC15"
+      },
+      {
+        "text": "ಕುಣಿಯೋಣು ಬಾರಾ ಕುಣಿಯೋಣು ಬಾ · ನಾದಲೀಲೆ ಕವಿ",
+        "font": "TiroKannadaRegular",
+        "weight": 700,
+        "color": "#FDE68A"
+      }
+    ],
+    "siddalingaiah_jayanti": [
+      {
+        "text": "ಬಂಡಾಯ ಕವಿ ಡಾ. ಸಿದ್ದಲಿಂಗಯ್ಯ ಜಯಂತಿ 🙏",
+        "font": "KarnataGTNBold",
+        "weight": 700,
+        "color": "#FB923C"
+      },
+      {
+        "text": "ಇಕ್ರಲಾ ವದೀರ್ಲಾ · ಸಮಾನತೆಯ ದನಿಗೆ ನಮನ 🔥",
+        "font": "Anek-ExtraBold",
+        "weight": 800,
+        "color": "#FACC15"
+      }
+    ],
+    "nissar_ahmed_jayanti": [
+      {
+        "text": "ನಿತ್ಯೋತ್ಸವ ಕವಿ ಕೆ.ಎಸ್. ನಿಸಾರ್ ಅಹಮದ್ ಜಯಂತಿ 🙏",
+        "font": "BenneRegular",
+        "weight": 700,
+        "color": "#FACC15"
+      },
+      {
+        "text": "ಜೋಗದ ಸಿರಿ ಬೆಳಕಿನಲ್ಲಿ · ನಿತ್ಯೋತ್ಸವ ತಾಯೆ 🌿",
+        "font": "ATSBandipura",
+        "weight": 700,
+        "color": "#34D399"
+      }
+    ],
+    "purandara_aradhana": [
+      {
+        "text": "ಕರ್ನಾಟಕ ಸಂಗೀತ ಪಿತಾಮಹ ಪುರಂದರದಾಸ ಆರಾಧನೆ 🎶",
+        "font": "AnchuKannadaRegular",
+        "weight": 700,
+        "color": "#FACC15"
+      },
+      {
+        "text": "ಭಾಗ್ಯದ ಲಕ್ಷ್ಮಿ ಬಾರಮ್ಮ · ದಾಸ ಶ್ರೇಷ್ಠರಿಗೆ ನಮನ 🙏",
+        "font": "TiroKannadaRegular",
+        "weight": 700,
+        "color": "#FDE68A"
+      }
+    ],
+    "shivarudrappa_jayanti": [
+      {
+        "text": "ರಾಷ್ಟ್ರಕವಿ ಜಿ.ಎಸ್. ಶಿವರುದ್ರಪ್ಪ ಜಯಂತಿ 🙏",
+        "font": "NotoSerifKannadaBold",
+        "weight": 700,
+        "color": "#FACC15"
+      },
+      {
+        "text": "ಎಲ್ಲೋ ಹುಡುಕಿದೆ ಇಲ್ಲದ ದೇವರ · ಸಮನ್ವಯ ಕವಿ ನಮನ ✨",
+        "font": "BenneRegular",
+        "weight": 600,
+        "color": "#FFFFFF"
+      }
+    ],
+    "vaidehi_jayanti": [
+      {
+        "text": "ಕನ್ನಡದ ಶ್ರೇಷ್ಠ ಕಥೆಗಾರ್ತಿ ವೈದೇಹಿ ಜಯಂತಿ 🙏",
+        "font": "ಕನ್ನಡ ಕೈ ಬರಹ",
+        "weight": 600,
+        "color": "#F472B6"
+      }
+    ],
+    "ratha_saptami": [
+      {
+        "text": "ರಥ ಸಪ್ತಮಿಯ ಶುಭಾಶಯಗಳು · ಸೂರ್ಯ ನಾರಾಯಣ ಕೃಪೆ ☀️",
+        "font": "SRIRAJU_Bold",
+        "weight": 800,
+        "color": "#FACC15"
+      }
+    ],
+    "valentines": [
+      {
+        "text": "ಒಲವೇ ಜೀವನ ಸಾಕ್ಷಾತ್ಕಾರ ❤️",
+        "font": "Narasimha",
+        "weight": 700,
+        "color": "#FF6B6B"
+      },
+      {
+        "text": "ನೀನಿರಲು ಜೊತೆಗೆ ಬದುಕೇ ಹಬ್ಬ ✨",
+        "font": "ಕನ್ನಡ ಕೈ ಬರಹ",
+        "weight": 600,
+        "color": "#F472B6"
+      },
+      {
+        "text": "ಪ್ರೇಮ ಸಾಗರದ ಅಲೆಗಳು 💕",
+        "font": "BerkshireSwashRegular",
+        "weight": 700,
+        "color": "#FDE68A"
+      }
+    ],
+    "madhva_navami": [
+      {
+        "text": "ಶ್ರೀ ಮಧ್ವ ನವಮಿಯ ಶುಭಾಶಯಗಳು · ಶ್ರೀ ಗುರುಭ್ಯೋ ನಮಃ 🙏",
+        "font": "AnchuKannadaRegular",
+        "weight": 700,
+        "color": "#FDE68A"
+      }
+    ],
+    "adiga_jayanti": [
+      {
+        "text": "ನವ್ಯ ಕಾವ್ಯದ ಹರಿಕಾರ ಗೋಪಾಲಕೃಷ್ಣ ಅಡಿಗ ಜಯಂತಿ 🙏",
+        "font": "Adiga",
+        "weight": 700,
+        "color": "#FACC15"
+      }
+    ],
+    "sarvajna_jayanti": [
+      {
+        "text": "ತ್ರಿಪದಿ ಬ್ರಹ್ಮ ಕವಿ ಸರ್ವಜ್ಞ ಜಯಂತಿ 🙏",
+        "font": "KarnataGTNBold",
+        "weight": 700,
+        "color": "#FACC15"
+      },
+      {
+        "text": "ಸರ್ವಜ್ಞನೆಂಬುವನು ಗರ್ವದಿಂದಾದವನೆ · ಮಹಾಕವಿಗೆ ನಮನ",
+        "font": "TiroKannadaRegular",
+        "weight": 700,
+        "color": "#FDE68A"
+      }
+    ],
+    "mother_language_day": [
+      {
+        "text": "ಮಾತೃಭಾಷೆ ಕನ್ನಡವೇ ನಮ್ಮ ಉಸಿರು 💛❤️",
+        "font": "Kuvempu",
+        "weight": 800,
+        "color": "#FACC15"
+      },
+      {
+        "text": "ವಿಶ್ವ ಮಾತೃಭಾಷಾ ದಿನದ ಶುಭಾಶಯಗಳು",
+        "font": "Anek-Bold",
+        "weight": 700,
+        "color": "#FFFFFF"
+      }
+    ],
+    "science_day": [
+      {
+        "text": "ವಿಜ್ಞಾನವೇ ಪ್ರಗತಿಯ ದಾರಿ · ರಾಷ್ಟ್ರೀಯ ವಿಜ್ಞಾನ ದಿನ 🔬",
+        "font": "ATSSquareBold",
+        "weight": 700,
+        "color": "#38BDF8"
+      }
+    ],
+    "shivaratri": [
+      {
+        "text": "ಓಂ ನಮಃ ಶಿವಾಯ 🔱 ಮಹಾ ಶಿವರಾತ್ರಿ ಶುಭಾಶಯಗಳು",
+        "font": "AnchuKannadaRegular",
+        "weight": 800,
+        "color": "#FACC15"
+      },
+      {
+        "text": "ಹರ ಹರ ಮಹಾದೇವ · ಮನಕೆ ಶಾಂತಿ ✨",
+        "font": "SRIRAJU_Bold",
+        "weight": 700,
+        "color": "#FFFFFF"
+      },
+      {
+        "text": "ಜಾಗರಣೆಯ ರಾತ್ರಿ, ಶಿವ ನಾಮ ಸ್ಮರಣೆ 🪔",
+        "font": "TiroKannadaRegular",
+        "weight": 700,
+        "color": "#38BDF8"
+      }
+    ],
+    "shishunala_sharif_jayanti": [
+      {
+        "text": "ತತ್ವಪದ ಕವಿ ಸಂತ ಶಿಶುನಾಳ ಶರೀಫ ಜಯಂತಿ 🙏",
+        "font": "Bendre",
+        "weight": 700,
+        "color": "#FACC15"
+      },
+      {
+        "text": "ಕೋಡಗನ ಕೋಳಿ ನುಂಗಿತ್ತಾ · ಭಾವೈಕ್ಯತೆಯ ದೀಪ ✨",
+        "font": "Hubballi",
+        "weight": 700,
+        "color": "#FDE68A"
+      }
+    ],
+    "womens_day": [
+      {
+        "text": "ಹೆಣ್ಣು ಸಮಾಜದ ಕಣ್ಣು · ಮಹಿಳಾ ದಿನಾಚರಣೆ ಶುಭಾಶಯ 🌸",
+        "font": "ಕನ್ನಡ ಕೈ ಬರಹ",
+        "weight": 700,
+        "color": "#F472B6"
+      },
+      {
+        "text": "ಸಬಲೆ, ಸಾಧಕಿ, ಸ್ಪೂರ್ತಿಗೆ ನಮನ ✨",
+        "font": "Anek-Bold",
+        "weight": 700,
+        "color": "#FACC15"
+      }
+    ],
+    "lankesh_jayanti": [
+      {
+        "text": "ನಿರ್ಭೀತ ಪತ್ರಕರ್ತ, ಬರಹಗಾರ ಪಿ. ಲಂಕೇಶ್ ಜಯಂತಿ 🙏",
+        "font": "KarnataGTNMedium",
+        "weight": 700,
+        "color": "#FFFFFF"
+      }
+    ],
+    "ramzan_eid": [
+      {
+        "text": "ಈದ್ ಮುಬಾರಕ್ · ರಂಜಾನ್ ಹಬ್ಬದ ಶುಭಾಶಯಗಳು 🌙✨",
+        "font": "SRIRAJU_Bold",
+        "weight": 800,
+        "color": "#34D399"
+      },
+      {
+        "text": "ಪ್ರೀತಿ, ಶಾಂತಿ ಮತ್ತು ಸೌಹಾರ್ದತೆ ಸದಾ ಇರಲಿ 🤲",
+        "font": "TiroKannadaRegular",
+        "weight": 700,
+        "color": "#FDE68A"
+      }
+    ],
+    "dvg_jayanti": [
+      {
+        "text": "ಮಂಕುತಿಮ್ಮನ ಕಗ್ಗದ ಕವಿ ಡಿ.ವಿ.ಜಿ. ಜಯಂತಿ 🙏",
+        "font": "NotoSerifKannadaBlack",
+        "weight": 800,
+        "color": "#FACC15"
+      },
+      {
+        "text": "ಬದುಕು ಜಟಕಾ ಬಂಡಿ, ವಿಧಿ ಅದರ ಸಾಹೇಬ ✨",
+        "font": "BenneRegular",
+        "weight": 700,
+        "color": "#FDE68A"
+      }
+    ],
+    "puthina_jayanti": [
+      {
+        "text": "ಗೇಯನಾಟಕ ಕವಿ ಪು.ತಿ.ನ. ಜಯಂತಿ 🙏",
+        "font": "Puthina",
+        "weight": 700,
+        "color": "#FDE68A"
+      }
+    ],
+    "puneeth_jayanti": [
+      {
+        "text": "ಪವರ್ ಸ್ಟಾರ್ ಪುನೀತ್ ರಾಜ್‌ಕುಮಾರ್ ಜಯಂತಿ ❤️✨",
+        "font": "KarnataGTNBlack",
+        "weight": 800,
+        "color": "#FACC15"
+      },
+      {
+        "text": "ಸದಾ ಹಸನ್ಮುಖಿ ಅಪ್ಪು, ಕೋಟಿ ಹೃದಯಗಳ ರಾಜಕುಮಾರ 🌟",
+        "font": "SRIRAJU_Bold",
+        "weight": 700,
+        "color": "#FFFFFF"
+      }
+    ],
+    "holi": [
+      {
+        "text": "ಬಣ್ಣಗಳ ಹಬ್ಬ ಹೋಳಿ ಶುಭಾಶಯಗಳು 🎨",
+        "font": "DynaPuffBold",
+        "weight": 800,
+        "color": "#FF6B6B"
+      },
+      {
+        "text": "ಬದುಕಿನಲ್ಲಿ ಸಂತಸದ ಬಣ್ಣ ತುಂಬಲಿ ✨",
+        "font": "SRIRAJU_Bold",
+        "weight": 700,
+        "color": "#FACC15"
+      },
+      {
+        "text": "ಹೋಳಿ ಸಂಭ್ರಮ · ನಗು ಹಂಚೋಣ 🌈",
+        "font": "Akaya",
+        "weight": 700,
+        "color": "#38BDF8"
+      }
+    ],
+    "govinda_pai_jayanti": [
+      {
+        "text": "ಪ್ರಥಮ ರಾಷ್ಟ್ರಕವಿ ಎಂ. ಗೋವಿಂದ ಪೈ ಜಯಂತಿ 🙏",
+        "font": "NotoSerifKannadaBold",
+        "weight": 700,
+        "color": "#FACC15"
+      }
+    ],
+    "good_friday": [
+      {
+        "text": "ಗುಡ್ ಫ್ರೈಡೇ · ಕ್ಷಮೆ, ಕರುಣೆ ಮತ್ತು ಶಾಂತಿ ✝️",
+        "font": "UncialAntiquaRegular",
+        "weight": 700,
+        "color": "#E2E8F0"
+      }
+    ],
+    "easter": [
+      {
+        "text": "ಹ್ಯಾಪಿ ಈಸ್ಟರ್ · ಹೊಸ ಭರವಸೆ ಮತ್ತು ಬೆಳಕು ✨",
+        "font": "BerkshireSwashRegular",
+        "weight": 700,
+        "color": "#FACC15"
+      }
+    ],
+    "ugadi": [
+      {
+        "text": "ಯುಗಾದಿ ಹಬ್ಬದ ಹಾರ್ದಿಕ ಶುಭಾಶಯಗಳು 🌿",
+        "font": "Padyakke",
+        "weight": 800,
+        "color": "#FACC15"
+      },
+      {
+        "text": "ಬೇವು ಬೆಲ್ಲ ಬದುಕಿನ ಸಿಹಿ ಕಹಿ ಸಾರ 🥭",
+        "font": "BenneRegular",
+        "weight": 700,
+        "color": "#A7F3D0"
+      },
+      {
+        "text": "ಹೊಸ ಯುಗ, ಹೊಸ ಕನಸು, ಹೊಸ ಬೆಳಕು ✨",
+        "font": "KarnataGTNExtraBold",
+        "weight": 800,
+        "color": "#FFFFFF"
+      }
+    ],
+    "ambedkar_jayanti": [
+      {
+        "text": "ಡಾ. ಬಿ.ಆರ್. ಅಂಬೇಡ್ಕರ್ ಜಯಂತಿ 🙏",
+        "font": "KarnataGTNBlack",
+        "weight": 800,
+        "color": "#38BDF8"
+      },
+      {
+        "text": "ಶಿಕ್ಷಣ, ಸಂಘಟನೆ, ಹೋರಾಟ · ಸಮಾನತೆಯ ದೀಪ",
+        "font": "Anek-ExtraBold",
+        "weight": 800,
+        "color": "#FACC15"
+      }
+    ],
+    "rama_navami": [
+      {
+        "text": "ಶ್ರೀ ರಾಮ ನವಮಿಯ ಹಾರ್ದಿಕ ಶುಭಾಶಯಗಳು 🏹",
+        "font": "SRIRAJU_Bold",
+        "weight": 800,
+        "color": "#FB923C"
+      },
+      {
+        "text": "ಜೈ ಶ್ರೀ ರಾಮ್ · ಪಾನಕ ಕೋಸಂಬರಿ ಸವಿ 🙏",
+        "font": "AnchuKannadaRegular",
+        "weight": 700,
+        "color": "#FACC15"
+      }
+    ],
+    "mahavir_jayanti": [
+      {
+        "text": "ಅಹಿಂಸಾ ಪರಮೋ ಧರ್ಮಃ · ಮಹಾವೀರ ಜಯಂತಿ ಶುಭಾಶಯ 🙏",
+        "font": "TiroKannadaRegular",
+        "weight": 700,
+        "color": "#FDE68A"
+      }
+    ],
+    "bengaluru_karaga": [
+      {
+        "text": "ಐತಿಹಾಸಿಕ ಬೆಂಗಳೂರು ಕರಗ ಮಹೋತ್ಸವದ ಶುಭಾಶಯ 🌸",
+        "font": "KarnataGTNBlack",
+        "weight": 800,
+        "color": "#FACC15"
+      },
+      {
+        "text": "ಜೈ ಹನುಮಾನ್ · ಹನುಮ ಜಯಂತಿ ಶುಭಾಶಯಗಳು 🙏",
+        "font": "SRIRAJU_Bold",
+        "weight": 800,
+        "color": "#FB923C"
+      }
+    ],
+    "akkamahadevi_jayanti": [
+      {
+        "text": "ವಚನಕಾರ್ತಿ ಅಕ್ಕಮಹಾದೇವಿ ಜಯಂತಿ 🙏",
+        "font": "AnchuKannadaRegular",
+        "weight": 700,
+        "color": "#FDE68A"
+      },
+      {
+        "text": "ಬೆಟ್ಟದ ಮೇಲೊಂದು ಮನೆಯ ಮಾಡಿ · ಚೆನ್ನಮಲ್ಲಿಕಾರ್ಜುನ ✨",
+        "font": "TiroKannadaRegular",
+        "weight": 600,
+        "color": "#FFFFFF"
+      }
+    ],
+    "earth_day": [
+      {
+        "text": "ಭೂಮಿ ಉಳಿಸಿ, ಹಸಿರು ಬೆಳೆಸಿ 🌍🌿",
+        "font": "ATSBandipura",
+        "weight": 700,
+        "color": "#34D399"
+      }
+    ],
+    "rajkumar_jayanti": [
+      {
+        "text": "ನಟಸಾರ್ವಭೌಮ ಡಾ. ರಾಜ್‌ಕುಮಾರ್ ಜಯಂತಿ 👑💛❤️",
+        "font": "KarnataGTNBlack",
+        "weight": 800,
+        "color": "#FACC15"
+      },
+      {
+        "text": "ಅಭಿಮಾನಿ ದೇವರುಗಳ ನೆಚ್ಚಿನ ಅಣ್ಣಾವ್ರಿಗೆ ನಮನ 🙏",
+        "font": "Padyakke",
+        "weight": 800,
+        "color": "#FFFFFF"
+      }
+    ],
+    "labour_day": [
+      {
+        "text": "ಶ್ರಮವೇ ಜಯದ ಮೂಲ · ಕಾರ್ಮಿಕ ದಿನಾಚರಣೆ 💪",
+        "font": "KarnataGTNExtraBold",
+        "weight": 800,
+        "color": "#FACC15"
+      }
+    ],
+    "kasapa_day": [
+      {
+        "text": "ಕನ್ನಡ ಸಾಹಿತ್ಯ ಪರಿಷತ್ ಸ್ಥಾಪನಾ ದಿನ 💛❤️",
+        "font": "Kuvempu",
+        "weight": 800,
+        "color": "#FACC15"
+      },
+      {
+        "text": "ಕನ್ನಡ ಕಟ್ಟುವ ಕೆಲಸಕ್ಕೆ ನಿತ್ಯ ನಮನ 🙏",
+        "font": "TiroKannadaRegular",
+        "weight": 700,
+        "color": "#FFFFFF"
+      }
+    ],
+    "basava_jayanti": [
+      {
+        "text": "ಕಾಯಕವೇ ಕೈಲಾಸ · ಬಸವ ಜಯಂತಿಯ ಶುಭಾಶಯಗಳು 🙏",
+        "font": "KarnataGTNBlack",
+        "weight": 800,
+        "color": "#FACC15"
+      },
+      {
+        "text": "ಇವ ನಮ್ಮವ, ಇವ ನಮ್ಮವ · ವಿಶ್ವಗುರು ಬಸವಣ್ಣ ✨",
+        "font": "AnchuKannadaRegular",
+        "weight": 700,
+        "color": "#FDE68A"
+      }
+    ],
+    "akshaya_tritiya": [
+      {
+        "text": "ಅಕ್ಷಯ ತೃತೀಯದ ಶುಭಾಶಯ · ಅಕ್ಷಯ ಸುಖ ಶಾಂತಿ ✨",
+        "font": "SRIRAJU_Bold",
+        "weight": 800,
+        "color": "#FACC15"
+      }
+    ],
+    "mothers_day": [
+      {
+        "text": "ಅಮ್ಮ ಎಂದರೆ ಪ್ರೀತಿಯ ಕಡಲು ❤️",
+        "font": "ಕನ್ನಡ ಕೈ ಬರಹ",
+        "weight": 700,
+        "color": "#F472B6"
+      },
+      {
+        "text": "ನನ್ನ ಮೊದಲ ಗುರು, ನನ್ನ ಅಮ್ಮ · ಅಮ್ಮಂದಿರ ದಿನ 🌸",
+        "font": "Narasimha",
+        "weight": 700,
+        "color": "#FDE68A"
+      }
+    ],
+    "shankara_ramanuja_jayanti": [
+      {
+        "text": "ಆದಿ ಶಂಕರ ಹಾಗೂ ರಾಮಾನುಜಾಚಾರ್ಯ ಜಯಂತಿ ನಮನ 🙏",
+        "font": "TiroKannadaRegular",
+        "weight": 700,
+        "color": "#FDE68A"
+      }
+    ],
+    "bakrid": [
+      {
+        "text": "ಈದ್ ಮುಬಾರಕ್ · ಬಕ್ರೀದ್ ಹಬ್ಬದ ಶುಭಾಶಯಗಳು 🌙",
+        "font": "SRIRAJU_Bold",
+        "weight": 700,
+        "color": "#34D399"
+      }
+    ],
+    "karnad_jayanti": [
+      {
+        "text": "ನಾಟಕಕಾರ, ಜ್ಞಾನಪೀಠಿ ಗಿರೀಶ್ ಕಾರ್ನಾಡ್ ಜಯಂತಿ 🙏",
+        "font": "Karnad",
+        "weight": 700,
+        "color": "#FACC15"
+      }
+    ],
+    "buddha_purnima": [
+      {
+        "text": "ಶಾಂತಿ, ಕರುಣೆ, ಜ್ಞಾನದ ಬೆಳಕು · ಬುದ್ಧ ಪೂರ್ಣಿಮೆ 🙏",
+        "font": "TiroKannadaRegular",
+        "weight": 700,
+        "color": "#FDE68A"
+      }
+    ],
+    "nalwadi_jayanti": [
+      {
+        "text": "ರಾಜರ್ಷಿ ನಾಲ್ವಡಿ ಕೃಷ್ಣರಾಜ ಒಡೆಯರ್ ಜಯಂತಿ 👑🙏",
+        "font": "Kanishka",
+        "weight": 800,
+        "color": "#FACC15"
+      },
+      {
+        "text": "ಮೈಸೂರು ರಾಜ್ಯದ ಭಾಗ್ಯವಿಧಾತರಿಗೆ ನಮನ ✨",
+        "font": "NotoSerifKannadaBold",
+        "weight": 700,
+        "color": "#FFFFFF"
+      }
+    ],
+    "environment_day": [
+      {
+        "text": "ಹಸಿರು ನಮ್ಮ ಉಸಿರು · ವಿಶ್ವ ಪರಿಸರ ದಿನ 🌿",
+        "font": "BandipurOne",
+        "weight": 700,
+        "color": "#34D399"
+      }
+    ],
+    "masti_jayanti": [
+      {
+        "text": "ಕನ್ನಡದ ಆಸ್ತಿ ಮಾಸ್ತಿ ವೆಂಕಟೇಶ ಅಯ್ಯಂಗಾರ್ ಜಯಂತಿ 🙏",
+        "font": "Maasthi",
+        "weight": 700,
+        "color": "#FACC15"
+      }
+    ],
+    "muharram": [
+      {
+        "text": "ತ್ಯಾಗ ಮತ್ತು ಸತ್ಯದ ಹಾದಿ · ಮೊಹರಂ 🙏",
+        "font": "TiroKannadaRegular",
+        "weight": 700,
+        "color": "#E2E8F0"
+      }
+    ],
+    "fathers_day": [
+      {
+        "text": "ಬದುಕಿನ ಆಧಾರಸ್ತಂಭ ಅಪ್ಪ · ಅಪ್ಪಂದಿರ ದಿನ ❤️",
+        "font": "KarnataGTNBold",
+        "weight": 700,
+        "color": "#38BDF8"
+      },
+      {
+        "text": "ಅಪ್ಪನ ಬೆವರೇ ಮಕ್ಕಳ ಭವಿಷ್ಯ 🙏",
+        "font": "BenneRegular",
+        "weight": 700,
+        "color": "#FDE68A"
+      }
+    ],
+    "yoga_day": [
+      {
+        "text": "ಯೋಗದಿಂದ ಆರೋಗ್ಯ, ಮನಕೆ ಶಾಂತಿ 🧘✨",
+        "font": "Anek-Bold",
+        "weight": 700,
+        "color": "#34D399"
+      }
+    ],
+    "kempegowda_jayanti": [
+      {
+        "text": "ಬೆಂಗಳೂರು ನಿರ್ಮಾತೃ ನಾಡಪ್ರಭು ಕೆಂಪೇಗೌಡ ಜಯಂತಿ 👑",
+        "font": "KarnataGTNBlack",
+        "weight": 800,
+        "color": "#FACC15"
+      },
+      {
+        "text": "ನಮ್ಮ ಬೆಂಗಳೂರು · ಕೆಂಪೇಗೌಡರ ಕನಸಿನ ನಗರಿ ✨",
+        "font": "ATSSmooth",
+        "weight": 700,
+        "color": "#FFFFFF"
+      }
+    ],
+    "kanavi_jayanti": [
+      {
+        "text": "ಸಮನ್ವಯ ಕವಿ ಚೆನ್ನವೀರ ಕಣವಿ ಜಯಂತಿ 🙏",
+        "font": "BenneRegular",
+        "weight": 700,
+        "color": "#FDE68A"
+      }
+    ],
+    "aluru_jayanti": [
+      {
+        "text": "ಕರ್ನಾಟಕ ಕುಲಪುರೋಹಿತ ಆಲೂರು ವೆಂಕಟರಾವ್ ಜಯಂತಿ 💛❤️",
+        "font": "KarnataGTNBlack",
+        "weight": 800,
+        "color": "#FACC15"
+      },
+      {
+        "text": "ಕರ್ನಾಟಕ ಏಕೀಕರಣದ ರೂವಾರಿಗಳಿಗೆ ನಮನ 🙏",
+        "font": "TiroKannadaRegular",
+        "weight": 700,
+        "color": "#FF6B6B"
+      }
+    ],
+    "ashadha_ekadashi": [
+      {
+        "text": "ಆಷಾಢ ಏಕಾದಶಿ · ವಿಠ್ಠಲ ವಿಠ್ಠಲ ಪಾಂಡುರಂಗ 🙏",
+        "font": "AnchuKannadaRegular",
+        "weight": 700,
+        "color": "#FACC15"
+      }
+    ],
+    "guru_purnima": [
+      {
+        "text": "ಗುರು ಬ್ರಹ್ಮ ಗುರು ವಿಷ್ಣು · ಗುರು ಪೂರ್ಣಿಮೆ ನಮನ 🙏",
+        "font": "NotoSerifKannadaBlack",
+        "weight": 800,
+        "color": "#FACC15"
+      }
+    ],
+    "kailasam_jayanti": [
+      {
+        "text": "ಕನ್ನಡ ನಾಟಕ ಪ್ರಹಸನ ಪಿತಾಮಹ ಟಿ.ಪಿ. ಕೈಲಾಸಂ ಜಯಂತಿ 🎭",
+        "font": "Akaya",
+        "weight": 700,
+        "color": "#FDE68A"
+      }
+    ],
+    "friendship_day": [
+      {
+        "text": "ಗೆಳೆಯರೇ ಜೀವನದ ನಿಜವಾದ ಬೆಳಕು 🤝✨",
+        "font": "Anek-ExtraBold",
+        "weight": 800,
+        "color": "#38BDF8"
+      },
+      {
+        "text": "True Friendship Never Fades 💛",
+        "font": "DynaPuffBold",
+        "weight": 700,
+        "color": "#FACC15"
+      }
+    ],
+    "bheemana_amavasye": [
+      {
+        "text": "ಭೀಮನ ಅಮಾವಾಸ್ಯೆ · ಶಿವ ಪಾರ್ವತಿ ಕೃಪೆ ಸದಾ ಇರಲಿ 🙏",
+        "font": "AnchuKannadaRegular",
+        "weight": 700,
+        "color": "#FDE68A"
+      }
+    ],
+    "naga_panchami": [
+      {
+        "text": "ನಾಗ ಪಂಚಮಿ ಹಬ್ಬದ ಶುಭಾಶಯಗಳು · ಶ್ರಾವಣದ ಸಂಭ್ರಮ 🐍🪔",
+        "font": "SRIRAJU_Bold",
+        "weight": 800,
+        "color": "#34D399"
+      }
+    ],
+    "gokak_jayanti": [
+      {
+        "text": "ಜ್ಞಾನಪೀಠಿ ವಿ.ಕೃ. ಗೋಕಾಕ ಜಯಂತಿ · ಭಾರತ ಸಿಂಧು ರಶ್ಮಿ 🙏",
+        "font": "NotoSerifKannadaBold",
+        "weight": 700,
+        "color": "#FACC15"
+      }
+    ],
+    "varamahalakshmi": [
+      {
+        "text": "ವರಮಹಾಲಕ್ಷ್ಮಿ ಹಬ್ಬದ ಹಾರ್ದಿಕ ಶುಭಾಶಯಗಳು 🪔",
+        "font": "Padyakke",
+        "weight": 800,
+        "color": "#FACC15"
+      },
+      {
+        "text": "ಮನೆ ತುಂಬಾ ಸಿರಿಸಂಪದ, ನೆಮ್ಮದಿ 🌸",
+        "font": "TiroKannadaRegular",
+        "weight": 700,
+        "color": "#F472B6"
+      }
+    ],
+    "independence_day": [
+      {
+        "text": "ಸ್ವಾತಂತ್ರ್ಯ ದಿನಾಚರಣೆಯ ಶುಭಾಶಯಗಳು 🇮🇳",
+        "font": "KarnataGTNBlack",
+        "weight": 800,
+        "color": "#FACC15"
+      },
+      {
+        "text": "ವಂದೇ ಮಾತರಂ · ಭಾರತಾಂಬೆಗೆ ನಮನ 🙏",
+        "font": "SRIRAJU_Bold",
+        "weight": 800,
+        "color": "#34D399"
+      }
+    ],
+    "sangolli_rayanna_jayanti": [
+      {
+        "text": "ಕ್ರಾಂತಿವೀರ ಸಂಗೊಳ್ಳಿ ರಾಯಣ್ಣ ಜಯಂತಿ · ವೀರ ಕನ್ನಡಿಗ 🔥",
+        "font": "KarnataGTNExtraBold",
+        "weight": 800,
+        "color": "#FB923C"
+      }
+    ],
+    "milad_un_nabi": [
+      {
+        "text": "ಈದ್-ಎ-ಮಿಲಾದ್ ಶುಭಾಶಯಗಳು · ಶಾಂತಿ ಮತ್ತು ಕರುಣೆ 🌙",
+        "font": "TiroKannadaRegular",
+        "weight": 700,
+        "color": "#34D399"
+      }
+    ],
+    "raksha_bandhan": [
+      {
+        "text": "ರಕ್ಷಾ ಬಂಧನದ ಶುಭಾಶಯಗಳು 🧵",
+        "font": "ಕನ್ನಡ ಕೈ ಬರಹ",
+        "weight": 700,
+        "color": "#F472B6"
+      },
+      {
+        "text": "ಅಣ್ಣ ತಂಗಿಯರ ಅಮರ ಬಾಂಧವ್ಯ ❤️",
+        "font": "Narasimha",
+        "weight": 700,
+        "color": "#FDE68A"
+      }
+    ],
+    "bhyrappa_jayanti": [
+      {
+        "text": "ಸರಸ್ವತಿ ಸಮ್ಮಾನ್ ಪುರಸ್ಕೃತ ಎಸ್.ಎಲ್. ಭೈರಪ್ಪ ಜಯಂತಿ 🙏",
+        "font": "NotoSerifKannadaBlack",
+        "weight": 800,
+        "color": "#FDE68A"
+      }
+    ],
+    "janmashtami": [
+      {
+        "text": "ಶ್ರೀ ಕೃಷ್ಣ ಜನ್ಮಾಷ್ಟಮಿಯ ಶುಭಾಶಯಗಳು 🦚",
+        "font": "SRIRAJU_Bold",
+        "weight": 800,
+        "color": "#38BDF8"
+      },
+      {
+        "text": "ನಂದಗೋಕುಲದ ಕಂದನಿಗೆ ನಮನ · ಉಡುಪಿ ಕೃಷ್ಣ 🙏",
+        "font": "AnchuKannadaRegular",
+        "weight": 700,
+        "color": "#FACC15"
+      }
+    ],
+    "triveni_jayanti": [
+      {
+        "text": "ಮನೋವೈಜ್ಞಾನಿಕ ಕಾದಂಬರಿಕಾರ್ತಿ ತ್ರಿವೇಣಿ ಜಯಂತಿ 🙏",
+        "font": "BenneRegular",
+        "weight": 700,
+        "color": "#F472B6"
+      }
+    ],
+    "gowri_habba": [
+      {
+        "text": "ಸ್ವರ್ಣ ಗೌರಿ ಹಬ್ಬದ ಹಾರ್ದಿಕ ಶುಭಾಶಯಗಳು 🌸🪔",
+        "font": "Padyakke",
+        "weight": 800,
+        "color": "#FACC15"
+      },
+      {
+        "text": "ಬಾಗಿನ ಸಂಭ್ರಮ · ತಾಯಿ ಗೌರಿ ಅನುಗ್ರಹ 🙏",
+        "font": "TiroKannadaRegular",
+        "weight": 700,
+        "color": "#FDE68A"
+      }
+    ],
+    "kailpodh": [
+      {
+        "text": "ಕೊಡಗು ಕೈಲ್‌ಪೊದ್ ಹಬ್ಬದ ಶುಭಾಶಯಗಳು · ಕೊಡವ ಸಂಸ್ಕೃತಿ 🌿",
+        "font": "BandipurOne",
+        "weight": 800,
+        "color": "#34D399"
+      }
+    ],
+    "ganesha_chaturthi": [
+      {
+        "text": "ಗಣಪತಿ ಬಪ್ಪ ಮೋರೆಯಾ 🐘",
+        "font": "KarnataGTNBlack",
+        "weight": 800,
+        "color": "#FB923C"
+      },
+      {
+        "text": "ಗೌರಿ ಗಣೇಶ ಹಬ್ಬದ ಹಾರ್ದಿಕ ಶುಭಾಶಯಗಳು 🙏",
+        "font": "Padyakke",
+        "weight": 800,
+        "color": "#FACC15"
+      },
+      {
+        "text": "ವಿಘ್ನ ವಿನಾಯಕನ ಕೃಪೆ ಸದಾ ಇರಲಿ ✨",
+        "font": "SRIRAJU_Bold",
+        "weight": 700,
+        "color": "#FFFFFF"
+      }
+    ],
+    "teachers_day": [
+      {
+        "text": "ಗುರು ಬ್ರಹ್ಮ ಗುರು ವಿಷ್ಣು · ಶಿಕ್ಷಕರ ದಿನ ನಮನ 🙏",
+        "font": "TiroKannadaRegular",
+        "weight": 700,
+        "color": "#FACC15"
+      },
+      {
+        "text": "ಜ್ಞಾನ ದೀಪ ಬೆಳಗಿದ ಗುರುಗಳಿಗೆ ಶುಭಾಶಯಗಳು ✨",
+        "font": "Anek-Bold",
+        "weight": 700,
+        "color": "#FFFFFF"
+      }
+    ],
+    "tejaswi_jayanti": [
+      {
+        "text": "ಪ್ರಕೃತಿ, ಸಾಹಿತ್ಯ ಪ್ರೇಮಿ ಪೂರ್ಣಚಂದ್ರ ತೇಜಸ್ವಿ ಜಯಂತಿ 🌿📸",
+        "font": "Puchamthe",
+        "weight": 800,
+        "color": "#34D399"
+      },
+      {
+        "text": "ಮಲೆನಾಡಿನ ವಿಸ್ಮಯಗಳ ಕಥೆಗಾರ ತೇಜಸ್ವಿಗೆ ನಮನ",
+        "font": "ATSBandipura",
+        "weight": 700,
+        "color": "#FDE68A"
+      }
+    ],
+    "onam": [
+      {
+        "text": "ಹ್ಯಾಪಿ ಓಣಂ · ಸಮೃದ್ಧಿ ಮತ್ತು ಸಂತೋಷದ ಪೂಕಳಂ 🌸✨",
+        "font": "Akaya",
+        "weight": 700,
+        "color": "#FACC15"
+      }
+    ],
+    "visvesvaraya_jayanti": [
+      {
+        "text": "ಭಾರತ ರತ್ನ ಸರ್ ಎಂ. ವಿಶ್ವೇಶ್ವರಯ್ಯ ಜಯಂತಿ · ಎಂಜಿನಿಯರ್ಸ್ ದಿನ ⚙️",
+        "font": "ATSSquareBold",
+        "weight": 700,
+        "color": "#38BDF8"
+      }
+    ],
+    "vishwakarma_jayanti": [
+      {
+        "text": "ಸೃಷ್ಟಿ ಶಿಲ್ಪಿ ಶ್ರೀ ವಿಶ್ವಕರ್ಮ ಜಯಂತಿಯ ಶುಭಾಶಯಗಳು 🙏",
+        "font": "Kanishka",
+        "weight": 700,
+        "color": "#FACC15"
+      }
+    ],
+    "mahalaya_amavasye": [
+      {
+        "text": "ಮಹಾಲಯ ಅಮಾವಾಸ್ಯೆ · ಪಿತೃ ದೇವೋ ಭವ 🙏",
+        "font": "AnchuKannadaRegular",
+        "weight": 700,
+        "color": "#E2E8F0"
+      }
+    ],
+    "navratri_start": [
+      {
+        "text": "ಶರನ್ನವರಾತ್ರಿ ಶುಭಾಶಯಗಳು · ತಾಯಿ ದುರ್ಗೆ ಕೃಪೆ 🪔",
+        "font": "SRIRAJU_Bold",
+        "weight": 800,
+        "color": "#FB923C"
+      }
+    ],
+    "gandhi_jayanti": [
+      {
+        "text": "ಸತ್ಯ ಮತ್ತು ಅಹಿಂಸೆಯ ಹಾದಿ · ಗಾಂಧಿ ಜಯಂತಿ 🕊️",
+        "font": "TiroKannadaRegular",
+        "weight": 700,
+        "color": "#FFFFFF"
+      }
+    ],
+    "ayudha_pooja": [
+      {
+        "text": "ಆಯುಧ ಪೂಜೆ · ಕಾಯಕಕ್ಕೆ ಗೌರವ, ನಾಡಿಗೆ ಮಂಗಳ 🌸🪔",
+        "font": "KarnataGTNBlack",
+        "weight": 800,
+        "color": "#FACC15"
+      }
+    ],
+    "dasara": [
+      {
+        "text": "ಮೈಸೂರು ದಸರಾ ಮಹೋತ್ಸವದ ಶುಭಾಶಯಗಳು 👑",
+        "font": "KarnataGTNBlack",
+        "weight": 800,
+        "color": "#FACC15"
+      },
+      {
+        "text": "ನಾಡಹಬ್ಬ ದಸರಾ · ತಾಯಿ ಚಾಮುಂಡೇಶ್ವರಿ ಕೃಪೆ 🪔",
+        "font": "SRIRAJU_Bold",
+        "weight": 800,
+        "color": "#FB923C"
+      },
+      {
+        "text": "ವಿಜಯದಶಮಿ ಹಬ್ಬದ ಹಾರ್ದಿಕ ಶುಭಾಶಯಗಳು ✨",
+        "font": "Padyakke",
+        "weight": 800,
+        "color": "#FFFFFF"
+      }
+    ],
+    "karanth_jayanti": [
+      {
+        "text": "ಕಡಲತೀರದ ಭಾರ್ಗವ ಡಾ. ಶಿವರಾಮ ಕಾರಂತ ಜಯಂತಿ 🌊🙏",
+        "font": "Karantha",
+        "weight": 800,
+        "color": "#38BDF8"
+      },
+      {
+        "text": "ಯಕ್ಷಗಾನ, ಸಾಹಿತ್ಯದ ಮೇರು ಪರ್ವತ ಕಾರಂತರಿಗೆ ನಮನ",
+        "font": "TiroKannadaRegular",
+        "weight": 700,
+        "color": "#FDE68A"
+      }
+    ],
+    "valmiki_jayanti": [
+      {
+        "text": "ಆದಿಕವಿ ಮಹರ್ಷಿ ವಾಲ್ಮೀಕಿ ಜಯಂತಿಯ ಶುಭಾಶಯಗಳು 🙏",
+        "font": "NotoSerifKannadaBlack",
+        "weight": 800,
+        "color": "#FACC15"
+      }
+    ],
+    "tula_sankramana": [
+      {
+        "text": "ತುಲಾ ಸಂಕ್ರಮಣ · ತಾಯಿ ಕಾವೇರಿ ತೀರ್ಥೋದ್ಭವ ಶುಭಾಶಯಗಳು 🌊🙏",
+        "font": "ATSChikkamagaluru",
+        "weight": 700,
+        "color": "#38BDF8"
+      }
+    ],
+    "kittur_utsav": [
+      {
+        "text": "ಕಿತ್ತೂರು ಉತ್ಸವ · ವೀರರಾಣಿ ಕಿತ್ತೂರು ಚೆನ್ನಮ್ಮ ಜಯಂತಿ 🔥👑",
+        "font": "KarnataGTNExtraBold",
+        "weight": 800,
+        "color": "#FB923C"
+      }
+    ],
+    "naraka_chaturdashi": [
+      {
+        "text": "ನರಕ ಚತುರ್ದಶಿ · ಶುಭ ದೀಪಾವಳಿಯ ಮೊದಲ ಬೆಳಕು 🪔",
+        "font": "SRIRAJU_Bold",
+        "weight": 800,
+        "color": "#FACC15"
+      }
+    ],
+    "deepavali": [
+      {
+        "text": "ದೀಪಾವಳಿ ಹಬ್ಬದ ಹಾರ್ದಿಕ ಶುಭಾಶಯಗಳು 🪔✨",
+        "font": "Padyakke",
+        "weight": 800,
+        "color": "#FACC15"
+      },
+      {
+        "text": "ಬೆಳಕಿನ ಹಬ್ಬ ಬದುಕನ್ನು ಬೆಳಗಲಿ 🌟",
+        "font": "KarnataGTNBlack",
+        "weight": 800,
+        "color": "#FB923C"
+      },
+      {
+        "text": "ಕತ್ತಲೆಯಿಂದ ಬೆಳಕಿನೆಡೆಗೆ · ಶುಭ ದೀಪಾವಳಿ 🎆",
+        "font": "TiroKannadaRegular",
+        "weight": 700,
+        "color": "#FDE68A"
+      }
+    ],
+    "balipadyami": [
+      {
+        "text": "ದೀಪಾವಳಿ ಬಲಿಪಾಡ್ಯಮಿ · ಗೋ ಪೂಜೆ, ಮನೆಗೆ ಸಮೃದ್ಧಿ 🪔🐄",
+        "font": "AnchuKannadaRegular",
+        "weight": 700,
+        "color": "#FACC15"
+      }
+    ],
+    "rajyotsava": [
+      {
+        "text": "ಸಿರಿಗನ್ನಡಂ ಗೆಲ್ಗೆ · ಸಿರಿಗನ್ನಡಂ ಬಾಳ್ಗೆ 💛❤️",
+        "font": "Kuvempu",
+        "weight": 800,
+        "color": "#FACC15"
+      },
+      {
+        "text": "ಕನ್ನಡ ರಾಜ್ಯೋತ್ಸವದ ಹಾರ್ದಿಕ ಶುಭಾಶಯಗಳು 🟨🟥",
+        "font": "KarnataGTNBlack",
+        "weight": 800,
+        "color": "#FF6B6B"
+      },
+      {
+        "text": "ಎಲ್ಲಾದರು ಇರು ಎಂತಾದರು ಇರು ಎಂದೆಂದಿಗೂ ನೀ ಕನ್ನಡವಾಗಿರು",
+        "font": "Padyakke",
+        "weight": 800,
+        "color": "#FFFFFF"
+      },
+      {
+        "text": "ಹೆಸರಾಯಿತು ಕರ್ನಾಟಕ, ಉಸಿರಾಗಲಿ ಕನ್ನಡ 💛❤️",
+        "font": "Hubballi",
+        "weight": 700,
+        "color": "#FDE68A"
+      }
+    ],
+    "karthika_somavara": [
+      {
+        "text": "ಕಾರ್ತಿಕ ಸೋಮವಾರದ ಶುಭಾಶಯ · ಹರ ಹರ ಮಹಾದೇವ 🪔🔱",
+        "font": "AnchuKannadaRegular",
+        "weight": 700,
+        "color": "#FDE68A"
+      }
+    ],
+    "hampi_utsava": [
+      {
+        "text": "ಹಂಪಿ ಉತ್ಸವ · ವಿಜಯನಗರ ಸಾಮ್ರಾಜ್ಯದ ಗತವೈಭವ 🏛️✨",
+        "font": "Kanishka",
+        "weight": 800,
+        "color": "#FACC15"
+      }
+    ],
+    "shankarnag_jayanti": [
+      {
+        "text": "ಕರಾಟೆ ಕಿಂಗ್, ಕನಸುಗಾರ ಶಂಕರ್ ನಾಗ್ ಜಯಂತಿ 🎬🔥",
+        "font": "ATSDotBold",
+        "weight": 800,
+        "color": "#FACC15"
+      },
+      {
+        "text": "ಮಾಲ್ಗುಡಿ ಡೇಸ್ ನೆನಪಿನ ಆಟೋ ರಾಜನಿಗೆ ನಮನ 🛺",
+        "font": "Anek-ExtraBold",
+        "weight": 700,
+        "color": "#FFFFFF"
+      }
+    ],
+    "tulsi_vivaha": [
+      {
+        "text": "ತುಳಸಿ ವಿವಾಹ · ಕಾರ್ತಿಕ ದೀಪೋತ್ಸವದ ಶುಭಾಶಯ 🌿🪔",
+        "font": "TiroKannadaRegular",
+        "weight": 700,
+        "color": "#34D399"
+      }
+    ],
+    "childrens_day": [
+      {
+        "text": "ಮಕ್ಕಳ ನಗುವೇ ದೇವರ ನಗು · ಮಕ್ಕಳ ದಿನಾಚರಣೆ 🌟",
+        "font": "DynaPuffBold",
+        "weight": 700,
+        "color": "#FACC15"
+      }
+    ],
+    "guru_nanak_jayanti": [
+      {
+        "text": "ಗುರು ನಾನಕ್ ಜಯಂತಿ · ಸತ್ ನಾಮ್ ವಾಹೇಗುರು 🙏✨",
+        "font": "NotoSerifKannadaBold",
+        "weight": 700,
+        "color": "#FDE68A"
+      }
+    ],
+    "kanaka_jayanti": [
+      {
+        "text": "ಕುಲ ಕುಲವೆಂದು ಹೊಡೆದಾಡದಿರಿ · ಕನಕದಾಸ ಜಯಂತಿ 🙏",
+        "font": "AnchuKannadaRegular",
+        "weight": 800,
+        "color": "#FACC15"
+      },
+      {
+        "text": "ದಾಸ ಶ್ರೇಷ್ಠ ಕನಕದಾಸರಿಗೆ ಶತ ನಮನ 🎶🪔",
+        "font": "KarnataGTNBold",
+        "weight": 700,
+        "color": "#FDE68A"
+      }
+    ],
+    "kadalekai_parishe": [
+      {
+        "text": "ಬಸವನಗುಡಿ ಕಡಲೆಕಾಯಿ ಪರಿಷೆ · ಬೆಂಗಳೂರಿನ ಹಬ್ಬ 🥜✨",
+        "font": "ATSSmooth",
+        "weight": 800,
+        "color": "#FACC15"
+      },
+      {
+        "text": "ಕಡೆ ಕಾರ್ತಿಕ ಸೋಮವಾರದ ದೀಪೋತ್ಸವ 🪔",
+        "font": "TiroKannadaRegular",
+        "weight": 700,
+        "color": "#FDE68A"
+      }
+    ],
+    "puttanna_jayanti": [
+      {
+        "text": "ಚಿತ್ರಬ್ರಹ್ಮ ಪುಟ್ಟಣ್ಣ ಕಣಗಾಲ್ ಜಯಂತಿ 🎬✨",
+        "font": "SRIRAJU_Bold",
+        "weight": 800,
+        "color": "#FACC15"
+      }
+    ],
+    "ananthamurthy_jayanti": [
+      {
+        "text": "ಜ್ಞಾನಪೀಠಿ ಯು.ಆರ್. ಅನಂತಮೂರ್ತಿ ಜಯಂತಿ 🙏",
+        "font": "NotoSerifKannadaBold",
+        "weight": 700,
+        "color": "#FDE68A"
+      }
+    ],
+    "morning": [
+      {
+        "text": "ಶುಭೋದಯ ☀️ ಹೊಸ ದಿನ, ಹೊಸ ಬೆಳಕು",
+        "font": "KarnataGTNBold",
+        "weight": 700,
+        "color": "#FACC15"
+      },
+      {
+        "text": "ಬಿಸಿ ಕಾಫಿ, ಸಿಹಿ ಮುಂಜಾನೆ ☕",
+        "font": "ATSChikkamagaluru",
+        "weight": 700,
+        "color": "#FDE68A"
+      },
+      {
+        "text": "ಹೊಸ ಕನಸುಗಳೊಂದಿಗೆ ಶುಭ ದಿನ ✨",
+        "font": "Anek-Bold",
+        "weight": 700,
+        "color": "#FFFFFF"
+      },
+      {
+        "text": "ಬೆಳಕಿನ ಹಾದಿಯಲ್ಲಿ ಭರವಸೆಯ ಹೆಜ್ಜೆ",
+        "font": "TiroKannadaRegular",
+        "weight": 600,
+        "color": "#A7F3D0"
+      },
+      {
+        "text": "Good Morning · Fresh Beginnings ☀️",
+        "font": "BerkshireSwashRegular",
+        "weight": 700,
+        "color": "#FACC15"
+      }
+    ],
+    "afternoon": [
+      {
+        "text": "ಶುಭ ಮಧ್ಯಾಹ್ನ · ಮನಸು ತಂಪಿರಲಿ 🌤️",
+        "font": "Anek-SemiBold",
+        "weight": 700,
+        "color": "#FDE68A"
+      },
+      {
+        "text": "ಕೆಲಸದಲ್ಲಿ ಶ್ರದ್ಧೆ, ಮುಖದಲ್ಲಿ ನಗು ✨",
+        "font": "BenneRegular",
+        "weight": 600,
+        "color": "#FFFFFF"
+      },
+      {
+        "text": "ಮಧ್ಯಾಹ್ನದ ನೆಮ್ಮದಿಯ ಕ್ಷಣ",
+        "font": "NudiUni05k",
+        "weight": 600,
+        "color": "#A7F3D0"
+      },
+      {
+        "text": "Good Afternoon · Stay Golden",
+        "font": "CroissantOneRegular",
+        "weight": 700,
+        "color": "#FACC15"
+      }
+    ],
+    "evening": [
+      {
+        "text": "ಶುಭ ಸಂಜೆ · ಹೊಂಬಣ್ಣದ ಆಕಾಶ 🌅",
+        "font": "Bendre",
+        "weight": 700,
+        "color": "#FB923C"
+      },
+      {
+        "text": "ಒಂದು ಕಪ್ ಟೀ, ಒಂದಷ್ಟು ಸವಿ ನೆನಪು ☕",
+        "font": "ಕನ್ನಡ ಕೈ ಬರಹ",
+        "weight": 600,
+        "color": "#FDE68A"
+      },
+      {
+        "text": "ಸಂಜೆಯ ತಂಪು ಗಾಳಿ, ಸಿಹಿ ಮಾತು ✨",
+        "font": "Narasimha",
+        "weight": 600,
+        "color": "#FFFFFF"
+      },
+      {
+        "text": "Golden Hour · ಸಂಜೆಯ ಸೊಬಗು",
+        "font": "AboretoRegular",
+        "weight": 700,
+        "color": "#FACC15"
+      }
+    ],
+    "night": [
+      {
+        "text": "ಶುಭ ರಾತ್ರಿ 🌙 ಸಿಹಿ ಕನಸುಗಳು",
+        "font": "BenneRegular",
+        "weight": 700,
+        "color": "#BAE6FD"
+      },
+      {
+        "text": "ನಕ್ಷತ್ರಗಳ ಕೆಳಗೆ ನಿರಾಳ ನಿದ್ರೆ ✨",
+        "font": "ಕನ್ನಡ ಕೈ ಬರಹ",
+        "weight": 600,
+        "color": "#F8FAFC"
+      },
+      {
+        "text": "ತಿಂಗಳ ಬೆಳಕು, ಮನಕೆ ಶಾಂತಿ 🌙",
+        "font": "TiroKannadaRegular",
+        "weight": 600,
+        "color": "#C084FC"
+      },
+      {
+        "text": "Good Night · Dream Big ✨",
+        "font": "BerkshireSwashRegular",
+        "weight": 700,
+        "color": "#FACC15"
+      }
+    ],
+    "poets_quotes": [
+      {
+        "text": "ಓ ನನ್ನ ಚೇತನ, ಆಗು ನೀ ಅನಿಕೇತನ · ಕುವೆಂಪು ✨",
+        "font": "Kuvempu",
+        "weight": 800,
+        "color": "#FACC15"
+      },
+      {
+        "text": "ರಸವೇ ಜನನ, ವಿರಸ ಮರಣ, ಸಮರಸವೇ ಜೀವನ · ಬೇಂದ್ರೆ",
+        "font": "Bendre",
+        "weight": 700,
+        "color": "#FDE68A"
+      },
+      {
+        "text": "ಬದುಕು ಜಟಕಾ ಬಂಡಿ, ವಿಧಿ ಅದರ ಸಾಹೇಬ · ಡಿವಿಜಿ",
+        "font": "NotoSerifKannadaBlack",
+        "weight": 800,
+        "color": "#FFFFFF"
+      },
+      {
+        "text": "ಕಾಯಕವೇ ಕೈಲಾಸ · ವಿಶ್ವಗುರು ಬಸವಣ್ಣ 🙏",
+        "font": "AnchuKannadaRegular",
+        "weight": 700,
+        "color": "#A7F3D0"
+      },
+      {
+        "text": "ಸಹನೆಗಿಂತ ದೊಡ್ಡ ತಪಸ್ಸಿಲ್ಲ · ಸರ್ವಜ್ಞ ✨",
+        "font": "TiroKannadaRegular",
+        "weight": 700,
+        "color": "#FB923C"
+      }
+    ],
+    "regional_karnataka": [
+      {
+        "text": "ನಮ್ಮ ಬೆಂಗಳೂರು · ಗಾರ್ಡನ್ ಸಿಟಿ ವೈಬ್ಸ್ 🌳",
+        "font": "ATSSmooth",
+        "weight": 700,
+        "color": "#34D399"
+      },
+      {
+        "text": "ಸಾಂಸ್ಕೃತಿಕ ನಗರಿ ಮೈಸೂರು ಅರಮನೆ 👑",
+        "font": "Kanishka",
+        "weight": 800,
+        "color": "#FACC15"
+      },
+      {
+        "text": "ಉತ್ತರ ಕರ್ನಾಟಕದ ಗತ್ತು, ಜೋಳದ ರೊಟ್ಟಿ ಗಮ್ಮತ್ತು ❤️",
+        "font": "Hubballi",
+        "weight": 800,
+        "color": "#FB923C"
+      },
+      {
+        "text": "ಕರಾವಳಿ ಕಡಲ ತೀರ, ಯಕ್ಷಗಾನ ತಾಳ 🌊🎭",
+        "font": "Karantha",
+        "weight": 700,
+        "color": "#38BDF8"
+      },
+      {
+        "text": "ಕಾಫಿ ನಾಡು ಚಿಕ್ಕಮಗಳೂರು, ಮಲೆನಾಡ ಸೊಬಗು ☕🌿",
+        "font": "ATSChikkamagaluru",
+        "weight": 700,
+        "color": "#A7F3D0"
+      },
+      {
+        "text": "ಕೊಡಗಿನ ಮಂಜು, ಕಾವೇರಿ ತವರು 🏔️",
+        "font": "BandipurOne",
+        "weight": 700,
+        "color": "#BAE6FD"
+      },
+      {
+        "text": "ಕಂಬಳ ಓಟ · ತುಳುನಾಡಿನ ಜಾನಪದ ಶಕ್ತಿ 🐃🔥",
+        "font": "SRIRAJU_Bold",
+        "weight": 800,
+        "color": "#FACC15"
+      },
+      {
+        "text": "ಹಂಪಿ ಕಲ್ಲುಗಳೂ ಮಾತನಾಡುವ ಚರಿತ್ರೆ 🏛️",
+        "font": "Ambarisha2",
+        "weight": 700,
+        "color": "#FDE68A"
+      }
+    ],
+    "general": [
+      {
+        "text": "ಕನ್ನಡವೇ ಸತ್ಯ, ಕನ್ನಡವೇ ನಿತ್ಯ 💛❤️",
+        "font": "Kuvempu",
+        "weight": 800,
+        "color": "#FACC15"
+      },
+      {
+        "text": "ನಮ್ಮೂರು ನಮ್ಮ ಹೆಮ್ಮೆ ✨",
+        "font": "KarnataGTNBlack",
+        "weight": 800,
+        "color": "#FFFFFF"
+      },
+      {
+        "text": "ಹಸಿರು ಸಿರಿ ಕನ್ನಡ ನಾಡು 🌿",
+        "font": "ATSBandipura",
+        "weight": 700,
+        "color": "#34D399"
+      },
+      {
+        "text": "ನಗುವೇ ಬದುಕಿನ ಸಂಗೀತ ✨",
+        "font": "Akaya",
+        "weight": 700,
+        "color": "#FDE68A"
+      },
+      {
+        "text": "ಸಣ್ಣ ಕ್ಷಣ, ದೊಡ್ಡ ಖುಷಿ ❤️",
+        "font": "ಕನ್ನಡ ಕೈ ಬರಹ",
+        "weight": 600,
+        "color": "#F472B6"
+      },
+      {
+        "text": "ನೆನಪುಗಳೇ ಬದುಕಿನ ನಿಜವಾದ ಆಸ್ತಿ 📸",
+        "font": "BenneRegular",
+        "weight": 600,
+        "color": "#FFFFFF"
+      },
+      {
+        "text": "ಕನಸು ನನಸಾಗುವ ಸಮಯ 🔥",
+        "font": "Anek-ExtraBold",
+        "weight": 800,
+        "color": "#FB923C"
+      },
+      {
+        "text": "ನನ್ನ ದಾರಿ, ನನ್ನ ಹೆಜ್ಜೆ 💪",
+        "font": "SRIRAJU_Bold",
+        "weight": 800,
+        "color": "#38BDF8"
+      },
+      {
+        "text": "ಮೌನವೇ ಕೆಲವೊಮ್ಮೆ ಸುಂದರ ಉತ್ತರ",
+        "font": "TiroKannadaRegular",
+        "weight": 600,
+        "color": "#C084FC"
+      },
+      {
+        "text": "ನಿನ್ನ ನಗುವೇ ನನ್ನ ಜಗತ್ತು ❤️",
+        "font": "Narasimha",
+        "weight": 700,
+        "color": "#FF6B6B"
+      },
+      {
+        "text": "ಗೆಳೆಯರೇ ಜೀವನದ ನಿಜವಾದ ಬೆಳಕು 🤝",
+        "font": "Malige",
+        "weight": 700,
+        "color": "#FACC15"
+      },
+      {
+        "text": "ಕ್ಯಾಮೆರಾ ಕಣ್ಣಲ್ಲಿ ಸೆರೆಯಾದ ಕ್ಷಣ 📸",
+        "font": "ATSPixelBold",
+        "weight": 700,
+        "color": "#38BDF8"
+      },
+      {
+        "text": "ಹುಟ್ಟುಹಬ್ಬದ ಹಾರ್ದಿಕ ಶುಭಾಶಯಗಳು 🎂🎉",
+        "font": "DynaPuffBold",
+        "weight": 800,
+        "color": "#FACC15"
+      },
+      {
+        "text": "ಶುಭ ವಿವಾಹ · ನವಜೋಡಿಗೆ ಶುಭಾಶಯ 💐",
+        "font": "Padyakke",
+        "weight": 800,
+        "color": "#FDE68A"
+      },
+      {
+        "text": "ಹೃದಯಪೂರ್ವಕ ಅಭಿನಂದನೆಗಳು 🌟",
+        "font": "Nishchaya",
+        "weight": 700,
+        "color": "#34D399"
+      },
+      {
+        "text": "Chasing Golden Light ✨",
+        "font": "BerkshireSwashRegular",
+        "weight": 700,
+        "color": "#FACC15"
+      },
+      {
+        "text": "Captured in Time 📸",
+        "font": "CroissantOneRegular",
+        "weight": 700,
+        "color": "#FFFFFF"
+      },
+      {
+        "text": "Own Your Story",
+        "font": "UncialAntiquaRegular",
+        "weight": 700,
+        "color": "#FDE68A"
+      }
     ]
   }
 }
