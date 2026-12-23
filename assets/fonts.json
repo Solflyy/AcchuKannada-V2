@@ -6,6 +6,12 @@
       "name": "ಅಚ್ಚು ಕನ್ನಡ",
       "fonts": [
         {
+          "label": "Suvarna Acchu",
+          "value": "SuvarnaAcchu",
+          "file": "https://raw.githubusercontent.com/Solflyy/AcchuKannada-V2/main/assets/fonts/SuvarnaAcchu-Regular.ttf",
+          "isPremium": true
+        },
+        {
           "label": "Ornate Filigree",
           "value": "OrnateFiligree",
           "file": "https://raw.githubusercontent.com/Solflyy/AcchuKannada-V2/main/assets/fonts/OrnateFiligree-Regular.ttf",
@@ -427,8 +433,8 @@
         },
         {
           "label": "Noto Sans Kannada Regular",
-          "value": "NotoSansKannadaRegular",
-          "file": "NotoSansKannada-Regular.ttf"
+          "value": "NotoSans",
+          "file": "NotoSansKannada.ttf"
         },
         {
           "label": "Noto Sans Kannada SemiBold",
