@@ -2,6 +2,26 @@
   "baseUrl": "https://raw.githubusercontent.com/Solflyy/AcchuKannada-V2/refs/heads/main/assets/stickers",
   "packs": [
     {
+      "id": "bengaluru_graffiti",
+      "name": "ನಮ್ಮ ಬೆಂಗಳೂರು",
+      "isPremium": false,
+      "isTintable": false,
+      "stickers": [
+        { "id": "blr1", "src": "BLR01.webp", "isTintable": false },
+        { "id": "blr2", "src": "BLR02.webp", "isTintable": false },
+        { "id": "blr3", "src": "BLR03.webp", "isTintable": false },
+        { "id": "blr4", "src": "BLR04.webp", "isTintable": false },
+        { "id": "blr5", "src": "BLR05.webp", "isTintable": false },
+        { "id": "blr6", "src": "BLR06.webp", "isTintable": false },
+        { "id": "blr7", "src": "BLR07.webp", "isTintable": false },
+        { "id": "blr8", "src": "BLR08.webp", "isTintable": false },
+        { "id": "blr9", "src": "BLR09.webp", "isTintable": false },
+        { "id": "blr10", "src": "BLR10.webp", "isTintable": false },
+        { "id": "blr11", "src": "BLR11.webp", "isTintable": false },
+        { "id": "blr12", "src": "BLR12.webp", "isTintable": false }
+      ]
+    }
+    {
       "id": "new_year_2027",
       "name": "ಹೊಸ ವರ್ಷ 2027",
       "isPremium": false,
