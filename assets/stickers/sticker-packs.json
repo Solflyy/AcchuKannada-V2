@@ -2,6 +2,74 @@
   "baseUrl": "https://raw.githubusercontent.com/Solflyy/AcchuKannada-V2/refs/heads/main/assets/stickers",
   "packs": [
     {
+  "id": "kannada_romantic_quotes",
+  "name": "ಒಲವಿನ ಸಾಲುಗಳು",
+  "isPremium": false,
+  "isTintable": false,
+  "stickers": [
+    {
+      "id": "krq1",
+      "src": "KRQ01.webp",
+      "isTintable": false
+    },
+    {
+      "id": "krq2",
+      "src": "KRQ02.webp",
+      "isTintable": false
+    },
+    {
+      "id": "krq3",
+      "src": "KRQ03.webp",
+      "isTintable": false
+    },
+    {
+      "id": "krq4",
+      "src": "KRQ04.webp",
+      "isTintable": false
+    },
+    {
+      "id": "krq5",
+      "src": "KRQ05.webp",
+      "isTintable": false
+    },
+    {
+      "id": "krq6",
+      "src": "KRQ06.webp",
+      "isTintable": false
+    },
+    {
+      "id": "krq7",
+      "src": "KRQ07.webp",
+      "isTintable": false
+    },
+    {
+      "id": "krq8",
+      "src": "KRQ08.webp",
+      "isTintable": false
+    },
+    {
+      "id": "krq9",
+      "src": "KRQ09.webp",
+      "isTintable": false
+    },
+    {
+      "id": "krq10",
+      "src": "KRQ10.webp",
+      "isTintable": false
+    },
+    {
+      "id": "krq11",
+      "src": "KRQ11.webp",
+      "isTintable": false
+    },
+    {
+      "id": "krq12",
+      "src": "KRQ12.webp",
+      "isTintable": false
+    }
+  ]
+}
+    {
   "id": "karnataka_culture_folk",
   "name": "ಕರ್ನಾಟಕ ಸಂಸ್ಕೃತಿ",
   "isPremium": false,
