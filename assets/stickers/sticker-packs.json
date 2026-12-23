@@ -2,6 +2,34 @@
   "baseUrl": "https://raw.githubusercontent.com/Solflyy/AcchuKannada-V2/refs/heads/main/assets/stickers",
   "packs": [
     {
+  "id": "kannada_festival_ornate",
+  "name": "ಹಬ್ಬ ಮತ್ತು ಭಕ್ತಿ",
+  "isPremium": false,
+  "isTintable": false,
+  "stickers": [
+    { "id": "kfo1", "src": "KFO01.webp", "isTintable": false },
+    { "id": "kfo2", "src": "KFO02.webp", "isTintable": false },
+    { "id": "kfo3", "src": "KFO03.webp", "isTintable": false },
+    { "id": "kfo4", "src": "KFO04.webp", "isTintable": false },
+    { "id": "kfo5", "src": "KFO05.webp", "isTintable": false },
+    { "id": "kfo6", "src": "KFO06.webp", "isTintable": false },
+    { "id": "kfo7", "src": "KFO07.webp", "isTintable": false },
+    { "id": "kfo8", "src": "KFO08.webp", "isTintable": false },
+    { "id": "kfo9", "src": "KFO09.webp", "isTintable": false },
+    { "id": "kfo10", "src": "KFO10.webp", "isTintable": false },
+    { "id": "kfo11", "src": "KFO11.webp", "isTintable": false },
+    { "id": "kfo12", "src": "KFO12.webp", "isTintable": false },
+    { "id": "kfo13", "src": "KFO13.webp", "isTintable": false },
+    { "id": "kfo14", "src": "KFO14.webp", "isTintable": false },
+    { "id": "kfo15", "src": "KFO15.webp", "isTintable": false },
+    { "id": "kfo16", "src": "KFO16.webp", "isTintable": false },
+    { "id": "kfo17", "src": "KFO17.webp", "isTintable": false },
+    { "id": "kfo18", "src": "KFO18.webp", "isTintable": false },
+    { "id": "kfo19", "src": "KFO19.webp", "isTintable": false },
+    { "id": "kfo20", "src": "KFO20.webp", "isTintable": false }
+  ]
+}
+    {
   "id": "kannada_romantic_quotes",
   "name": "ಒಲವಿನ ಸಾಲುಗಳು",
   "isPremium": false,
