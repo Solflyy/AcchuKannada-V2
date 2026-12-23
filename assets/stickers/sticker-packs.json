@@ -2,6 +2,64 @@
   "baseUrl": "https://raw.githubusercontent.com/Solflyy/AcchuKannada-V2/refs/heads/main/assets/stickers",
   "packs": [
     {
+  "id": "karnataka_culture_folk",
+  "name": "ಕರ್ನಾಟಕ ಸಂಸ್ಕೃತಿ",
+  "isPremium": false,
+  "isTintable": false,
+  "stickers": [
+    {
+      "id": "kcf1",
+      "src": "KCF01.webp",
+      "isTintable": false
+    },
+    {
+      "id": "kcf2",
+      "src": "KCF02.webp",
+      "isTintable": false
+    },
+    {
+      "id": "kcf3",
+      "src": "KCF03.webp",
+      "isTintable": false
+    },
+    {
+      "id": "kcf4",
+      "src": "KCF04.webp",
+      "isTintable": false
+    },
+    {
+      "id": "kcf5",
+      "src": "KCF05.webp",
+      "isTintable": false
+    },
+    {
+      "id": "kcf6",
+      "src": "KCF06.webp",
+      "isTintable": false
+    },
+    {
+      "id": "kcf7",
+      "src": "KCF07.webp",
+      "isTintable": false
+    },
+    {
+      "id": "kcf8",
+      "src": "KCF08.webp",
+      "isTintable": false
+    },
+    {
+      "id": "kcf9",
+      "src": "KCF09.webp",
+      "isTintable": false
+    },
+    {
+      "id": "kcf10",
+      "src": "KCF10.webp",
+      "isTintable": false
+    }
+  ]
+}
+    {
       "id": "karnataka_pride_fire",
       "name": "ಕನ್ನಡ ಕಿಚ್ಚು",
       "isPremium": false,
