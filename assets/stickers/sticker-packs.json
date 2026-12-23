@@ -2,6 +2,169 @@
   "baseUrl": "https://raw.githubusercontent.com/Solflyy/AcchuKannada-V2/refs/heads/main/assets/stickers",
   "packs": [
     {
+      "id": "karnataka_districts",
+      "name": "ಕರ್ನಾಟಕ ಜಿಲ್ಲೆಗಳು",
+      "isPremium": false,
+      "isTintable": false,
+      "stickers": [
+        {
+          "id": "kds1",
+          "src": "KDS01.webp",
+          "isTintable": false
+        },
+        {
+          "id": "kds2",
+          "src": "KDS02.webp",
+          "isTintable": false
+        },
+        {
+          "id": "kds3",
+          "src": "KDS03.webp",
+          "isTintable": false
+        },
+        {
+          "id": "kds4",
+          "src": "KDS04.webp",
+          "isTintable": false
+        },
+        {
+          "id": "kds5",
+          "src": "KDS05.webp",
+          "isTintable": false
+        },
+        {
+          "id": "kds6",
+          "src": "KDS06.webp",
+          "isTintable": false
+        },
+        {
+          "id": "kds7",
+          "src": "KDS07.webp",
+          "isTintable": false
+        },
+        {
+          "id": "kds8",
+          "src": "KDS08.webp",
+          "isTintable": false
+        },
+        {
+          "id": "kds9",
+          "src": "KDS09.webp",
+          "isTintable": false
+        },
+        {
+          "id": "kds10",
+          "src": "KDS10.webp",
+          "isTintable": false
+        },
+        {
+          "id": "kds11",
+          "src": "KDS11.webp",
+          "isTintable": false
+        },
+        {
+          "id": "kds12",
+          "src": "KDS12.webp",
+          "isTintable": false
+        },
+        {
+          "id": "kds13",
+          "src": "KDS13.webp",
+          "isTintable": false
+        },
+        {
+          "id": "kds14",
+          "src": "KDS14.webp",
+          "isTintable": false
+        },
+        {
+          "id": "kds15",
+          "src": "KDS15.webp",
+          "isTintable": false
+        },
+        {
+          "id": "kds16",
+          "src": "KDS16.webp",
+          "isTintable": false
+        },
+        {
+          "id": "kds17",
+          "src": "KDS17.webp",
+          "isTintable": false
+        },
+        {
+          "id": "kds18",
+          "src": "KDS18.webp",
+          "isTintable": false
+        },
+        {
+          "id": "kds19",
+          "src": "KDS19.webp",
+          "isTintable": false
+        },
+        {
+          "id": "kds20",
+          "src": "KDS20.webp",
+          "isTintable": false
+        },
+        {
+          "id": "kds21",
+          "src": "KDS21.webp",
+          "isTintable": false
+        },
+        {
+          "id": "kds22",
+          "src": "KDS22.webp",
+          "isTintable": false
+        },
+        {
+          "id": "kds23",
+          "src": "KDS23.webp",
+          "isTintable": false
+        },
+        {
+          "id": "kds24",
+          "src": "KDS24.webp",
+          "isTintable": false
+        },
+        {
+          "id": "kds25",
+          "src": "KDS25.webp",
+          "isTintable": false
+        },
+        {
+          "id": "kds26",
+          "src": "KDS26.webp",
+          "isTintable": false
+        },
+        {
+          "id": "kds27",
+          "src": "KDS27.webp",
+          "isTintable": false
+        },
+        {
+          "id": "kds28",
+          "src": "KDS28.webp",
+          "isTintable": false
+        },
+        {
+          "id": "kds29",
+          "src": "KDS29.webp",
+          "isTintable": false
+        },
+        {
+          "id": "kds30",
+          "src": "KDS30.webp",
+          "isTintable": false
+        },
+        {
+          "id": "kds31",
+          "src": "KDS31.webp",
+          "isTintable": false
+        }
+      ]
+    },
+    {
       "id": "kannada_festival_ornate",
       "name": "ಹಬ್ಬ ಮತ್ತು ಭಕ್ತಿ",
       "isPremium": false,
@@ -473,169 +636,6 @@
         {
           "id": "ny27_banni_2027",
           "src": "10-banni-2027.png",
-          "isTintable": false
-        }
-      ]
-    },
-    {
-      "id": "karnataka_districts",
-      "name": "ಕರ್ನಾಟಕ ಜಿಲ್ಲೆಗಳು",
-      "isPremium": false,
-      "isTintable": false,
-      "stickers": [
-        {
-          "id": "kdist_bagalkot",
-          "src": "01-bagalkot.png",
-          "isTintable": false
-        },
-        {
-          "id": "kdist_ballari",
-          "src": "02-ballari.png",
-          "isTintable": false
-        },
-        {
-          "id": "kdist_belagavi",
-          "src": "03-belagavi.png",
-          "isTintable": false
-        },
-        {
-          "id": "kdist_bengaluru_rural",
-          "src": "04-bengaluru-rural.png",
-          "isTintable": false
-        },
-        {
-          "id": "kdist_bengaluru_urban",
-          "src": "05-bengaluru-urban.png",
-          "isTintable": false
-        },
-        {
-          "id": "kdist_bidar",
-          "src": "06-bidar.png",
-          "isTintable": false
-        },
-        {
-          "id": "kdist_chamarajanagar",
-          "src": "07-chamarajanagar.png",
-          "isTintable": false
-        },
-        {
-          "id": "kdist_chikkaballapur",
-          "src": "08-chikkaballapur.png",
-          "isTintable": false
-        },
-        {
-          "id": "kdist_chikkamagaluru",
-          "src": "09-chikkamagaluru.png",
-          "isTintable": false
-        },
-        {
-          "id": "kdist_chitradurga",
-          "src": "10-chitradurga.png",
-          "isTintable": false
-        },
-        {
-          "id": "kdist_dakshina_kannada",
-          "src": "11-dakshina-kannada.png",
-          "isTintable": false
-        },
-        {
-          "id": "kdist_davanagere",
-          "src": "12-davanagere.png",
-          "isTintable": false
-        },
-        {
-          "id": "kdist_dharwad",
-          "src": "13-dharwad.png",
-          "isTintable": false
-        },
-        {
-          "id": "kdist_gadag",
-          "src": "14-gadag.png",
-          "isTintable": false
-        },
-        {
-          "id": "kdist_hassan",
-          "src": "15-hassan.png",
-          "isTintable": false
-        },
-        {
-          "id": "kdist_haveri",
-          "src": "16-haveri.png",
-          "isTintable": false
-        },
-        {
-          "id": "kdist_kalaburagi",
-          "src": "17-kalaburagi.png",
-          "isTintable": false
-        },
-        {
-          "id": "kdist_kodagu",
-          "src": "18-kodagu.png",
-          "isTintable": false
-        },
-        {
-          "id": "kdist_kolar",
-          "src": "19-kolar.png",
-          "isTintable": false
-        },
-        {
-          "id": "kdist_koppal",
-          "src": "20-koppal.png",
-          "isTintable": false
-        },
-        {
-          "id": "kdist_mandya",
-          "src": "21-mandya.png",
-          "isTintable": false
-        },
-        {
-          "id": "kdist_mysuru",
-          "src": "22-mysuru.png",
-          "isTintable": false
-        },
-        {
-          "id": "kdist_raichur",
-          "src": "23-raichur.png",
-          "isTintable": false
-        },
-        {
-          "id": "kdist_ramanagara",
-          "src": "24-ramanagara.png",
-          "isTintable": false
-        },
-        {
-          "id": "kdist_shivamogga",
-          "src": "25-shivamogga.png",
-          "isTintable": false
-        },
-        {
-          "id": "kdist_tumakuru",
-          "src": "26-tumakuru.png",
-          "isTintable": false
-        },
-        {
-          "id": "kdist_udupi",
-          "src": "27-udupi.png",
-          "isTintable": false
-        },
-        {
-          "id": "kdist_uttara_kannada",
-          "src": "28-uttara-kannada.png",
-          "isTintable": false
-        },
-        {
-          "id": "kdist_vijayanagara",
-          "src": "29-vijayanagara.png",
-          "isTintable": false
-        },
-        {
-          "id": "kdist_vijayapura",
-          "src": "30-vijayapura.png",
-          "isTintable": false
-        },
-        {
-          "id": "kdist_yadgir",
-          "src": "31-yadgir.png",
           "isTintable": false
         }
       ]
