@@ -1,7 +1,65 @@
 {
   "baseUrl": "https://raw.githubusercontent.com/Solflyy/AcchuKannada-V2/refs/heads/main/assets/stickers",
   "packs": [
-        {
+    {
+  "id": "karnataka_pride_fire",
+  "name": "ಕನ್ನಡ ಕಿಚ್ಚು",
+  "isPremium": false,
+  "isTintable": false,
+  "stickers": [
+    {
+      "id": "kpf1",
+      "src": "KPF01.webp",
+      "isTintable": false
+    },
+    {
+      "id": "kpf2",
+      "src": "KPF02.webp",
+      "isTintable": false
+    },
+    {
+      "id": "kpf3",
+      "src": "KPF03.webp",
+      "isTintable": false
+    },
+    {
+      "id": "kpf4",
+      "src": "KPF04.webp",
+      "isTintable": false
+    },
+    {
+      "id": "kpf5",
+      "src": "KPF05.webp",
+      "isTintable": false
+    },
+    {
+      "id": "kpf6",
+      "src": "KPF06.webp",
+      "isTintable": false
+    },
+    {
+      "id": "kpf7",
+      "src": "KPF07.webp",
+      "isTintable": false
+    },
+    {
+      "id": "kpf8",
+      "src": "KPF08.webp",
+      "isTintable": false
+    },
+    {
+      "id": "kpf9",
+      "src": "KPF09.webp",
+      "isTintable": false
+    },
+    {
+      "id": "kpf10",
+      "src": "KPF10.webp",
+      "isTintable": false
+    }
+  ]
+}    
+    {
       "id": "kannada_monoline",
       "name": "ಕನ್ನಡ ಹೆಮ್ಮೆ",
       "isPremium": false,
