@@ -1,6 +1,24 @@
 {
   "baseUrl": "https://raw.githubusercontent.com/Solflyy/AcchuKannada-V2/refs/heads/main/assets/stickers",
   "packs": [
+        {
+      "id": "kannada_monoline",
+      "name": "ಕನ್ನಡ ಹೆಮ್ಮೆ",
+      "isPremium": false,
+      "isTintable": false,
+      "stickers": [
+        { "id": "knm1", "src": "KNM01.webp", "isTintable": false },
+        { "id": "knm2", "src": "KNM02.webp", "isTintable": false },
+        { "id": "knm3", "src": "KNM03.webp", "isTintable": false },
+        { "id": "knm4", "src": "KNM04.webp", "isTintable": false },
+        { "id": "knm5", "src": "KNM05.webp", "isTintable": false },
+        { "id": "knm6", "src": "KNM06.webp", "isTintable": false },
+        { "id": "knm7", "src": "KNM07.webp", "isTintable": false },
+        { "id": "knm8", "src": "KNM08.webp", "isTintable": false },
+        { "id": "knm9", "src": "KNM09.webp", "isTintable": false },
+        { "id": "knm10", "src": "KNM10.webp", "isTintable": false }
+      ]
+    }
     {
       "id": "bengaluru_graffiti",
       "name": "ನಮ್ಮ ಬೆಂಗಳೂರು",
