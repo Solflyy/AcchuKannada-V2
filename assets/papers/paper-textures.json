@@ -1,0 +1,25 @@
+{
+  "baseUrl": "https://raw.githubusercontent.com/Solflyy/AcchuKannada-V2/refs/heads/main/assets/papers",
+  "papers": [
+    { "id": "paper_01", "nameEn": "Blue Floral", "nameKn": "ನೀಲಿ ಹೂವು", "src": "paper_01.webp", "avgHex": "#CBD4E7" },
+    { "id": "paper_02", "nameEn": "Soft Crumple", "nameKn": "ಮೃದು ಬಿಳಿ", "src": "paper_02.webp", "avgHex": "#F0F0F0" },
+    { "id": "paper_03", "nameEn": "Haldi Gold", "nameKn": "ಅರಿಶಿನ ಕಾಗದ", "src": "paper_03.webp", "avgHex": "#FCBF03" },
+    { "id": "paper_04", "nameEn": "Poster Fold", "nameKn": "ಪೋಸ್ಟರ್ ಮಡಿಕೆ", "src": "paper_04.webp", "avgHex": "#DDE1E8" },
+    { "id": "paper_05", "nameEn": "Kumkum Linen", "nameKn": "ಕುಂಕುಮ ಲಿನಿನ್", "src": "paper_05.webp", "avgHex": "#A70B11" },
+    { "id": "paper_06", "nameEn": "Warm Kraft", "nameKn": "ಕ್ರಾಫ್ಟ್ ಕಾಗದ", "src": "paper_06.webp", "avgHex": "#B08A67" },
+    { "id": "paper_07", "nameEn": "Graph Sheet", "nameKn": "ಗ್ರಾಫ್ ಹಾಳೆ", "src": "paper_07.webp", "avgHex": "#E7E4EB" },
+    { "id": "paper_08", "nameEn": "Sage Plaster", "nameKn": "ಹಸಿರು ಕಾಗದ", "src": "paper_08.webp", "avgHex": "#90A784" },
+    { "id": "paper_09", "nameEn": "Natural Linen", "nameKn": "ನೈಸರ್ಗಿಕ ಲಿನಿನ್", "src": "paper_09.webp", "avgHex": "#CEC7C4" },
+    { "id": "paper_10", "nameEn": "Gingham Blue", "nameKn": "ನೀಲಿ ಚೆಕ್ಸ್", "src": "paper_10.webp", "avgHex": "#A5D1F5" },
+    { "id": "paper_11", "nameEn": "Night Velvet", "nameKn": "ರಾತ್ರಿ ಫೆಲ್ಟ್", "src": "paper_11.webp", "avgHex": "#0F3653" },
+    { "id": "paper_12", "nameEn": "Leaf Frame", "nameKn": "ಎಲೆಗಳ ಕಾಗದ", "src": "paper_12.webp", "avgHex": "#DAF1E9" },
+    { "id": "paper_13", "nameEn": "Vintage Craft", "nameKn": "ಮಡಿಸಿದ ಕ್ರಾಫ್ಟ್", "src": "paper_13.webp", "avgHex": "#DCCAB3" },
+    { "id": "paper_14", "nameEn": "Ruled Notes", "nameKn": "ನೋಟ್‌ಬುಕ್", "src": "paper_14.webp", "avgHex": "#E8E7EF" },
+    { "id": "paper_15", "nameEn": "Parchment", "nameKn": "ತಾಳೆಗರಿ", "src": "paper_15.webp", "avgHex": "#D4BC8B" },
+    { "id": "paper_16", "nameEn": "Blush Lace", "nameKn": "ಗುಲಾಬಿ ಲೇಸ್", "src": "paper_16.webp", "avgHex": "#FBF2F1" },
+    { "id": "paper_17", "nameEn": "Moth Indigo", "nameKn": "ಚಿಟ್ಟೆ ವಿನ್ಯಾಸ", "src": "paper_17.webp", "avgHex": "#7A788E" },
+    { "id": "paper_18", "nameEn": "Crinkle White", "nameKn": "ಸುಕ್ಕಾದ ಬಿಳಿ", "src": "paper_18.webp", "avgHex": "#F2F2F2" },
+    { "id": "paper_19", "nameEn": "Ocean Stripes", "nameKn": "ನೀಲಿ ಪಟ್ಟಿ", "src": "paper_19.webp", "avgHex": "#CBE6EF" },
+    { "id": "paper_20", "nameEn": "Meadow Flora", "nameKn": "ಹೂಬಳ್ಳಿ", "src": "paper_20.webp", "avgHex": "#F2F4F3" }
+  ]
+}
