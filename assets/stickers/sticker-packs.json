@@ -2,6 +2,144 @@
   "baseUrl": "https://raw.githubusercontent.com/Solflyy/AcchuKannada-V2/refs/heads/main/assets/stickers",
   "packs": [
     {
+      "id": "ornaments_floral",
+      "name": "ಅಲಂಕಾರ ಮತ್ತು ಹೂವುಗಳು",
+      "isPremium": false,
+      "isTintable": false,
+      "stickers": [
+        {
+          "id": "orn1",
+          "src": "ORN01.webp",
+          "isTintable": false
+        },
+        {
+          "id": "orn2",
+          "src": "ORN02.webp",
+          "isTintable": false
+        },
+        {
+          "id": "orn3",
+          "src": "ORN03.webp",
+          "isTintable": false
+        },
+        {
+          "id": "orn4",
+          "src": "ORN04.webp",
+          "isTintable": false
+        },
+        {
+          "id": "orn5",
+          "src": "ORN05.webp",
+          "isTintable": false
+        },
+        {
+          "id": "orn6",
+          "src": "ORN06.webp",
+          "isTintable": false
+        },
+        {
+          "id": "orn7",
+          "src": "ORN07.webp",
+          "isTintable": false
+        },
+        {
+          "id": "orn8",
+          "src": "ORN08.webp",
+          "isTintable": false
+        },
+        {
+          "id": "orn9",
+          "src": "ORN09.webp",
+          "isTintable": false
+        },
+        {
+          "id": "orn10",
+          "src": "ORN10.webp",
+          "isTintable": false
+        },
+        {
+          "id": "orn11",
+          "src": "ORN11.webp",
+          "isTintable": false
+        },
+        {
+          "id": "orn12",
+          "src": "ORN12.webp",
+          "isTintable": false
+        },
+        {
+          "id": "orn13",
+          "src": "ORN13.webp",
+          "isTintable": true
+        },
+        {
+          "id": "orn14",
+          "src": "ORN14.webp",
+          "isTintable": true
+        },
+        {
+          "id": "orn15",
+          "src": "ORN15.webp",
+          "isTintable": true
+        },
+        {
+          "id": "orn16",
+          "src": "ORN16.webp",
+          "isTintable": true
+        },
+        {
+          "id": "orn17",
+          "src": "ORN17.webp",
+          "isTintable": true
+        },
+        {
+          "id": "orn18",
+          "src": "ORN18.webp",
+          "isTintable": true
+        },
+        {
+          "id": "orn19",
+          "src": "ORN19.webp",
+          "isTintable": true
+        },
+        {
+          "id": "orn20",
+          "src": "ORN20.webp",
+          "isTintable": true
+        },
+        {
+          "id": "orn21",
+          "src": "ORN21.webp",
+          "isTintable": false
+        },
+        {
+          "id": "orn22",
+          "src": "ORN22.webp",
+          "isTintable": false
+        },
+        {
+          "id": "orn23",
+          "src": "ORN23.webp",
+          "isTintable": false
+        },
+        {
+          "id": "orn24",
+          "src": "ORN24.webp",
+          "isTintable": false
+        },
+        {
+          "id": "orn25",
+          "src": "ORN25.webp",
+          "isTintable": false
+        },
+        {
+          "id": "orn26",
+          "src": "ORN26.webp",
+          "isTintable": false
+        }
+      ]
+    },
+    {
       "id": "kannada_love_life_54",
       "name": "ಪ್ರೇಮ ಮತ್ತು ಜೀವನ",
       "isPremium": false,
