@@ -2,6 +2,64 @@
   "baseUrl": "https://raw.githubusercontent.com/Solflyy/AcchuKannada-V2/refs/heads/main/assets/stickers",
   "packs": [
     {
+      "id": "kannada_love_life_54",
+      "name": "ಪ್ರೇಮ ಮತ್ತು ಜೀವನ",
+      "isPremium": false,
+      "isTintable": false,
+      "stickers": [
+        {
+          "id": "kll1",
+          "src": "KLL01.webp",
+          "isTintable": false
+        },
+        {
+          "id": "kll2",
+          "src": "KLL02.webp",
+          "isTintable": false
+        },
+        {
+          "id": "kll3",
+          "src": "KLL03.webp",
+          "isTintable": false
+        },
+        {
+          "id": "kll4",
+          "src": "KLL04.webp",
+          "isTintable": false
+        },
+        {
+          "id": "kll5",
+          "src": "KLL05.webp",
+          "isTintable": false
+        },
+        {
+          "id": "kll6",
+          "src": "KLL06.webp",
+          "isTintable": false
+        },
+        {
+          "id": "kll7",
+          "src": "KLL07.webp",
+          "isTintable": false
+        },
+        {
+          "id": "kll8",
+          "src": "KLL08.webp",
+          "isTintable": false
+        },
+        {
+          "id": "kll9",
+          "src": "KLL09.webp",
+          "isTintable": false
+        },
+        {
+          "id": "kll10",
+          "src": "KLL10.webp",
+          "isTintable": false
+        }
+      ]
+    },
+    {
       "id": "kannada_birthday_58",
       "name": "ಹುಟ್ಟುಹಬ್ಬ ವಿಶೇಷ",
       "isPremium": false,
