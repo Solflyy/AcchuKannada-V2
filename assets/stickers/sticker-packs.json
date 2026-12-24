@@ -2,6 +2,64 @@
   "baseUrl": "https://raw.githubusercontent.com/Solflyy/AcchuKannada-V2/refs/heads/main/assets/stickers",
   "packs": [
     {
+      "id": "kannada_birthday_58",
+      "name": "ಹುಟ್ಟುಹಬ್ಬ ವಿಶೇಷ",
+      "isPremium": false,
+      "isTintable": false,
+      "stickers": [
+        {
+          "id": "kbd1",
+          "src": "KBD01.webp",
+          "isTintable": false
+        },
+        {
+          "id": "kbd2",
+          "src": "KBD02.webp",
+          "isTintable": false
+        },
+        {
+          "id": "kbd3",
+          "src": "KBD03.webp",
+          "isTintable": false
+        },
+        {
+          "id": "kbd4",
+          "src": "KBD04.webp",
+          "isTintable": false
+        },
+        {
+          "id": "kbd5",
+          "src": "KBD05.webp",
+          "isTintable": false
+        },
+        {
+          "id": "kbd6",
+          "src": "KBD06.webp",
+          "isTintable": false
+        },
+        {
+          "id": "kbd7",
+          "src": "KBD07.webp",
+          "isTintable": false
+        },
+        {
+          "id": "kbd8",
+          "src": "KBD08.webp",
+          "isTintable": false
+        },
+        {
+          "id": "kbd9",
+          "src": "KBD09.webp",
+          "isTintable": false
+        },
+        {
+          "id": "kbd10",
+          "src": "KBD10.webp",
+          "isTintable": false
+        }
+      ]
+    },
+    {
       "id": "kannada_monoline",
       "name": "ಕನ್ನಡ ಹೆಮ್ಮೆ",
       "isPremium": false,
