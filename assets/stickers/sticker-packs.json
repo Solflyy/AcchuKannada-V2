@@ -91,11 +91,6 @@
             "isTintable": false,
             "stickers": [
                 {
-                    "id": "orn3",
-                    "src": "ORN03.webp",
-                    "isTintable": false
-                },
-                {
                     "id": "orn4",
                     "src": "ORN04.webp",
                     "isTintable": false
