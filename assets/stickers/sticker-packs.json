@@ -46,6 +46,41 @@
           "id": "bde8",
           "src": "BDE08.webp",
           "isTintable": false
+        },
+        {
+          "id": "bde9",
+          "src": "BDE09.webp",
+          "isTintable": false
+        },
+        {
+          "id": "bde10",
+          "src": "BDE10.webp",
+          "isTintable": false
+        },
+        {
+          "id": "bde11",
+          "src": "BDE11.webp",
+          "isTintable": false
+        },
+        {
+          "id": "bde12",
+          "src": "BDE12.webp",
+          "isTintable": false
+        },
+        {
+          "id": "bde13",
+          "src": "BDE13.webp",
+          "isTintable": false
+        },
+        {
+          "id": "bde14",
+          "src": "BDE14.webp",
+          "isTintable": false
+        },
+        {
+          "id": "bde15",
+          "src": "BDE15.webp",
+          "isTintable": false
         }
       ]
     },
