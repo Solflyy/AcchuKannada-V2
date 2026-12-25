@@ -2,6 +2,54 @@
   "baseUrl": "https://raw.githubusercontent.com/Solflyy/AcchuKannada-V2/refs/heads/main/assets/stickers",
   "packs": [
     {
+      "id": "birthday_elements_3d",
+      "name": "ಹುಟ್ಟುಹಬ್ಬದ ಅಲಂಕಾರ",
+      "isPremium": false,
+      "isTintable": false,
+      "stickers": [
+        {
+          "id": "bde1",
+          "src": "BDE01.webp",
+          "isTintable": false
+        },
+        {
+          "id": "bde2",
+          "src": "BDE02.webp",
+          "isTintable": false
+        },
+        {
+          "id": "bde3",
+          "src": "BDE03.webp",
+          "isTintable": false
+        },
+        {
+          "id": "bde4",
+          "src": "BDE04.webp",
+          "isTintable": false
+        },
+        {
+          "id": "bde5",
+          "src": "BDE05.webp",
+          "isTintable": false
+        },
+        {
+          "id": "bde6",
+          "src": "BDE06.webp",
+          "isTintable": false
+        },
+        {
+          "id": "bde7",
+          "src": "BDE07.webp",
+          "isTintable": false
+        },
+        {
+          "id": "bde8",
+          "src": "BDE08.webp",
+          "isTintable": false
+        }
+      ]
+    },
+    {
       "id": "ornaments_floral",
       "name": "ಅಲಂಕಾರ ಮತ್ತು ಹೂವುಗಳು",
       "isPremium": false,
