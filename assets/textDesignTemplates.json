@@ -1,6 +1,28 @@
 {
     "templates": [
         {
+            "id": "tpl_4373",
+            "name": "ಮುಂಜಾನೆ ಶುಭಾಶಯಗಳು",
+            "category": "Greetings",
+            "lines": [
+                {
+                    "text": "ಮುಂಜಾನೆಯ ",
+                    "fontFamily": "NotoSansKannadaExtraCondensedBold",
+                    "fontSize": 30.0,
+                    "color": "#FFD700",
+                    "letterSpacing": 0.49493504,
+                    "isBold": true,
+                    "x": 0.30397034,
+                    "y": 9.955643
+                },
+                {
+                    "text": "ಶುಭಾಶಯಗಳು",
+                    "fontFamily": "NotoSerifKannada-Black",
+                    "fontSize": 44.0
+                }
+            ]
+        },
+        {
             "id": "tdt_bday1",
             "name": "Birthday Wish",
             "category": "Birthday",
