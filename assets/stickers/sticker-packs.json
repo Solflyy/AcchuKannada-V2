@@ -2,6 +2,209 @@
   "baseUrl": "https://raw.githubusercontent.com/Solflyy/AcchuKannada-V2/refs/heads/main/assets/stickers",
   "packs": [
     {
+      "id": "ornamental_micro_accents_64",
+      "name": "ಸೂಕ್ಷ್ಮ ಅಲಂಕಾರ",
+      "isPremium": false,
+      "isTintable": true,
+      "stickers": [
+        {
+          "id": "oma1",
+          "src": "OMA01.webp",
+          "isTintable": true
+        },
+        {
+          "id": "oma2",
+          "src": "OMA02.webp",
+          "isTintable": true
+        },
+        {
+          "id": "oma3",
+          "src": "OMA03.webp",
+          "isTintable": true
+        },
+        {
+          "id": "oma4",
+          "src": "OMA04.webp",
+          "isTintable": true
+        },
+        {
+          "id": "oma5",
+          "src": "OMA05.webp",
+          "isTintable": true
+        },
+        {
+          "id": "oma6",
+          "src": "OMA06.webp",
+          "isTintable": true
+        },
+        {
+          "id": "oma7",
+          "src": "OMA07.webp",
+          "isTintable": true
+        },
+        {
+          "id": "oma8",
+          "src": "OMA08.webp",
+          "isTintable": true
+        },
+        {
+          "id": "oma9",
+          "src": "OMA09.webp",
+          "isTintable": true
+        },
+        {
+          "id": "oma10",
+          "src": "OMA10.webp",
+          "isTintable": true
+        },
+        {
+          "id": "oma11",
+          "src": "OMA11.webp",
+          "isTintable": true
+        },
+        {
+          "id": "oma12",
+          "src": "OMA12.webp",
+          "isTintable": true
+        },
+        {
+          "id": "oma13",
+          "src": "OMA13.webp",
+          "isTintable": true
+        },
+        {
+          "id": "oma14",
+          "src": "OMA14.webp",
+          "isTintable": true
+        },
+        {
+          "id": "oma15",
+          "src": "OMA15.webp",
+          "isTintable": true
+        },
+        {
+          "id": "oma16",
+          "src": "OMA16.webp",
+          "isTintable": true
+        },
+        {
+          "id": "oma17",
+          "src": "OMA17.webp",
+          "isTintable": true
+        },
+        {
+          "id": "oma18",
+          "src": "OMA18.webp",
+          "isTintable": true
+        },
+        {
+          "id": "oma19",
+          "src": "OMA19.webp",
+          "isTintable": true
+        },
+        {
+          "id": "oma20",
+          "src": "OMA20.webp",
+          "isTintable": true
+        },
+        {
+          "id": "oma21",
+          "src": "OMA21.webp",
+          "isTintable": true
+        },
+        {
+          "id": "oma22",
+          "src": "OMA22.webp",
+          "isTintable": true
+        },
+        {
+          "id": "oma23",
+          "src": "OMA23.webp",
+          "isTintable": true
+        },
+        {
+          "id": "oma24",
+          "src": "OMA24.webp",
+          "isTintable": true
+        },
+        {
+          "id": "oma25",
+          "src": "OMA25.webp",
+          "isTintable": true
+        },
+        {
+          "id": "oma26",
+          "src": "OMA26.webp",
+          "isTintable": true
+        },
+        {
+          "id": "oma27",
+          "src": "OMA27.webp",
+          "isTintable": true
+        },
+        {
+          "id": "oma28",
+          "src": "OMA28.webp",
+          "isTintable": true
+        },
+        {
+          "id": "oma29",
+          "src": "OMA29.webp",
+          "isTintable": true
+        },
+        {
+          "id": "oma30",
+          "src": "OMA30.webp",
+          "isTintable": true
+        },
+        {
+          "id": "oma31",
+          "src": "OMA31.webp",
+          "isTintable": true
+        },
+        {
+          "id": "oma32",
+          "src": "OMA32.webp",
+          "isTintable": true
+        },
+        {
+          "id": "oma33",
+          "src": "OMA33.webp",
+          "isTintable": true
+        },
+        {
+          "id": "oma34",
+          "src": "OMA34.webp",
+          "isTintable": true
+        },
+        {
+          "id": "oma35",
+          "src": "OMA35.webp",
+          "isTintable": true
+        },
+        {
+          "id": "oma36",
+          "src": "OMA36.webp",
+          "isTintable": true
+        },
+        {
+          "id": "oma37",
+          "src": "OMA37.webp",
+          "isTintable": true
+        },
+        {
+          "id": "oma38",
+          "src": "OMA38.webp",
+          "isTintable": true
+        },
+        {
+          "id": "oma39",
+          "src": "OMA39.webp",
+          "isTintable": true
+        }
+      ]
+    },
+    {
       "id": "karnataka_tourism_63",
       "name": "ಕರ್ನಾಟಕ ಪ್ರವಾಸ",
       "isPremium": false,
