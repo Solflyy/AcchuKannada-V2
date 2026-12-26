@@ -20,6 +20,14 @@
                     "fontFamily": "NotoSerifKannada-Black",
                     "fontSize": 44.0
                 }
+            ],
+            "stickers": [
+                {
+                    "src": "https://raw.githubusercontent.com/Solflyy/AcchuKannada-V2/refs/heads/main/assets/stickers/OMA36.webp",
+                    "y": -71.0,
+                    "isTintable": true,
+                    "color": "#FFD700"
+                }
             ]
         },
         {
