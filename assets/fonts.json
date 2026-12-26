@@ -49,7 +49,8 @@
                     "label": "Utsava",
                     "value": "Utsava",
                     "file": "https://raw.githubusercontent.com/Solflyy/AcchuKannada-V2/main/assets/fonts/Utsava-Regular.ttf",
-                    "isPremium": true
+                    "isPremium": true,
+                    "enabled": false
                 },
                 {
                     "label": "Gundu",
