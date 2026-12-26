@@ -13,18 +13,20 @@
                     "letterSpacing": 0.49493504,
                     "isBold": true,
                     "x": 0.30397034,
-                    "y": 9.955643
+                    "y": 93.95564
                 },
                 {
                     "text": "ಶುಭಾಶಯಗಳು",
                     "fontFamily": "NotoSerifKannada-Black",
-                    "fontSize": 44.0
+                    "fontSize": 44.0,
+                    "textShape": "arc",
+                    "textCurveAmount": 50.0
                 }
             ],
             "stickers": [
                 {
                     "src": "https://raw.githubusercontent.com/Solflyy/AcchuKannada-V2/refs/heads/main/assets/stickers/OMA36.webp",
-                    "y": -103.0,
+                    "y": 57.0,
                     "isTintable": true,
                     "color": "#FFD700"
                 }
