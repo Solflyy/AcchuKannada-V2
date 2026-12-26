@@ -28,7 +28,8 @@
                     "label": "Chitraloka Script",
                     "value": "ChitralokaScript",
                     "file": "https://raw.githubusercontent.com/Solflyy/AcchuKannada-V2/main/assets/fonts/ChitralokaScript-Italic.ttf",
-                    "isPremium": true
+                    "isPremium": true,
+                    "enabled": false
                 },
                 {
                     "label": "Mysuru Banner",
