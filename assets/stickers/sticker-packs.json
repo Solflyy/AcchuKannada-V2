@@ -2,6 +2,99 @@
     "baseUrl": "https://raw.githubusercontent.com/Solflyy/AcchuKannada-V2/refs/heads/main/assets/stickers",
     "packs": [
         {
+            "id": "birthday_elements_3d",
+            "name": "ಹುಟ್ಟುಹಬ್ಬದ ಅಲಂಕಾರ",
+            "isPremium": false,
+            "isTintable": false,
+            "stickers": [
+                {
+                    "id": "bde1",
+                    "src": "BDE01.webp",
+                    "isTintable": false
+                },
+                {
+                    "id": "bde2",
+                    "src": "BDE02.webp",
+                    "isTintable": false
+                },
+                {
+                    "id": "bde3",
+                    "src": "BDE03.webp",
+                    "isTintable": false
+                },
+                {
+                    "id": "bde4",
+                    "src": "BDE04.webp",
+                    "isTintable": false
+                },
+                {
+                    "id": "bde5",
+                    "src": "BDE05.webp",
+                    "isTintable": false
+                },
+                {
+                    "id": "bde6",
+                    "src": "BDE06.webp",
+                    "isTintable": false
+                },
+                {
+                    "id": "bde7",
+                    "src": "BDE07.webp",
+                    "isTintable": false
+                },
+                {
+                    "id": "bde8",
+                    "src": "BDE08.webp",
+                    "isTintable": false
+                },
+                {
+                    "id": "bde9",
+                    "src": "BDE09.webp",
+                    "isTintable": false
+                },
+                {
+                    "id": "bde10",
+                    "src": "BDE10.webp",
+                    "isTintable": false
+                },
+                {
+                    "id": "bde11",
+                    "src": "BDE11.webp",
+                    "isTintable": false
+                },
+                {
+                    "id": "bde12",
+                    "src": "BDE12.webp",
+                    "isTintable": false
+                },
+                {
+                    "id": "bde13",
+                    "src": "BDE13.webp",
+                    "isTintable": false
+                },
+                {
+                    "id": "bde14",
+                    "src": "BDE14.webp",
+                    "isTintable": false
+                },
+                {
+                    "id": "bde15",
+                    "src": "BDE15.webp",
+                    "isTintable": false
+                },
+                {
+                    "id": "bde16",
+                    "src": "BDE16.webp",
+                    "isTintable": false
+                },
+                {
+                    "id": "bde17",
+                    "src": "BDE17.webp",
+                    "isTintable": false
+                }
+            ]
+        },
+        {
             "id": "blank_paper",
             "name": "ಖಾಲಿ ಕಾಗದ",
             "isPremium": false,
@@ -374,89 +467,6 @@
                 {
                     "id": "ktr20",
                     "src": "KTR20.webp",
-                    "isTintable": false
-                }
-            ]
-        },
-        {
-            "id": "birthday_elements_3d",
-            "name": "ಹುಟ್ಟುಹಬ್ಬದ ಅಲಂಕಾರ",
-            "isPremium": false,
-            "isTintable": false,
-            "stickers": [
-                {
-                    "id": "bde1",
-                    "src": "BDE01.webp",
-                    "isTintable": false
-                },
-                {
-                    "id": "bde2",
-                    "src": "BDE02.webp",
-                    "isTintable": false
-                },
-                {
-                    "id": "bde3",
-                    "src": "BDE03.webp",
-                    "isTintable": false
-                },
-                {
-                    "id": "bde4",
-                    "src": "BDE04.webp",
-                    "isTintable": false
-                },
-                {
-                    "id": "bde5",
-                    "src": "BDE05.webp",
-                    "isTintable": false
-                },
-                {
-                    "id": "bde6",
-                    "src": "BDE06.webp",
-                    "isTintable": false
-                },
-                {
-                    "id": "bde7",
-                    "src": "BDE07.webp",
-                    "isTintable": false
-                },
-                {
-                    "id": "bde8",
-                    "src": "BDE08.webp",
-                    "isTintable": false
-                },
-                {
-                    "id": "bde9",
-                    "src": "BDE09.webp",
-                    "isTintable": false
-                },
-                {
-                    "id": "bde10",
-                    "src": "BDE10.webp",
-                    "isTintable": false
-                },
-                {
-                    "id": "bde11",
-                    "src": "BDE11.webp",
-                    "isTintable": false
-                },
-                {
-                    "id": "bde12",
-                    "src": "BDE12.webp",
-                    "isTintable": false
-                },
-                {
-                    "id": "bde13",
-                    "src": "BDE13.webp",
-                    "isTintable": false
-                },
-                {
-                    "id": "bde14",
-                    "src": "BDE14.webp",
-                    "isTintable": false
-                },
-                {
-                    "id": "bde15",
-                    "src": "BDE15.webp",
                     "isTintable": false
                 }
             ]
