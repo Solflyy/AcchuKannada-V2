@@ -1,32 +1,6 @@
 {
     "templates": [
         {
-            "id": "tpl_66035",
-            "name": "New Kannada Design",
-            "lines": [
-                {
-                    "text": "ಹಬ್ಬದ",
-                    "fontFamily": "Padyakke",
-                    "fontSize": 30.0,
-                    "color": "#FFD700",
-                    "isBold": true
-                },
-                {
-                    "text": "ಶುಭಾಶಯಗಳು",
-                    "fontFamily": "Padyakke",
-                    "fontSize": 44.0
-                }
-            ],
-            "stickers": [
-                {
-                    "src": "https://raw.githubusercontent.com/Solflyy/AcchuKannada-V2/refs/heads/main/assets/stickers/ORN16.webp",
-                    "x": 101.0,
-                    "isTintable": true,
-                    "color": "#FFD700"
-                }
-            ]
-        },
-        {
             "id": "tdt_bday1",
             "name": "Birthday Wish",
             "category": "Birthday",
