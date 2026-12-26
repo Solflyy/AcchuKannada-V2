@@ -2,6 +2,72 @@
     "baseUrl": "https://raw.githubusercontent.com/Solflyy/AcchuKannada-V2/refs/heads/main/assets/stickers",
     "packs": [
         {
+            "id": "blank_paper",
+            "name": "ಖಾಲಿ ಕಾಗದ",
+            "isPremium": false,
+            "isTintable": false,
+            "stickers": [
+                {
+                    "id": "bp1",
+                    "src": "paper_01.webp"
+                },
+                {
+                    "id": "bp2",
+                    "src": "paper_02.webp"
+                },
+                {
+                    "id": "bp4",
+                    "src": "paper_04.webp"
+                },
+                {
+                    "id": "bp5",
+                    "src": "paper_05.webp"
+                },
+                {
+                    "id": "bp6",
+                    "src": "paper_06.webp"
+                },
+                {
+                    "id": "bp7",
+                    "src": "paper_07.webp"
+                },
+                {
+                    "id": "bp8",
+                    "src": "paper_08.webp"
+                },
+                {
+                    "id": "bp9",
+                    "src": "paper_09.webp"
+                },
+                {
+                    "id": "bp10",
+                    "src": "paper_10.webp"
+                },
+                {
+                    "id": "bp11",
+                    "src": "paper_11.webp"
+                },
+                {
+                    "id": "bp12",
+                    "src": "paper_12.webp"
+                },
+                {
+                    "id": "bp13",
+                    "src": "paper_13.webp"
+                },
+                {
+                    "id": "paper1",
+                    "src": "PAPER01.webp",
+                    "isTintable": false
+                },
+                {
+                    "id": "paper2",
+                    "src": "PAPER02.webp",
+                    "isTintable": false
+                }
+            ]
+        },
+        {
             "id": "ornamental_micro_accents_64",
             "name": "ಸೂಕ್ಷ್ಮ ಅಲಂಕಾರ",
             "isPremium": false,
@@ -1391,60 +1457,6 @@
                     "id": "desi_15",
                     "src": "desi_15.webp",
                     "isTintable": false
-                }
-            ]
-        },
-        {
-            "id": "blank_paper",
-            "name": "ಖಾಲಿ ಕಾಗದ",
-            "stickers": [
-                {
-                    "id": "bp1",
-                    "src": "paper_01.webp"
-                },
-                {
-                    "id": "bp2",
-                    "src": "paper_02.webp"
-                },
-                {
-                    "id": "bp4",
-                    "src": "paper_04.webp"
-                },
-                {
-                    "id": "bp5",
-                    "src": "paper_05.webp"
-                },
-                {
-                    "id": "bp6",
-                    "src": "paper_06.webp"
-                },
-                {
-                    "id": "bp7",
-                    "src": "paper_07.webp"
-                },
-                {
-                    "id": "bp8",
-                    "src": "paper_08.webp"
-                },
-                {
-                    "id": "bp9",
-                    "src": "paper_09.webp"
-                },
-                {
-                    "id": "bp10",
-                    "src": "paper_10.webp"
-                },
-                {
-                    "id": "bp11",
-                    "src": "paper_11.webp"
-                },
-                {
-                    "id": "bp12",
-                    "src": "paper_12.webp"
-                },
-                {
-                    "id": "bp13",
-                    "src": "paper_13.webp"
                 }
             ]
         },
