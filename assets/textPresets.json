@@ -580,7 +580,7 @@
   "months": {
     "1": [
       {
-        "text": "ಜನವರಿ ಶುಭಾಶಯಗಳು · ಹೊಸ ಭರವಸೆ ✨",
+        "text": "ಜನವರಿ ಶುಭಾಶಯಗಳು · ಹೊಸ ಭರವಸೆ",
         "font": "KarnataGTNBold",
         "weight": 700,
         "color": "#FACC15"
@@ -592,7 +592,7 @@
         "color": "#F8FAFC"
       },
       {
-        "text": "ಸುಗ್ಗಿಯ ಸಡಗರ, ಹೊಸ ಆರಂಭ 🌾",
+        "text": "ಸುಗ್ಗಿಯ ಸಡಗರ, ಹೊಸ ಆರಂಭ",
         "font": "BenneRegular",
         "weight": 700,
         "color": "#FDE68A"
@@ -600,7 +600,7 @@
     ],
     "2": [
       {
-        "text": "ಫೆಬ್ರವರಿ ವಸಂತದ ತಂಗಾಳಿ 🌸",
+        "text": "ಫೆಬ್ರವರಿ ವಸಂತದ ತಂಗಾಳಿ",
         "font": "Narasimha",
         "weight": 600,
         "color": "#F472B6"
@@ -620,13 +620,13 @@
     ],
     "3": [
       {
-        "text": "ಬಣ್ಣಗಳ ಮಾಸ, ಹೊಸ ಚೈತನ್ಯ 🎨",
+        "text": "ಬಣ್ಣಗಳ ಮಾಸ, ಹೊಸ ಚೈತನ್ಯ",
         "font": "SRIRAJU_Bold",
         "weight": 800,
         "color": "#FB923C"
       },
       {
-        "text": "ವಸಂತ ಋತುವಿನ ಸಂಭ್ರಮ 🌿",
+        "text": "ವಸಂತ ಋತುವಿನ ಸಂಭ್ರಮ",
         "font": "Anek-Bold",
         "weight": 700,
         "color": "#34D399"
@@ -640,7 +640,7 @@
     ],
     "4": [
       {
-        "text": "ಯುಗಾದಿಯ ಹೊಸ ಹುರುಪು 🌿",
+        "text": "ಯುಗಾದಿಯ ಹೊಸ ಹುರುಪು",
         "font": "Padyakke",
         "weight": 800,
         "color": "#A7F3D0"
@@ -652,7 +652,7 @@
         "color": "#FDE68A"
       },
       {
-        "text": "ಹೊಸ ವರುಷ, ಹೊಸ ಹೆಜ್ಜೆ ✨",
+        "text": "ಹೊಸ ವರುಷ, ಹೊಸ ಹೆಜ್ಜೆ",
         "font": "KarnataGTNExtraBold",
         "weight": 800,
         "color": "#FFFFFF"
@@ -660,13 +660,13 @@
     ],
     "5": [
       {
-        "text": "ಬೇಸಿಗೆ ರಜೆ, ಸವಿ ನೆನಪುಗಳು ☀️",
+        "text": "ಬೇಸಿಗೆ ರಜೆ, ಸವಿ ನೆನಪುಗಳು",
         "font": "Akaya",
         "weight": 700,
         "color": "#FACC15"
       },
       {
-        "text": "ಸುಡುವ ಬಿಸಿಲಲ್ಲೂ ಸಿಹಿ ನಗು 😊",
+        "text": "ಸುಡುವ ಬಿಸಿಲಲ್ಲೂ ಸಿಹಿ ನಗು",
         "font": "Anek-SemiBold",
         "weight": 600,
         "color": "#FFFFFF"
@@ -680,7 +680,7 @@
     ],
     "6": [
       {
-        "text": "ಮೊದಲ ಮಳೆಯ ಮಣ್ಣಿನ ಪರಿಮಳ 🌧️",
+        "text": "ಮೊದಲ ಮಳೆಯ ಮಣ್ಣಿನ ಪರಿಮಳ",
         "font": "Puchamthe",
         "weight": 700,
         "color": "#38BDF8"
@@ -692,7 +692,7 @@
         "color": "#A7F3D0"
       },
       {
-        "text": "ಹಸಿರು ಹೊದ್ದು ನಿಂತ ಮಲೆನಾಡು 🌿",
+        "text": "ಹಸಿರು ಹೊದ್ದು ನಿಂತ ಮಲೆನಾಡು",
         "font": "ATSBandipura",
         "weight": 700,
         "color": "#34D399"
@@ -700,19 +700,19 @@
     ],
     "7": [
       {
-        "text": "ಮಲೆನಾಡ ಮಳೆ, ಬಿಸಿ ಕಾಫಿ ☕",
+        "text": "ಮಲೆನಾಡ ಮಳೆ, ಬಿಸಿ ಕಾಫಿ",
         "font": "ATSChikkamagaluru",
         "weight": 700,
         "color": "#FDE68A"
       },
       {
-        "text": "ಆಷಾಢದ ಗಾಳಿ, ಕಿಟಕಿ ಪಕ್ಕ ಮಳೆ 🌧️",
+        "text": "ಆಷಾಢದ ಗಾಳಿ, ಕಿಟಕಿ ಪಕ್ಕ ಮಳೆ",
         "font": "BenneRegular",
         "weight": 600,
         "color": "#BAE6FD"
       },
       {
-        "text": "ಹಸಿರು ತುಂಬಿದ ಕನ್ನಡ ನಾಡು 💚",
+        "text": "ಹಸಿರು ತುಂಬಿದ ಕನ್ನಡ ನಾಡು",
         "font": "BandipurOne",
         "weight": 700,
         "color": "#34D399"
@@ -720,7 +720,7 @@
     ],
     "8": [
       {
-        "text": "ಶ್ರಾವಣ ಮಾಸದ ಶುಭ ಸಡಗರ 🪔",
+        "text": "ಶ್ರಾವಣ ಮಾಸದ ಶುಭ ಸಡಗರ",
         "font": "KarnataGTNBold",
         "weight": 700,
         "color": "#FACC15"
@@ -732,7 +732,7 @@
         "color": "#FDE68A"
       },
       {
-        "text": "ಹಸಿರು ಸಿರಿ, ಶ್ರಾವಣದ ಸಂಭ್ರಮ 🌿",
+        "text": "ಹಸಿರು ಸಿರಿ, ಶ್ರಾವಣದ ಸಂಭ್ರಮ",
         "font": "TiroKannadaRegular",
         "weight": 600,
         "color": "#34D399"
@@ -746,13 +746,13 @@
         "color": "#FFFFFF"
       },
       {
-        "text": "ತಂಪಾದ ಸಂಜೆ, ಶುಭ ಪ್ರಾರ್ಥನೆ 🙏",
+        "text": "ತಂಪಾದ ಸಂಜೆ, ಶುಭ ಪ್ರಾರ್ಥನೆ",
         "font": "AnchuKannadaRegular",
         "weight": 700,
         "color": "#FDE68A"
       },
       {
-        "text": "ಬೆಳಕಿನ ಹಾದಿಯ ಹೆಜ್ಜೆ ✨",
+        "text": "ಬೆಳಕಿನ ಹಾದಿಯ ಹೆಜ್ಜೆ",
         "font": "Anek-Bold",
         "weight": 700,
         "color": "#FACC15"
@@ -760,19 +760,19 @@
     ],
     "10": [
       {
-        "text": "ಶರದೃತುವಿನ ನವರಾತ್ರಿ ಸೊಬಗು ✨",
+        "text": "ಶರದೃತುವಿನ ನವರಾತ್ರಿ ಸೊಬಗು",
         "font": "SRIRAJU_Bold",
         "weight": 800,
         "color": "#FACC15"
       },
       {
-        "text": "ದಸರಾ ದೀಪಾಲಂಕಾರದ ವೈಭವ 👑",
+        "text": "ದಸರಾ ದೀಪಾಲಂಕಾರದ ವೈಭವ",
         "font": "KarnataGTNBlack",
         "weight": 800,
         "color": "#FB923C"
       },
       {
-        "text": "ಹಬ್ಬದೂಟ, ಕುಟುಂಬದ ಸಂತೋಷ ❤️",
+        "text": "ಹಬ್ಬದೂಟ, ಕುಟುಂಬದ ಸಂತೋಷ",
         "font": "Hubballi",
         "weight": 700,
         "color": "#FDE68A"
@@ -780,13 +780,13 @@
     ],
     "11": [
       {
-        "text": "ಕನ್ನಡ ರಾಜ್ಯೋತ್ಸವದ ತಿಂಗಳು 💛❤️",
+        "text": "ಕನ್ನಡ ರಾಜ್ಯೋತ್ಸವದ ತಿಂಗಳು",
         "font": "Kuvempu",
         "weight": 800,
         "color": "#FACC15"
       },
       {
-        "text": "ಕಾರ್ತಿಕ ದೀಪಗಳ ಸಾಲು 🪔",
+        "text": "ಕಾರ್ತಿಕ ದೀಪಗಳ ಸಾಲು",
         "font": "TiroKannadaRegular",
         "weight": 600,
         "color": "#FDE68A"
@@ -800,25 +800,25 @@
     ],
     "12": [
       {
-        "text": "ಡಿಸೆಂಬರ್ ಮಂಜು, ಬೆಚ್ಚಗಿನ ನೆನಪು ❄️",
+        "text": "ಡಿಸೆಂಬರ್ ಮಂಜು, ಬೆಚ್ಚಗಿನ ನೆನಪು",
         "font": "ATSChikkamagaluru",
         "weight": 700,
         "color": "#BAE6FD"
       },
       {
-        "text": "ವರ್ಷದ ಕೊನೆಯ ಸುಂದರ ಕ್ಷಣಗಳು ✨",
+        "text": "ವರ್ಷದ ಕೊನೆಯ ಸುಂದರ ಕ್ಷಣಗಳು",
         "font": "BenneRegular",
         "weight": 600,
         "color": "#FDE68A"
       },
       {
-        "text": "ಚಳಿಯ ಸಂಜೆ, ಬಿಸಿ ಕಾಫಿ ಸವಿ ☕",
+        "text": "ಚಳಿಯ ಸಂಜೆ, ಬಿಸಿ ಕಾಫಿ ಸವಿ",
         "font": "ಕನ್ನಡ ಕೈ ಬರಹ",
         "weight": 600,
         "color": "#FFFFFF"
       },
       {
-        "text": "ಕ್ರಿಸ್ಮಸ್ ಮತ್ತು ಹೊಸ ವರ್ಷದ ಸಂಭ್ರಮ 🎄",
+        "text": "ಕ್ರಿಸ್ಮಸ್ ಮತ್ತು ಹೊಸ ವರ್ಷದ ಸಂಭ್ರಮ",
         "font": "BerkshireSwashRegular",
         "weight": 700,
         "color": "#FACC15"
@@ -828,13 +828,13 @@
   "weekdays": {
     "monday": [
       {
-        "text": "ಶುಭ ಸೋಮವಾರ · ಹೊಸ ವಾರ, ಹೊಸ ಶಕ್ತಿ 💪",
+        "text": "ಶುಭ ಸೋಮವಾರ · ಹೊಸ ವಾರ, ಹೊಸ ಶಕ್ತಿ",
         "font": "KarnataGTNBold",
         "weight": 700,
         "color": "#FFFFFF"
       },
       {
-        "text": "ಓಂ ನಮಃ ಶಿವಾಯ · ಶುಭ ದಿನ 🔱",
+        "text": "ಓಂ ನಮಃ ಶಿವಾಯ · ಶುಭ ದಿನ",
         "font": "AnchuKannadaRegular",
         "weight": 700,
         "color": "#FDE68A"
@@ -842,13 +842,13 @@
     ],
     "tuesday": [
       {
-        "text": "ಶುಭ ಮಂಗಳವಾರ · ಎಲ್ಲವೂ ಮಂಗಳವಾಗಲಿ 🙏",
+        "text": "ಶುಭ ಮಂಗಳವಾರ · ಎಲ್ಲವೂ ಮಂಗಳವಾಗಲಿ",
         "font": "TiroKannadaRegular",
         "weight": 700,
         "color": "#FB923C"
       },
       {
-        "text": "ಜೈ ಹನುಮಾನ್ · ಧೈರ್ಯವೇ ಬಲ 💪",
+        "text": "ಜೈ ಹನುಮಾನ್ · ಧೈರ್ಯವೇ ಬಲ",
         "font": "SRIRAJU_Bold",
         "weight": 800,
         "color": "#FACC15"
@@ -856,13 +856,13 @@
     ],
     "wednesday": [
       {
-        "text": "ಶುಭ ಬುಧವಾರ · ನಗುವಿನಿಂದ ದಿನ ಗೆಲ್ಲಿ 😊",
+        "text": "ಶುಭ ಬುಧವಾರ · ನಗುವಿನಿಂದ ದಿನ ಗೆಲ್ಲಿ",
         "font": "Anek-Bold",
         "weight": 700,
         "color": "#34D399"
       },
       {
-        "text": "ಶಾಂತ ಮನಸ್ಸು, ಸಂತೋಷದ ದಿನ ✨",
+        "text": "ಶಾಂತ ಮನಸ್ಸು, ಸಂತೋಷದ ದಿನ",
         "font": "BenneRegular",
         "weight": 600,
         "color": "#FFFFFF"
@@ -870,13 +870,13 @@
     ],
     "thursday": [
       {
-        "text": "ಶುಭ ಗುರುವಾರ · ಗುರು ಕೃಪೆ ಸದಾ ಇರಲಿ 🙏",
+        "text": "ಶುಭ ಗುರುವಾರ · ಗುರು ಕೃಪೆ ಸದಾ ಇರಲಿ",
         "font": "NotoSerifKannadaBold",
         "weight": 700,
         "color": "#FACC15"
       },
       {
-        "text": "ಓಂ ಶ್ರೀ ರಾಘವೇಂದ್ರಾಯ ನಮಃ 🪔",
+        "text": "ಓಂ ಶ್ರೀ ರಾಘವೇಂದ್ರಾಯ ನಮಃ",
         "font": "AnchuKannadaRegular",
         "weight": 700,
         "color": "#FDE68A"
@@ -884,13 +884,13 @@
     ],
     "friday": [
       {
-        "text": "ಶುಭ ಶುಕ್ರವಾರ · ಸಿರಿಸಂಪದ ತುಂಬಲಿ 🪔",
+        "text": "ಶುಭ ಶುಕ್ರವಾರ · ಸಿರಿಸಂಪದ ತುಂಬಲಿ",
         "font": "Padyakke",
         "weight": 800,
         "color": "#FACC15"
       },
       {
-        "text": "ವರಲಕ್ಷ್ಮಿ ಕೃಪೆ, ಶುಭ ಶುಕ್ರವಾರ 🌸",
+        "text": "ವರಲಕ್ಷ್ಮಿ ಕೃಪೆ, ಶುಭ ಶುಕ್ರವಾರ",
         "font": "TiroKannadaRegular",
         "weight": 600,
         "color": "#F472B6"
@@ -898,13 +898,13 @@
     ],
     "saturday": [
       {
-        "text": "ಶುಭ ಶನಿವಾರ · ವೀಕೆಂಡ್ ವೈಬ್ಸ್ ✨",
+        "text": "ಶುಭ ಶನಿವಾರ · ವೀಕೆಂಡ್ ವೈಬ್ಸ್",
         "font": "ATSSquareBold",
         "weight": 700,
         "color": "#38BDF8"
       },
       {
-        "text": "ಜೈ ಶನೇಶ್ವರ · ಒಳ್ಳೆಯದಾಗಲಿ 🙏",
+        "text": "ಜೈ ಶನೇಶ್ವರ · ಒಳ್ಳೆಯದಾಗಲಿ",
         "font": "KarnataGTNMedium",
         "weight": 600,
         "color": "#F8FAFC"
@@ -912,13 +912,13 @@
     ],
     "sunday": [
       {
-        "text": "ಸುಂದರ ಭಾನುವಾರ · ನಿರಾಳ ವಿಶ್ರಾಂತಿ ☕",
+        "text": "ಸುಂದರ ಭಾನುವಾರ · ನಿರಾಳ ವಿಶ್ರಾಂತಿ",
         "font": "Akaya",
         "weight": 700,
         "color": "#FDE68A"
       },
       {
-        "text": "ಕುಟುಂಬದೊಡನೆ ಭಾನುವಾರದ ಸಂತೋಷ ❤️",
+        "text": "ಕುಟುಂಬದೊಡನೆ ಭಾನುವಾರದ ಸಂತೋಷ",
         "font": "ಕನ್ನಡ ಕೈ ಬರಹ",
         "weight": 600,
         "color": "#FFFFFF"
@@ -928,13 +928,13 @@
   "categories": {
     "vaikuntha_ekadashi": [
       {
-        "text": "ವೈಕುಂಠ ಏಕಾದಶಿಯ ಹಾರ್ದಿಕ ಶುಭಾಶಯಗಳು 🙏",
+        "text": "ವೈಕುಂಠ ಏಕಾದಶಿಯ ಹಾರ್ದಿಕ ಶುಭಾಶಯಗಳು",
         "font": "AnchuKannadaRegular",
         "weight": 700,
         "color": "#FACC15"
       },
       {
-        "text": "ಓಂ ನಮೋ ವೆಂಕಟೇಶಾಯ · ಶುಭ ಗೀತಾ ಜಯಂತಿ ✨",
+        "text": "ಓಂ ನಮೋ ವೆಂಕಟೇಶಾಯ · ಶುಭ ಗೀತಾ ಜಯಂತಿ",
         "font": "NotoSerifKannadaBold",
         "weight": 700,
         "color": "#FDE68A"
@@ -942,19 +942,19 @@
     ],
     "datta_jayanti": [
       {
-        "text": "ಶ್ರೀ ಗುರು ದತ್ತಾತ್ರೇಯ ಜಯಂತಿ ಶುಭಾಶಯಗಳು 🙏",
+        "text": "ಶ್ರೀ ಗುರು ದತ್ತಾತ್ರೇಯ ಜಯಂತಿ ಶುಭಾಶಯಗಳು",
         "font": "AnchuKannadaRegular",
         "weight": 700,
         "color": "#FACC15"
       },
       {
-        "text": "ದಿಗಂಬರ ದಿಗಂಬರ ಶ್ರೀಪಾದ ವಲ್ಲಭ ದಿಗಂಬರ 🪔",
+        "text": "ದಿಗಂಬರ ದಿಗಂಬರ ಶ್ರೀಪಾದ ವಲ್ಲಭ ದಿಗಂಬರ",
         "font": "TiroKannadaRegular",
         "weight": 700,
         "color": "#FB923C"
       },
       {
-        "text": "ಶ್ರೀ ದತ್ತ ಗುರು ಕೃಪೆ ಸದಾ ನಿಮ್ಮ ಮೇಲಿರಲಿ ✨",
+        "text": "ಶ್ರೀ ದತ್ತ ಗುರು ಕೃಪೆ ಸದಾ ನಿಮ್ಮ ಮೇಲಿರಲಿ",
         "font": "KarnataGTNBold",
         "weight": 700,
         "color": "#FDE68A"
@@ -962,13 +962,13 @@
     ],
     "kisan_diwas": [
       {
-        "text": "ರೈತ ದೇಶದ ಬೆನ್ನೆಲುಬು · ಕಿಸಾನ್ ದಿವಸ್ ನಮನ 🌾",
+        "text": "ರೈತ ದೇಶದ ಬೆನ್ನೆಲುಬು · ಕಿಸಾನ್ ದಿವಸ್ ನಮನ",
         "font": "KarnataGTNExtraBold",
         "weight": 800,
         "color": "#34D399"
       },
       {
-        "text": "ಅನ್ನದಾತ ಸುಖೀ ಭವ · ರಾಷ್ಟ್ರೀಯ ರೈತರ ದಿನ 🙏",
+        "text": "ಅನ್ನದಾತ ಸುಖೀ ಭವ · ರಾಷ್ಟ್ರೀಯ ರೈತರ ದಿನ",
         "font": "Karantha",
         "weight": 700,
         "color": "#FACC15"
@@ -982,13 +982,13 @@
     ],
     "christmas_eve": [
       {
-        "text": "ಶಾಂತಿ ಮತ್ತು ಪ್ರೀತಿಯ ಕ್ರಿಸ್ಮಸ್ ಸಂಜೆ ✨",
+        "text": "ಶಾಂತಿ ಮತ್ತು ಪ್ರೀತಿಯ ಕ್ರಿಸ್ಮಸ್ ಸಂಜೆ",
         "font": "BerkshireSwashRegular",
         "weight": 700,
         "color": "#FDE68A"
       },
       {
-        "text": "ಕ್ರಿಸ್ಮಸ್ ಮುನ್ನಾದಿನದ ಹಾರ್ದಿಕ ಶುಭಾಶಯಗಳು 🎄",
+        "text": "ಕ್ರಿಸ್ಮಸ್ ಮುನ್ನಾದಿನದ ಹಾರ್ದಿಕ ಶುಭಾಶಯಗಳು",
         "font": "CroissantOneRegular",
         "weight": 700,
         "color": "#F8FAFC"
@@ -996,19 +996,19 @@
     ],
     "christmas": [
       {
-        "text": "ಮೆರ್ರಿ ಕ್ರಿಸ್ಮಸ್ · ಶಾಂತಿ ಮತ್ತು ಪ್ರೀತಿ ಹರಡಲಿ 🎄",
+        "text": "ಮೆರ್ರಿ ಕ್ರಿಸ್ಮಸ್ · ಶಾಂತಿ ಮತ್ತು ಪ್ರೀತಿ ಹರಡಲಿ",
         "font": "BerkshireSwashRegular",
         "weight": 700,
         "color": "#FACC15"
       },
       {
-        "text": "ಕ್ರಿಸ್ಮಸ್ ಹಬ್ಬದ ಹಾರ್ದಿಕ ಶುಭಾಶಯಗಳು ✨",
+        "text": "ಕ್ರಿಸ್ಮಸ್ ಹಬ್ಬದ ಹಾರ್ದಿಕ ಶುಭಾಶಯಗಳು",
         "font": "KarnataGTNBold",
         "weight": 700,
         "color": "#FFFFFF"
       },
       {
-        "text": "ತುಳಸಿ ಪೂಜಾ ದಿನದ ಶುಭಾಶಯಗಳು 🌿🪔",
+        "text": "ತುಳಸಿ ಪೂಜಾ ದಿನದ ಶುಭಾಶಯಗಳು",
         "font": "TiroKannadaRegular",
         "weight": 700,
         "color": "#34D399"
@@ -1016,7 +1016,7 @@
     ],
     "veer_bal_diwas": [
       {
-        "text": "ವೀರ ಬಾಲ ದಿನ · ಧೈರ್ಯ ಮತ್ತು ತ್ಯಾಗಕ್ಕೆ ನಮನ 🙏",
+        "text": "ವೀರ ಬಾಲ ದಿನ · ಧೈರ್ಯ ಮತ್ತು ತ್ಯಾಗಕ್ಕೆ ನಮನ",
         "font": "KarnataGTNBlack",
         "weight": 800,
         "color": "#FB923C"
@@ -1030,19 +1030,19 @@
     ],
     "kuvempu_jayanti": [
       {
-        "text": "ವಿಶ್ವಮಾನವ ಸಂದೇಶ ಸಾರಿದ ಕುವೆಂಪು ಜಯಂತಿ 🙏",
+        "text": "ವಿಶ್ವಮಾನವ ಸಂದೇಶ ಸಾರಿದ ಕುವೆಂಪು ಜಯಂತಿ",
         "font": "Kuvempu",
         "weight": 800,
         "color": "#FACC15"
       },
       {
-        "text": "ಎಲ್ಲಾದರು ಇರು ಎಂತಾದರು ಇರು ಎಂದೆಂದಿಗೂ ನೀ ಕನ್ನಡವಾಗಿರು 💛❤️",
+        "text": "ಎಲ್ಲಾದರು ಇರು ಎಂತಾದರು ಇರು ಎಂದೆಂದಿಗೂ ನೀ ಕನ್ನಡವಾಗಿರು",
         "font": "KarnataGTNExtraBold",
         "weight": 800,
         "color": "#FF6B6B"
       },
       {
-        "text": "ಓ ನನ್ನ ಚೇತನ, ಆಗು ನೀ ಅನಿಕೇತನ ✨",
+        "text": "ಓ ನನ್ನ ಚೇತನ, ಆಗು ನೀ ಅನಿಕೇತನ",
         "font": "TiroKannadaRegular",
         "weight": 700,
         "color": "#FDE68A"
@@ -1056,19 +1056,19 @@
     ],
     "year_end": [
       {
-        "text": "ಧನ್ಯವಾದಗಳು 2026 · ಸ್ವಾಗತ 2027 ✨",
+        "text": "ಧನ್ಯವಾದಗಳು 2026 · ಸ್ವಾಗತ 2027",
         "font": "DynaPuffBold",
         "weight": 800,
         "color": "#FACC15"
       },
       {
-        "text": "ಕಳೆದ ನೆನಪು ಸಿಹಿ, ಬರುವ ವರ್ಷ ಸವಿ 🎉",
+        "text": "ಕಳೆದ ನೆನಪು ಸಿಹಿ, ಬರುವ ವರ್ಷ ಸವಿ",
         "font": "SRIRAJU_Bold",
         "weight": 700,
         "color": "#38BDF8"
       },
       {
-        "text": "Goodbye 2026 · Welcome New Dreams ✨",
+        "text": "Goodbye 2026 · Welcome New Dreams",
         "font": "BerkshireSwashRegular",
         "weight": 700,
         "color": "#FDE68A"
@@ -1076,13 +1076,13 @@
     ],
     "new_year": [
       {
-        "text": "ಹೊಸ ವರ್ಷ 2027 ರ ಹಾರ್ದಿಕ ಶುಭಾಶಯಗಳು ✨",
+        "text": "ಹೊಸ ವರ್ಷ 2027 ರ ಹಾರ್ದಿಕ ಶುಭಾಶಯಗಳು",
         "font": "KarnataGTNBlack",
         "weight": 800,
         "color": "#FACC15"
       },
       {
-        "text": "ನವ ವರುಷ, ನವ ಹರುಷ, ನವ ಕನಸು 🌟",
+        "text": "ನವ ವರುಷ, ನವ ಹರುಷ, ನವ ಕನಸು",
         "font": "SRIRAJU_Bold",
         "weight": 700,
         "color": "#FFFFFF"
@@ -1096,13 +1096,13 @@
     ],
     "kambara_jayanti": [
       {
-        "text": "ಜ್ಞಾನಪೀಠ ಪ್ರಶಸ್ತಿ ಪುರಸ್ಕೃತ ಚಂದ್ರಶೇಖರ ಕಂಬಾರ ಜಯಂತಿ 🙏",
+        "text": "ಜ್ಞಾನಪೀಠ ಪ್ರಶಸ್ತಿ ಪುರಸ್ಕೃತ ಚಂದ್ರಶೇಖರ ಕಂಬಾರ ಜಯಂತಿ",
         "font": "Bendre",
         "weight": 700,
         "color": "#FACC15"
       },
       {
-        "text": "ಜಾನಪದ ಲೋಕದ ಮೇರು ಕವಿ ಕಂಬಾರರಿಗೆ ನಮನ ✨",
+        "text": "ಜಾನಪದ ಲೋಕದ ಮೇರು ಕವಿ ಕಂಬಾರರಿಗೆ ನಮನ",
         "font": "TiroKannadaRegular",
         "weight": 700,
         "color": "#FDE68A"
@@ -1110,7 +1110,7 @@
     ],
     "bm_shri_jayanti": [
       {
-        "text": "ಕನ್ನಡ ಕಣ್ವ ಬಿ.ಎಂ. ಶ್ರೀಕಂಠಯ್ಯ ಜಯಂತಿ 🙏",
+        "text": "ಕನ್ನಡ ಕಣ್ವ ಬಿ.ಎಂ. ಶ್ರೀಕಂಠಯ್ಯ ಜಯಂತಿ",
         "font": "NotoSerifKannadaBlack",
         "weight": 800,
         "color": "#FACC15"
@@ -1124,13 +1124,13 @@
     ],
     "vivekananda_youth_day": [
       {
-        "text": "ಏಳಿ ಎದ್ದೇಳಿ ಗುರಿ ಮುಟ್ಟುವ ತನಕ ನಿಲ್ಲದಿರಿ 🔥",
+        "text": "ಏಳಿ ಎದ್ದೇಳಿ ಗುರಿ ಮುಟ್ಟುವ ತನಕ ನಿಲ್ಲದಿರಿ",
         "font": "KarnataGTNExtraBold",
         "weight": 800,
         "color": "#FB923C"
       },
       {
-        "text": "ಸ್ವಾಮಿ ವಿವೇಕಾನಂದ ಜಯಂತಿ · ರಾಷ್ಟ್ರೀಯ ಯುವ ದಿನ 🙏",
+        "text": "ಸ್ವಾಮಿ ವಿವೇಕಾನಂದ ಜಯಂತಿ · ರಾಷ್ಟ್ರೀಯ ಯುವ ದಿನ",
         "font": "Anek-ExtraBold",
         "weight": 800,
         "color": "#FACC15"
@@ -1138,13 +1138,13 @@
     ],
     "pattadakal_utsav": [
       {
-        "text": "ಪಟ್ಟದಕಲ್ಲು ನೃತ್ಯೋತ್ಸವ · ಚಾಲುಕ್ಯ ವೈಭವ 🏛️",
+        "text": "ಪಟ್ಟದಕಲ್ಲು ನೃತ್ಯೋತ್ಸವ · ಚಾಲುಕ್ಯ ವೈಭವ",
         "font": "Kanishka",
         "weight": 700,
         "color": "#FDE68A"
       },
       {
-        "text": "ಭೋಗಿ ಹಬ್ಬದ ಸಂಭ್ರಮ, ಹೊಸ ಬೆಳಕಿನ ಸ್ವಾಗತ ✨",
+        "text": "ಭೋಗಿ ಹಬ್ಬದ ಸಂಭ್ರಮ, ಹೊಸ ಬೆಳಕಿನ ಸ್ವಾಗತ",
         "font": "AnchuKannadaRegular",
         "weight": 700,
         "color": "#FACC15"
@@ -1152,19 +1152,19 @@
     ],
     "sankranti": [
       {
-        "text": "ಮಕರ ಸಂಕ್ರಾಂತಿಯ ಹಾರ್ದಿಕ ಶುಭಾಶಯಗಳು 🪁",
+        "text": "ಮಕರ ಸಂಕ್ರಾಂತಿಯ ಹಾರ್ದಿಕ ಶುಭಾಶಯಗಳು",
         "font": "KarnataGTNBlack",
         "weight": 800,
         "color": "#FACC15"
       },
       {
-        "text": "ಎಳ್ಳು ಬೆಲ್ಲ ತಿಂದು ಒಳ್ಳೆಯ ಮಾತನಾಡಿ 🌾",
+        "text": "ಎಳ್ಳು ಬೆಲ್ಲ ತಿಂದು ಒಳ್ಳೆಯ ಮಾತನಾಡಿ",
         "font": "BenneRegular",
         "weight": 700,
         "color": "#FDE68A"
       },
       {
-        "text": "ಸುಗ್ಗಿ ಹಬ್ಬದ ಸಂಭ್ರಮ ಮನೆ ತುಂಬಲಿ ✨",
+        "text": "ಸುಗ್ಗಿ ಹಬ್ಬದ ಸಂಭ್ರಮ ಮನೆ ತುಂಬಲಿ",
         "font": "SRIRAJU_Bold",
         "weight": 700,
         "color": "#34D399"
@@ -1172,7 +1172,7 @@
     ],
     "subhas_bose_jayanti": [
       {
-        "text": "ಜೈ ಹಿಂದ್ · ನೇತಾಜಿ ಸುಭಾಷ್ ಚಂದ್ರ ಬೋಸ್ ಜಯಂತಿ 🇮🇳",
+        "text": "ಜೈ ಹಿಂದ್ · ನೇತಾಜಿ ಸುಭಾಷ್ ಚಂದ್ರ ಬೋಸ್ ಜಯಂತಿ",
         "font": "KarnataGTNBlack",
         "weight": 800,
         "color": "#FB923C"
@@ -1180,13 +1180,13 @@
     ],
     "republic_day": [
       {
-        "text": "ಗಣರಾಜ್ಯೋತ್ಸವದ ಹಾರ್ದಿಕ ಶುಭಾಶಯಗಳು 🇮🇳",
+        "text": "ಗಣರಾಜ್ಯೋತ್ಸವದ ಹಾರ್ದಿಕ ಶುಭಾಶಯಗಳು",
         "font": "KarnataGTNExtraBold",
         "weight": 800,
         "color": "#FACC15"
       },
       {
-        "text": "ಜಯ ಭಾರತ ಜನನಿಯ ತನುಜಾತೆ 💛❤️",
+        "text": "ಜಯ ಭಾರತ ಜನನಿಯ ತನುಜಾತೆ",
         "font": "Kuvempu",
         "weight": 700,
         "color": "#FFFFFF"
@@ -1200,7 +1200,7 @@
     ],
     "ks_narasimha_jayanti": [
       {
-        "text": "ಮೈಸೂರು ಮಲ್ಲಿಗೆ ಕವಿ ಕೆ.ಎಸ್. ನರಸಿಂಹಸ್ವಾಮಿ ಜಯಂತಿ 🌸",
+        "text": "ಮೈಸೂರು ಮಲ್ಲಿಗೆ ಕವಿ ಕೆ.ಎಸ್. ನರಸಿಂಹಸ್ವಾಮಿ ಜಯಂತಿ",
         "font": "Narasimha",
         "weight": 700,
         "color": "#FDE68A"
@@ -1214,7 +1214,7 @@
     ],
     "bendre_jayanti": [
       {
-        "text": "ವರಕವಿ ದ.ರಾ. ಬೇಂದ್ರೆ ಜಯಂತಿ · ಅಂಬಿಕಾತನಯದತ್ತ 🙏",
+        "text": "ವರಕವಿ ದ.ರಾ. ಬೇಂದ್ರೆ ಜಯಂತಿ · ಅಂಬಿಕಾತನಯದತ್ತ",
         "font": "Bendre",
         "weight": 800,
         "color": "#FACC15"
@@ -1228,13 +1228,13 @@
     ],
     "siddalingaiah_jayanti": [
       {
-        "text": "ಬಂಡಾಯ ಕವಿ ಡಾ. ಸಿದ್ದಲಿಂಗಯ್ಯ ಜಯಂತಿ 🙏",
+        "text": "ಬಂಡಾಯ ಕವಿ ಡಾ. ಸಿದ್ದಲಿಂಗಯ್ಯ ಜಯಂತಿ",
         "font": "KarnataGTNBold",
         "weight": 700,
         "color": "#FB923C"
       },
       {
-        "text": "ಇಕ್ರಲಾ ವದೀರ್ಲಾ · ಸಮಾನತೆಯ ದನಿಗೆ ನಮನ 🔥",
+        "text": "ಇಕ್ರಲಾ ವದೀರ್ಲಾ · ಸಮಾನತೆಯ ದನಿಗೆ ನಮನ",
         "font": "Anek-ExtraBold",
         "weight": 800,
         "color": "#FACC15"
@@ -1242,13 +1242,13 @@
     ],
     "nissar_ahmed_jayanti": [
       {
-        "text": "ನಿತ್ಯೋತ್ಸವ ಕವಿ ಕೆ.ಎಸ್. ನಿಸಾರ್ ಅಹಮದ್ ಜಯಂತಿ 🙏",
+        "text": "ನಿತ್ಯೋತ್ಸವ ಕವಿ ಕೆ.ಎಸ್. ನಿಸಾರ್ ಅಹಮದ್ ಜಯಂತಿ",
         "font": "BenneRegular",
         "weight": 700,
         "color": "#FACC15"
       },
       {
-        "text": "ಜೋಗದ ಸಿರಿ ಬೆಳಕಿನಲ್ಲಿ · ನಿತ್ಯೋತ್ಸವ ತಾಯೆ 🌿",
+        "text": "ಜೋಗದ ಸಿರಿ ಬೆಳಕಿನಲ್ಲಿ · ನಿತ್ಯೋತ್ಸವ ತಾಯೆ",
         "font": "ATSBandipura",
         "weight": 700,
         "color": "#34D399"
@@ -1256,13 +1256,13 @@
     ],
     "purandara_aradhana": [
       {
-        "text": "ಕರ್ನಾಟಕ ಸಂಗೀತ ಪಿತಾಮಹ ಪುರಂದರದಾಸ ಆರಾಧನೆ 🎶",
+        "text": "ಕರ್ನಾಟಕ ಸಂಗೀತ ಪಿತಾಮಹ ಪುರಂದರದಾಸ ಆರಾಧನೆ",
         "font": "AnchuKannadaRegular",
         "weight": 700,
         "color": "#FACC15"
       },
       {
-        "text": "ಭಾಗ್ಯದ ಲಕ್ಷ್ಮಿ ಬಾರಮ್ಮ · ದಾಸ ಶ್ರೇಷ್ಠರಿಗೆ ನಮನ 🙏",
+        "text": "ಭಾಗ್ಯದ ಲಕ್ಷ್ಮಿ ಬಾರಮ್ಮ · ದಾಸ ಶ್ರೇಷ್ಠರಿಗೆ ನಮನ",
         "font": "TiroKannadaRegular",
         "weight": 700,
         "color": "#FDE68A"
@@ -1270,13 +1270,13 @@
     ],
     "shivarudrappa_jayanti": [
       {
-        "text": "ರಾಷ್ಟ್ರಕವಿ ಜಿ.ಎಸ್. ಶಿವರುದ್ರಪ್ಪ ಜಯಂತಿ 🙏",
+        "text": "ರಾಷ್ಟ್ರಕವಿ ಜಿ.ಎಸ್. ಶಿವರುದ್ರಪ್ಪ ಜಯಂತಿ",
         "font": "NotoSerifKannadaBold",
         "weight": 700,
         "color": "#FACC15"
       },
       {
-        "text": "ಎಲ್ಲೋ ಹುಡುಕಿದೆ ಇಲ್ಲದ ದೇವರ · ಸಮನ್ವಯ ಕವಿ ನಮನ ✨",
+        "text": "ಎಲ್ಲೋ ಹುಡುಕಿದೆ ಇಲ್ಲದ ದೇವರ · ಸಮನ್ವಯ ಕವಿ ನಮನ",
         "font": "BenneRegular",
         "weight": 600,
         "color": "#FFFFFF"
@@ -1284,7 +1284,7 @@
     ],
     "vaidehi_jayanti": [
       {
-        "text": "ಕನ್ನಡದ ಶ್ರೇಷ್ಠ ಕಥೆಗಾರ್ತಿ ವೈದೇಹಿ ಜಯಂತಿ 🙏",
+        "text": "ಕನ್ನಡದ ಶ್ರೇಷ್ಠ ಕಥೆಗಾರ್ತಿ ವೈದೇಹಿ ಜಯಂತಿ",
         "font": "ಕನ್ನಡ ಕೈ ಬರಹ",
         "weight": 600,
         "color": "#F472B6"
@@ -1292,7 +1292,7 @@
     ],
     "ratha_saptami": [
       {
-        "text": "ರಥ ಸಪ್ತಮಿಯ ಶುಭಾಶಯಗಳು · ಸೂರ್ಯ ನಾರಾಯಣ ಕೃಪೆ ☀️",
+        "text": "ರಥ ಸಪ್ತಮಿಯ ಶುಭಾಶಯಗಳು · ಸೂರ್ಯ ನಾರಾಯಣ ಕೃಪೆ",
         "font": "SRIRAJU_Bold",
         "weight": 800,
         "color": "#FACC15"
@@ -1300,19 +1300,19 @@
     ],
     "valentines": [
       {
-        "text": "ಒಲವೇ ಜೀವನ ಸಾಕ್ಷಾತ್ಕಾರ ❤️",
+        "text": "ಒಲವೇ ಜೀವನ ಸಾಕ್ಷಾತ್ಕಾರ",
         "font": "Narasimha",
         "weight": 700,
         "color": "#FF6B6B"
       },
       {
-        "text": "ನೀನಿರಲು ಜೊತೆಗೆ ಬದುಕೇ ಹಬ್ಬ ✨",
+        "text": "ನೀನಿರಲು ಜೊತೆಗೆ ಬದುಕೇ ಹಬ್ಬ",
         "font": "ಕನ್ನಡ ಕೈ ಬರಹ",
         "weight": 600,
         "color": "#F472B6"
       },
       {
-        "text": "ಪ್ರೇಮ ಸಾಗರದ ಅಲೆಗಳು 💕",
+        "text": "ಪ್ರೇಮ ಸಾಗರದ ಅಲೆಗಳು",
         "font": "BerkshireSwashRegular",
         "weight": 700,
         "color": "#FDE68A"
@@ -1320,7 +1320,7 @@
     ],
     "madhva_navami": [
       {
-        "text": "ಶ್ರೀ ಮಧ್ವ ನವಮಿಯ ಶುಭಾಶಯಗಳು · ಶ್ರೀ ಗುರುಭ್ಯೋ ನಮಃ 🙏",
+        "text": "ಶ್ರೀ ಮಧ್ವ ನವಮಿಯ ಶುಭಾಶಯಗಳು · ಶ್ರೀ ಗುರುಭ್ಯೋ ನಮಃ",
         "font": "AnchuKannadaRegular",
         "weight": 700,
         "color": "#FDE68A"
@@ -1328,7 +1328,7 @@
     ],
     "adiga_jayanti": [
       {
-        "text": "ನವ್ಯ ಕಾವ್ಯದ ಹರಿಕಾರ ಗೋಪಾಲಕೃಷ್ಣ ಅಡಿಗ ಜಯಂತಿ 🙏",
+        "text": "ನವ್ಯ ಕಾವ್ಯದ ಹರಿಕಾರ ಗೋಪಾಲಕೃಷ್ಣ ಅಡಿಗ ಜಯಂತಿ",
         "font": "Adiga",
         "weight": 700,
         "color": "#FACC15"
@@ -1336,7 +1336,7 @@
     ],
     "sarvajna_jayanti": [
       {
-        "text": "ತ್ರಿಪದಿ ಬ್ರಹ್ಮ ಕವಿ ಸರ್ವಜ್ಞ ಜಯಂತಿ 🙏",
+        "text": "ತ್ರಿಪದಿ ಬ್ರಹ್ಮ ಕವಿ ಸರ್ವಜ್ಞ ಜಯಂತಿ",
         "font": "KarnataGTNBold",
         "weight": 700,
         "color": "#FACC15"
@@ -1350,7 +1350,7 @@
     ],
     "mother_language_day": [
       {
-        "text": "ಮಾತೃಭಾಷೆ ಕನ್ನಡವೇ ನಮ್ಮ ಉಸಿರು 💛❤️",
+        "text": "ಮಾತೃಭಾಷೆ ಕನ್ನಡವೇ ನಮ್ಮ ಉಸಿರು",
         "font": "Kuvempu",
         "weight": 800,
         "color": "#FACC15"
@@ -1364,7 +1364,7 @@
     ],
     "science_day": [
       {
-        "text": "ವಿಜ್ಞಾನವೇ ಪ್ರಗತಿಯ ದಾರಿ · ರಾಷ್ಟ್ರೀಯ ವಿಜ್ಞಾನ ದಿನ 🔬",
+        "text": "ವಿಜ್ಞಾನವೇ ಪ್ರಗತಿಯ ದಾರಿ · ರಾಷ್ಟ್ರೀಯ ವಿಜ್ಞಾನ ದಿನ",
         "font": "ATSSquareBold",
         "weight": 700,
         "color": "#38BDF8"
@@ -1372,19 +1372,19 @@
     ],
     "shivaratri": [
       {
-        "text": "ಓಂ ನಮಃ ಶಿವಾಯ 🔱 ಮಹಾ ಶಿವರಾತ್ರಿ ಶುಭಾಶಯಗಳು",
+        "text": "ಓಂ ನಮಃ ಶಿವಾಯ ಮಹಾ ಶಿವರಾತ್ರಿ ಶುಭಾಶಯಗಳು",
         "font": "AnchuKannadaRegular",
         "weight": 800,
         "color": "#FACC15"
       },
       {
-        "text": "ಹರ ಹರ ಮಹಾದೇವ · ಮನಕೆ ಶಾಂತಿ ✨",
+        "text": "ಹರ ಹರ ಮಹಾದೇವ · ಮನಕೆ ಶಾಂತಿ",
         "font": "SRIRAJU_Bold",
         "weight": 700,
         "color": "#FFFFFF"
       },
       {
-        "text": "ಜಾಗರಣೆಯ ರಾತ್ರಿ, ಶಿವ ನಾಮ ಸ್ಮರಣೆ 🪔",
+        "text": "ಜಾಗರಣೆಯ ರಾತ್ರಿ, ಶಿವ ನಾಮ ಸ್ಮರಣೆ",
         "font": "TiroKannadaRegular",
         "weight": 700,
         "color": "#38BDF8"
@@ -1392,13 +1392,13 @@
     ],
     "shishunala_sharif_jayanti": [
       {
-        "text": "ತತ್ವಪದ ಕವಿ ಸಂತ ಶಿಶುನಾಳ ಶರೀಫ ಜಯಂತಿ 🙏",
+        "text": "ತತ್ವಪದ ಕವಿ ಸಂತ ಶಿಶುನಾಳ ಶರೀಫ ಜಯಂತಿ",
         "font": "Bendre",
         "weight": 700,
         "color": "#FACC15"
       },
       {
-        "text": "ಕೋಡಗನ ಕೋಳಿ ನುಂಗಿತ್ತಾ · ಭಾವೈಕ್ಯತೆಯ ದೀಪ ✨",
+        "text": "ಕೋಡಗನ ಕೋಳಿ ನುಂಗಿತ್ತಾ · ಭಾವೈಕ್ಯತೆಯ ದೀಪ",
         "font": "Hubballi",
         "weight": 700,
         "color": "#FDE68A"
@@ -1406,13 +1406,13 @@
     ],
     "womens_day": [
       {
-        "text": "ಹೆಣ್ಣು ಸಮಾಜದ ಕಣ್ಣು · ಮಹಿಳಾ ದಿನಾಚರಣೆ ಶುಭಾಶಯ 🌸",
+        "text": "ಹೆಣ್ಣು ಸಮಾಜದ ಕಣ್ಣು · ಮಹಿಳಾ ದಿನಾಚರಣೆ ಶುಭಾಶಯ",
         "font": "ಕನ್ನಡ ಕೈ ಬರಹ",
         "weight": 700,
         "color": "#F472B6"
       },
       {
-        "text": "ಸಬಲೆ, ಸಾಧಕಿ, ಸ್ಪೂರ್ತಿಗೆ ನಮನ ✨",
+        "text": "ಸಬಲೆ, ಸಾಧಕಿ, ಸ್ಪೂರ್ತಿಗೆ ನಮನ",
         "font": "Anek-Bold",
         "weight": 700,
         "color": "#FACC15"
@@ -1420,7 +1420,7 @@
     ],
     "lankesh_jayanti": [
       {
-        "text": "ನಿರ್ಭೀತ ಪತ್ರಕರ್ತ, ಬರಹಗಾರ ಪಿ. ಲಂಕೇಶ್ ಜಯಂತಿ 🙏",
+        "text": "ನಿರ್ಭೀತ ಪತ್ರಕರ್ತ, ಬರಹಗಾರ ಪಿ. ಲಂಕೇಶ್ ಜಯಂತಿ",
         "font": "KarnataGTNMedium",
         "weight": 700,
         "color": "#FFFFFF"
@@ -1428,13 +1428,13 @@
     ],
     "ramzan_eid": [
       {
-        "text": "ಈದ್ ಮುಬಾರಕ್ · ರಂಜಾನ್ ಹಬ್ಬದ ಶುಭಾಶಯಗಳು 🌙✨",
+        "text": "ಈದ್ ಮುಬಾರಕ್ · ರಂಜಾನ್ ಹಬ್ಬದ ಶುಭಾಶಯಗಳು",
         "font": "SRIRAJU_Bold",
         "weight": 800,
         "color": "#34D399"
       },
       {
-        "text": "ಪ್ರೀತಿ, ಶಾಂತಿ ಮತ್ತು ಸೌಹಾರ್ದತೆ ಸದಾ ಇರಲಿ 🤲",
+        "text": "ಪ್ರೀತಿ, ಶಾಂತಿ ಮತ್ತು ಸೌಹಾರ್ದತೆ ಸದಾ ಇರಲಿ",
         "font": "TiroKannadaRegular",
         "weight": 700,
         "color": "#FDE68A"
@@ -1442,13 +1442,13 @@
     ],
     "dvg_jayanti": [
       {
-        "text": "ಮಂಕುತಿಮ್ಮನ ಕಗ್ಗದ ಕವಿ ಡಿ.ವಿ.ಜಿ. ಜಯಂತಿ 🙏",
+        "text": "ಮಂಕುತಿಮ್ಮನ ಕಗ್ಗದ ಕವಿ ಡಿ.ವಿ.ಜಿ. ಜಯಂತಿ",
         "font": "NotoSerifKannadaBlack",
         "weight": 800,
         "color": "#FACC15"
       },
       {
-        "text": "ಬದುಕು ಜಟಕಾ ಬಂಡಿ, ವಿಧಿ ಅದರ ಸಾಹೇಬ ✨",
+        "text": "ಬದುಕು ಜಟಕಾ ಬಂಡಿ, ವಿಧಿ ಅದರ ಸಾಹೇಬ",
         "font": "BenneRegular",
         "weight": 700,
         "color": "#FDE68A"
@@ -1456,7 +1456,7 @@
     ],
     "puthina_jayanti": [
       {
-        "text": "ಗೇಯನಾಟಕ ಕವಿ ಪು.ತಿ.ನ. ಜಯಂತಿ 🙏",
+        "text": "ಗೇಯನಾಟಕ ಕವಿ ಪು.ತಿ.ನ. ಜಯಂತಿ",
         "font": "Puthina",
         "weight": 700,
         "color": "#FDE68A"
@@ -1464,13 +1464,13 @@
     ],
     "puneeth_jayanti": [
       {
-        "text": "ಪವರ್ ಸ್ಟಾರ್ ಪುನೀತ್ ರಾಜ್‌ಕುಮಾರ್ ಜಯಂತಿ ❤️✨",
+        "text": "ಪವರ್ ಸ್ಟಾರ್ ಪುನೀತ್ ರಾಜ್‌ಕುಮಾರ್ ಜಯಂತಿ",
         "font": "KarnataGTNBlack",
         "weight": 800,
         "color": "#FACC15"
       },
       {
-        "text": "ಸದಾ ಹಸನ್ಮುಖಿ ಅಪ್ಪು, ಕೋಟಿ ಹೃದಯಗಳ ರಾಜಕುಮಾರ 🌟",
+        "text": "ಸದಾ ಹಸನ್ಮುಖಿ ಅಪ್ಪು, ಕೋಟಿ ಹೃದಯಗಳ ರಾಜಕುಮಾರ",
         "font": "SRIRAJU_Bold",
         "weight": 700,
         "color": "#FFFFFF"
@@ -1478,19 +1478,19 @@
     ],
     "holi": [
       {
-        "text": "ಬಣ್ಣಗಳ ಹಬ್ಬ ಹೋಳಿ ಶುಭಾಶಯಗಳು 🎨",
+        "text": "ಬಣ್ಣಗಳ ಹಬ್ಬ ಹೋಳಿ ಶುಭಾಶಯಗಳು",
         "font": "DynaPuffBold",
         "weight": 800,
         "color": "#FF6B6B"
       },
       {
-        "text": "ಬದುಕಿನಲ್ಲಿ ಸಂತಸದ ಬಣ್ಣ ತುಂಬಲಿ ✨",
+        "text": "ಬದುಕಿನಲ್ಲಿ ಸಂತಸದ ಬಣ್ಣ ತುಂಬಲಿ",
         "font": "SRIRAJU_Bold",
         "weight": 700,
         "color": "#FACC15"
       },
       {
-        "text": "ಹೋಳಿ ಸಂಭ್ರಮ · ನಗು ಹಂಚೋಣ 🌈",
+        "text": "ಹೋಳಿ ಸಂಭ್ರಮ · ನಗು ಹಂಚೋಣ",
         "font": "Akaya",
         "weight": 700,
         "color": "#38BDF8"
@@ -1498,7 +1498,7 @@
     ],
     "govinda_pai_jayanti": [
       {
-        "text": "ಪ್ರಥಮ ರಾಷ್ಟ್ರಕವಿ ಎಂ. ಗೋವಿಂದ ಪೈ ಜಯಂತಿ 🙏",
+        "text": "ಪ್ರಥಮ ರಾಷ್ಟ್ರಕವಿ ಎಂ. ಗೋವಿಂದ ಪೈ ಜಯಂತಿ",
         "font": "NotoSerifKannadaBold",
         "weight": 700,
         "color": "#FACC15"
@@ -1506,7 +1506,7 @@
     ],
     "good_friday": [
       {
-        "text": "ಗುಡ್ ಫ್ರೈಡೇ · ಕ್ಷಮೆ, ಕರುಣೆ ಮತ್ತು ಶಾಂತಿ ✝️",
+        "text": "ಗುಡ್ ಫ್ರೈಡೇ · ಕ್ಷಮೆ, ಕರುಣೆ ಮತ್ತು ಶಾಂತಿ",
         "font": "UncialAntiquaRegular",
         "weight": 700,
         "color": "#E2E8F0"
@@ -1514,7 +1514,7 @@
     ],
     "easter": [
       {
-        "text": "ಹ್ಯಾಪಿ ಈಸ್ಟರ್ · ಹೊಸ ಭರವಸೆ ಮತ್ತು ಬೆಳಕು ✨",
+        "text": "ಹ್ಯಾಪಿ ಈಸ್ಟರ್ · ಹೊಸ ಭರವಸೆ ಮತ್ತು ಬೆಳಕು",
         "font": "BerkshireSwashRegular",
         "weight": 700,
         "color": "#FACC15"
@@ -1522,19 +1522,19 @@
     ],
     "ugadi": [
       {
-        "text": "ಯುಗಾದಿ ಹಬ್ಬದ ಹಾರ್ದಿಕ ಶುಭಾಶಯಗಳು 🌿",
+        "text": "ಯುಗಾದಿ ಹಬ್ಬದ ಹಾರ್ದಿಕ ಶುಭಾಶಯಗಳು",
         "font": "Padyakke",
         "weight": 800,
         "color": "#FACC15"
       },
       {
-        "text": "ಬೇವು ಬೆಲ್ಲ ಬದುಕಿನ ಸಿಹಿ ಕಹಿ ಸಾರ 🥭",
+        "text": "ಬೇವು ಬೆಲ್ಲ ಬದುಕಿನ ಸಿಹಿ ಕಹಿ ಸಾರ",
         "font": "BenneRegular",
         "weight": 700,
         "color": "#A7F3D0"
       },
       {
-        "text": "ಹೊಸ ಯುಗ, ಹೊಸ ಕನಸು, ಹೊಸ ಬೆಳಕು ✨",
+        "text": "ಹೊಸ ಯುಗ, ಹೊಸ ಕನಸು, ಹೊಸ ಬೆಳಕು",
         "font": "KarnataGTNExtraBold",
         "weight": 800,
         "color": "#FFFFFF"
@@ -1542,7 +1542,7 @@
     ],
     "ambedkar_jayanti": [
       {
-        "text": "ಡಾ. ಬಿ.ಆರ್. ಅಂಬೇಡ್ಕರ್ ಜಯಂತಿ 🙏",
+        "text": "ಡಾ. ಬಿ.ಆರ್. ಅಂಬೇಡ್ಕರ್ ಜಯಂತಿ",
         "font": "KarnataGTNBlack",
         "weight": 800,
         "color": "#38BDF8"
@@ -1556,13 +1556,13 @@
     ],
     "rama_navami": [
       {
-        "text": "ಶ್ರೀ ರಾಮ ನವಮಿಯ ಹಾರ್ದಿಕ ಶುಭಾಶಯಗಳು 🏹",
+        "text": "ಶ್ರೀ ರಾಮ ನವಮಿಯ ಹಾರ್ದಿಕ ಶುಭಾಶಯಗಳು",
         "font": "SRIRAJU_Bold",
         "weight": 800,
         "color": "#FB923C"
       },
       {
-        "text": "ಜೈ ಶ್ರೀ ರಾಮ್ · ಪಾನಕ ಕೋಸಂಬರಿ ಸವಿ 🙏",
+        "text": "ಜೈ ಶ್ರೀ ರಾಮ್ · ಪಾನಕ ಕೋಸಂಬರಿ ಸವಿ",
         "font": "AnchuKannadaRegular",
         "weight": 700,
         "color": "#FACC15"
@@ -1570,7 +1570,7 @@
     ],
     "mahavir_jayanti": [
       {
-        "text": "ಅಹಿಂಸಾ ಪರಮೋ ಧರ್ಮಃ · ಮಹಾವೀರ ಜಯಂತಿ ಶುಭಾಶಯ 🙏",
+        "text": "ಅಹಿಂಸಾ ಪರಮೋ ಧರ್ಮಃ · ಮಹಾವೀರ ಜಯಂತಿ ಶುಭಾಶಯ",
         "font": "TiroKannadaRegular",
         "weight": 700,
         "color": "#FDE68A"
@@ -1578,13 +1578,13 @@
     ],
     "bengaluru_karaga": [
       {
-        "text": "ಐತಿಹಾಸಿಕ ಬೆಂಗಳೂರು ಕರಗ ಮಹೋತ್ಸವದ ಶುಭಾಶಯ 🌸",
+        "text": "ಐತಿಹಾಸಿಕ ಬೆಂಗಳೂರು ಕರಗ ಮಹೋತ್ಸವದ ಶುಭಾಶಯ",
         "font": "KarnataGTNBlack",
         "weight": 800,
         "color": "#FACC15"
       },
       {
-        "text": "ಜೈ ಹನುಮಾನ್ · ಹನುಮ ಜಯಂತಿ ಶುಭಾಶಯಗಳು 🙏",
+        "text": "ಜೈ ಹನುಮಾನ್ · ಹನುಮ ಜಯಂತಿ ಶುಭಾಶಯಗಳು",
         "font": "SRIRAJU_Bold",
         "weight": 800,
         "color": "#FB923C"
@@ -1592,13 +1592,13 @@
     ],
     "akkamahadevi_jayanti": [
       {
-        "text": "ವಚನಕಾರ್ತಿ ಅಕ್ಕಮಹಾದೇವಿ ಜಯಂತಿ 🙏",
+        "text": "ವಚನಕಾರ್ತಿ ಅಕ್ಕಮಹಾದೇವಿ ಜಯಂತಿ",
         "font": "AnchuKannadaRegular",
         "weight": 700,
         "color": "#FDE68A"
       },
       {
-        "text": "ಬೆಟ್ಟದ ಮೇಲೊಂದು ಮನೆಯ ಮಾಡಿ · ಚೆನ್ನಮಲ್ಲಿಕಾರ್ಜುನ ✨",
+        "text": "ಬೆಟ್ಟದ ಮೇಲೊಂದು ಮನೆಯ ಮಾಡಿ · ಚೆನ್ನಮಲ್ಲಿಕಾರ್ಜುನ",
         "font": "TiroKannadaRegular",
         "weight": 600,
         "color": "#FFFFFF"
@@ -1606,7 +1606,7 @@
     ],
     "earth_day": [
       {
-        "text": "ಭೂಮಿ ಉಳಿಸಿ, ಹಸಿರು ಬೆಳೆಸಿ 🌍🌿",
+        "text": "ಭೂಮಿ ಉಳಿಸಿ, ಹಸಿರು ಬೆಳೆಸಿ",
         "font": "ATSBandipura",
         "weight": 700,
         "color": "#34D399"
@@ -1614,13 +1614,13 @@
     ],
     "rajkumar_jayanti": [
       {
-        "text": "ನಟಸಾರ್ವಭೌಮ ಡಾ. ರಾಜ್‌ಕುಮಾರ್ ಜಯಂತಿ 👑💛❤️",
+        "text": "ನಟಸಾರ್ವಭೌಮ ಡಾ. ರಾಜ್‌ಕುಮಾರ್ ಜಯಂತಿ",
         "font": "KarnataGTNBlack",
         "weight": 800,
         "color": "#FACC15"
       },
       {
-        "text": "ಅಭಿಮಾನಿ ದೇವರುಗಳ ನೆಚ್ಚಿನ ಅಣ್ಣಾವ್ರಿಗೆ ನಮನ 🙏",
+        "text": "ಅಭಿಮಾನಿ ದೇವರುಗಳ ನೆಚ್ಚಿನ ಅಣ್ಣಾವ್ರಿಗೆ ನಮನ",
         "font": "Padyakke",
         "weight": 800,
         "color": "#FFFFFF"
@@ -1628,7 +1628,7 @@
     ],
     "labour_day": [
       {
-        "text": "ಶ್ರಮವೇ ಜಯದ ಮೂಲ · ಕಾರ್ಮಿಕ ದಿನಾಚರಣೆ 💪",
+        "text": "ಶ್ರಮವೇ ಜಯದ ಮೂಲ · ಕಾರ್ಮಿಕ ದಿನಾಚರಣೆ",
         "font": "KarnataGTNExtraBold",
         "weight": 800,
         "color": "#FACC15"
@@ -1636,13 +1636,13 @@
     ],
     "kasapa_day": [
       {
-        "text": "ಕನ್ನಡ ಸಾಹಿತ್ಯ ಪರಿಷತ್ ಸ್ಥಾಪನಾ ದಿನ 💛❤️",
+        "text": "ಕನ್ನಡ ಸಾಹಿತ್ಯ ಪರಿಷತ್ ಸ್ಥಾಪನಾ ದಿನ",
         "font": "Kuvempu",
         "weight": 800,
         "color": "#FACC15"
       },
       {
-        "text": "ಕನ್ನಡ ಕಟ್ಟುವ ಕೆಲಸಕ್ಕೆ ನಿತ್ಯ ನಮನ 🙏",
+        "text": "ಕನ್ನಡ ಕಟ್ಟುವ ಕೆಲಸಕ್ಕೆ ನಿತ್ಯ ನಮನ",
         "font": "TiroKannadaRegular",
         "weight": 700,
         "color": "#FFFFFF"
@@ -1650,13 +1650,13 @@
     ],
     "basava_jayanti": [
       {
-        "text": "ಕಾಯಕವೇ ಕೈಲಾಸ · ಬಸವ ಜಯಂತಿಯ ಶುಭಾಶಯಗಳು 🙏",
+        "text": "ಕಾಯಕವೇ ಕೈಲಾಸ · ಬಸವ ಜಯಂತಿಯ ಶುಭಾಶಯಗಳು",
         "font": "KarnataGTNBlack",
         "weight": 800,
         "color": "#FACC15"
       },
       {
-        "text": "ಇವ ನಮ್ಮವ, ಇವ ನಮ್ಮವ · ವಿಶ್ವಗುರು ಬಸವಣ್ಣ ✨",
+        "text": "ಇವ ನಮ್ಮವ, ಇವ ನಮ್ಮವ · ವಿಶ್ವಗುರು ಬಸವಣ್ಣ",
         "font": "AnchuKannadaRegular",
         "weight": 700,
         "color": "#FDE68A"
@@ -1664,7 +1664,7 @@
     ],
     "akshaya_tritiya": [
       {
-        "text": "ಅಕ್ಷಯ ತೃತೀಯದ ಶುಭಾಶಯ · ಅಕ್ಷಯ ಸುಖ ಶಾಂತಿ ✨",
+        "text": "ಅಕ್ಷಯ ತೃತೀಯದ ಶುಭಾಶಯ · ಅಕ್ಷಯ ಸುಖ ಶಾಂತಿ",
         "font": "SRIRAJU_Bold",
         "weight": 800,
         "color": "#FACC15"
@@ -1672,13 +1672,13 @@
     ],
     "mothers_day": [
       {
-        "text": "ಅಮ್ಮ ಎಂದರೆ ಪ್ರೀತಿಯ ಕಡಲು ❤️",
+        "text": "ಅಮ್ಮ ಎಂದರೆ ಪ್ರೀತಿಯ ಕಡಲು",
         "font": "ಕನ್ನಡ ಕೈ ಬರಹ",
         "weight": 700,
         "color": "#F472B6"
       },
       {
-        "text": "ನನ್ನ ಮೊದಲ ಗುರು, ನನ್ನ ಅಮ್ಮ · ಅಮ್ಮಂದಿರ ದಿನ 🌸",
+        "text": "ನನ್ನ ಮೊದಲ ಗುರು, ನನ್ನ ಅಮ್ಮ · ಅಮ್ಮಂದಿರ ದಿನ",
         "font": "Narasimha",
         "weight": 700,
         "color": "#FDE68A"
@@ -1686,7 +1686,7 @@
     ],
     "shankara_ramanuja_jayanti": [
       {
-        "text": "ಆದಿ ಶಂಕರ ಹಾಗೂ ರಾಮಾನುಜಾಚಾರ್ಯ ಜಯಂತಿ ನಮನ 🙏",
+        "text": "ಆದಿ ಶಂಕರ ಹಾಗೂ ರಾಮಾನುಜಾಚಾರ್ಯ ಜಯಂತಿ ನಮನ",
         "font": "TiroKannadaRegular",
         "weight": 700,
         "color": "#FDE68A"
@@ -1694,7 +1694,7 @@
     ],
     "bakrid": [
       {
-        "text": "ಈದ್ ಮುಬಾರಕ್ · ಬಕ್ರೀದ್ ಹಬ್ಬದ ಶುಭಾಶಯಗಳು 🌙",
+        "text": "ಈದ್ ಮುಬಾರಕ್ · ಬಕ್ರೀದ್ ಹಬ್ಬದ ಶುಭಾಶಯಗಳು",
         "font": "SRIRAJU_Bold",
         "weight": 700,
         "color": "#34D399"
@@ -1702,7 +1702,7 @@
     ],
     "karnad_jayanti": [
       {
-        "text": "ನಾಟಕಕಾರ, ಜ್ಞಾನಪೀಠಿ ಗಿರೀಶ್ ಕಾರ್ನಾಡ್ ಜಯಂತಿ 🙏",
+        "text": "ನಾಟಕಕಾರ, ಜ್ಞಾನಪೀಠಿ ಗಿರೀಶ್ ಕಾರ್ನಾಡ್ ಜಯಂತಿ",
         "font": "Karnad",
         "weight": 700,
         "color": "#FACC15"
@@ -1710,7 +1710,7 @@
     ],
     "buddha_purnima": [
       {
-        "text": "ಶಾಂತಿ, ಕರುಣೆ, ಜ್ಞಾನದ ಬೆಳಕು · ಬುದ್ಧ ಪೂರ್ಣಿಮೆ 🙏",
+        "text": "ಶಾಂತಿ, ಕರುಣೆ, ಜ್ಞಾನದ ಬೆಳಕು · ಬುದ್ಧ ಪೂರ್ಣಿಮೆ",
         "font": "TiroKannadaRegular",
         "weight": 700,
         "color": "#FDE68A"
@@ -1718,13 +1718,13 @@
     ],
     "nalwadi_jayanti": [
       {
-        "text": "ರಾಜರ್ಷಿ ನಾಲ್ವಡಿ ಕೃಷ್ಣರಾಜ ಒಡೆಯರ್ ಜಯಂತಿ 👑🙏",
+        "text": "ರಾಜರ್ಷಿ ನಾಲ್ವಡಿ ಕೃಷ್ಣರಾಜ ಒಡೆಯರ್ ಜಯಂತಿ",
         "font": "Kanishka",
         "weight": 800,
         "color": "#FACC15"
       },
       {
-        "text": "ಮೈಸೂರು ರಾಜ್ಯದ ಭಾಗ್ಯವಿಧಾತರಿಗೆ ನಮನ ✨",
+        "text": "ಮೈಸೂರು ರಾಜ್ಯದ ಭಾಗ್ಯವಿಧಾತರಿಗೆ ನಮನ",
         "font": "NotoSerifKannadaBold",
         "weight": 700,
         "color": "#FFFFFF"
@@ -1732,7 +1732,7 @@
     ],
     "environment_day": [
       {
-        "text": "ಹಸಿರು ನಮ್ಮ ಉಸಿರು · ವಿಶ್ವ ಪರಿಸರ ದಿನ 🌿",
+        "text": "ಹಸಿರು ನಮ್ಮ ಉಸಿರು · ವಿಶ್ವ ಪರಿಸರ ದಿನ",
         "font": "BandipurOne",
         "weight": 700,
         "color": "#34D399"
@@ -1740,7 +1740,7 @@
     ],
     "masti_jayanti": [
       {
-        "text": "ಕನ್ನಡದ ಆಸ್ತಿ ಮಾಸ್ತಿ ವೆಂಕಟೇಶ ಅಯ್ಯಂಗಾರ್ ಜಯಂತಿ 🙏",
+        "text": "ಕನ್ನಡದ ಆಸ್ತಿ ಮಾಸ್ತಿ ವೆಂಕಟೇಶ ಅಯ್ಯಂಗಾರ್ ಜಯಂತಿ",
         "font": "Maasthi",
         "weight": 700,
         "color": "#FACC15"
@@ -1748,7 +1748,7 @@
     ],
     "muharram": [
       {
-        "text": "ತ್ಯಾಗ ಮತ್ತು ಸತ್ಯದ ಹಾದಿ · ಮೊಹರಂ 🙏",
+        "text": "ತ್ಯಾಗ ಮತ್ತು ಸತ್ಯದ ಹಾದಿ · ಮೊಹರಂ",
         "font": "TiroKannadaRegular",
         "weight": 700,
         "color": "#E2E8F0"
@@ -1756,13 +1756,13 @@
     ],
     "fathers_day": [
       {
-        "text": "ಬದುಕಿನ ಆಧಾರಸ್ತಂಭ ಅಪ್ಪ · ಅಪ್ಪಂದಿರ ದಿನ ❤️",
+        "text": "ಬದುಕಿನ ಆಧಾರಸ್ತಂಭ ಅಪ್ಪ · ಅಪ್ಪಂದಿರ ದಿನ",
         "font": "KarnataGTNBold",
         "weight": 700,
         "color": "#38BDF8"
       },
       {
-        "text": "ಅಪ್ಪನ ಬೆವರೇ ಮಕ್ಕಳ ಭವಿಷ್ಯ 🙏",
+        "text": "ಅಪ್ಪನ ಬೆವರೇ ಮಕ್ಕಳ ಭವಿಷ್ಯ",
         "font": "BenneRegular",
         "weight": 700,
         "color": "#FDE68A"
@@ -1770,7 +1770,7 @@
     ],
     "yoga_day": [
       {
-        "text": "ಯೋಗದಿಂದ ಆರೋಗ್ಯ, ಮನಕೆ ಶಾಂತಿ 🧘✨",
+        "text": "ಯೋಗದಿಂದ ಆರೋಗ್ಯ, ಮನಕೆ ಶಾಂತಿ",
         "font": "Anek-Bold",
         "weight": 700,
         "color": "#34D399"
@@ -1778,13 +1778,13 @@
     ],
     "kempegowda_jayanti": [
       {
-        "text": "ಬೆಂಗಳೂರು ನಿರ್ಮಾತೃ ನಾಡಪ್ರಭು ಕೆಂಪೇಗೌಡ ಜಯಂತಿ 👑",
+        "text": "ಬೆಂಗಳೂರು ನಿರ್ಮಾತೃ ನಾಡಪ್ರಭು ಕೆಂಪೇಗೌಡ ಜಯಂತಿ",
         "font": "KarnataGTNBlack",
         "weight": 800,
         "color": "#FACC15"
       },
       {
-        "text": "ನಮ್ಮ ಬೆಂಗಳೂರು · ಕೆಂಪೇಗೌಡರ ಕನಸಿನ ನಗರಿ ✨",
+        "text": "ನಮ್ಮ ಬೆಂಗಳೂರು · ಕೆಂಪೇಗೌಡರ ಕನಸಿನ ನಗರಿ",
         "font": "ATSSmooth",
         "weight": 700,
         "color": "#FFFFFF"
@@ -1792,7 +1792,7 @@
     ],
     "kanavi_jayanti": [
       {
-        "text": "ಸಮನ್ವಯ ಕವಿ ಚೆನ್ನವೀರ ಕಣವಿ ಜಯಂತಿ 🙏",
+        "text": "ಸಮನ್ವಯ ಕವಿ ಚೆನ್ನವೀರ ಕಣವಿ ಜಯಂತಿ",
         "font": "BenneRegular",
         "weight": 700,
         "color": "#FDE68A"
@@ -1800,13 +1800,13 @@
     ],
     "aluru_jayanti": [
       {
-        "text": "ಕರ್ನಾಟಕ ಕುಲಪುರೋಹಿತ ಆಲೂರು ವೆಂಕಟರಾವ್ ಜಯಂತಿ 💛❤️",
+        "text": "ಕರ್ನಾಟಕ ಕುಲಪುರೋಹಿತ ಆಲೂರು ವೆಂಕಟರಾವ್ ಜಯಂತಿ",
         "font": "KarnataGTNBlack",
         "weight": 800,
         "color": "#FACC15"
       },
       {
-        "text": "ಕರ್ನಾಟಕ ಏಕೀಕರಣದ ರೂವಾರಿಗಳಿಗೆ ನಮನ 🙏",
+        "text": "ಕರ್ನಾಟಕ ಏಕೀಕರಣದ ರೂವಾರಿಗಳಿಗೆ ನಮನ",
         "font": "TiroKannadaRegular",
         "weight": 700,
         "color": "#FF6B6B"
@@ -1814,7 +1814,7 @@
     ],
     "ashadha_ekadashi": [
       {
-        "text": "ಆಷಾಢ ಏಕಾದಶಿ · ವಿಠ್ಠಲ ವಿಠ್ಠಲ ಪಾಂಡುರಂಗ 🙏",
+        "text": "ಆಷಾಢ ಏಕಾದಶಿ · ವಿಠ್ಠಲ ವಿಠ್ಠಲ ಪಾಂಡುರಂಗ",
         "font": "AnchuKannadaRegular",
         "weight": 700,
         "color": "#FACC15"
@@ -1822,7 +1822,7 @@
     ],
     "guru_purnima": [
       {
-        "text": "ಗುರು ಬ್ರಹ್ಮ ಗುರು ವಿಷ್ಣು · ಗುರು ಪೂರ್ಣಿಮೆ ನಮನ 🙏",
+        "text": "ಗುರು ಬ್ರಹ್ಮ ಗುರು ವಿಷ್ಣು · ಗುರು ಪೂರ್ಣಿಮೆ ನಮನ",
         "font": "NotoSerifKannadaBlack",
         "weight": 800,
         "color": "#FACC15"
@@ -1830,7 +1830,7 @@
     ],
     "kailasam_jayanti": [
       {
-        "text": "ಕನ್ನಡ ನಾಟಕ ಪ್ರಹಸನ ಪಿತಾಮಹ ಟಿ.ಪಿ. ಕೈಲಾಸಂ ಜಯಂತಿ 🎭",
+        "text": "ಕನ್ನಡ ನಾಟಕ ಪ್ರಹಸನ ಪಿತಾಮಹ ಟಿ.ಪಿ. ಕೈಲಾಸಂ ಜಯಂತಿ",
         "font": "Akaya",
         "weight": 700,
         "color": "#FDE68A"
@@ -1838,13 +1838,13 @@
     ],
     "friendship_day": [
       {
-        "text": "ಗೆಳೆಯರೇ ಜೀವನದ ನಿಜವಾದ ಬೆಳಕು 🤝✨",
+        "text": "ಗೆಳೆಯರೇ ಜೀವನದ ನಿಜವಾದ ಬೆಳಕು",
         "font": "Anek-ExtraBold",
         "weight": 800,
         "color": "#38BDF8"
       },
       {
-        "text": "True Friendship Never Fades 💛",
+        "text": "True Friendship Never Fades",
         "font": "DynaPuffBold",
         "weight": 700,
         "color": "#FACC15"
@@ -1852,7 +1852,7 @@
     ],
     "bheemana_amavasye": [
       {
-        "text": "ಭೀಮನ ಅಮಾವಾಸ್ಯೆ · ಶಿವ ಪಾರ್ವತಿ ಕೃಪೆ ಸದಾ ಇರಲಿ 🙏",
+        "text": "ಭೀಮನ ಅಮಾವಾಸ್ಯೆ · ಶಿವ ಪಾರ್ವತಿ ಕೃಪೆ ಸದಾ ಇರಲಿ",
         "font": "AnchuKannadaRegular",
         "weight": 700,
         "color": "#FDE68A"
@@ -1860,7 +1860,7 @@
     ],
     "naga_panchami": [
       {
-        "text": "ನಾಗ ಪಂಚಮಿ ಹಬ್ಬದ ಶುಭಾಶಯಗಳು · ಶ್ರಾವಣದ ಸಂಭ್ರಮ 🐍🪔",
+        "text": "ನಾಗ ಪಂಚಮಿ ಹಬ್ಬದ ಶುಭಾಶಯಗಳು · ಶ್ರಾವಣದ ಸಂಭ್ರಮ",
         "font": "SRIRAJU_Bold",
         "weight": 800,
         "color": "#34D399"
@@ -1868,7 +1868,7 @@
     ],
     "gokak_jayanti": [
       {
-        "text": "ಜ್ಞಾನಪೀಠಿ ವಿ.ಕೃ. ಗೋಕಾಕ ಜಯಂತಿ · ಭಾರತ ಸಿಂಧು ರಶ್ಮಿ 🙏",
+        "text": "ಜ್ಞಾನಪೀಠಿ ವಿ.ಕೃ. ಗೋಕಾಕ ಜಯಂತಿ · ಭಾರತ ಸಿಂಧು ರಶ್ಮಿ",
         "font": "NotoSerifKannadaBold",
         "weight": 700,
         "color": "#FACC15"
@@ -1876,13 +1876,13 @@
     ],
     "varamahalakshmi": [
       {
-        "text": "ವರಮಹಾಲಕ್ಷ್ಮಿ ಹಬ್ಬದ ಹಾರ್ದಿಕ ಶುಭಾಶಯಗಳು 🪔",
+        "text": "ವರಮಹಾಲಕ್ಷ್ಮಿ ಹಬ್ಬದ ಹಾರ್ದಿಕ ಶುಭಾಶಯಗಳು",
         "font": "Padyakke",
         "weight": 800,
         "color": "#FACC15"
       },
       {
-        "text": "ಮನೆ ತುಂಬಾ ಸಿರಿಸಂಪದ, ನೆಮ್ಮದಿ 🌸",
+        "text": "ಮನೆ ತುಂಬಾ ಸಿರಿಸಂಪದ, ನೆಮ್ಮದಿ",
         "font": "TiroKannadaRegular",
         "weight": 700,
         "color": "#F472B6"
@@ -1890,13 +1890,13 @@
     ],
     "independence_day": [
       {
-        "text": "ಸ್ವಾತಂತ್ರ್ಯ ದಿನಾಚರಣೆಯ ಶುಭಾಶಯಗಳು 🇮🇳",
+        "text": "ಸ್ವಾತಂತ್ರ್ಯ ದಿನಾಚರಣೆಯ ಶುಭಾಶಯಗಳು",
         "font": "KarnataGTNBlack",
         "weight": 800,
         "color": "#FACC15"
       },
       {
-        "text": "ವಂದೇ ಮಾತರಂ · ಭಾರತಾಂಬೆಗೆ ನಮನ 🙏",
+        "text": "ವಂದೇ ಮಾತರಂ · ಭಾರತಾಂಬೆಗೆ ನಮನ",
         "font": "SRIRAJU_Bold",
         "weight": 800,
         "color": "#34D399"
@@ -1904,7 +1904,7 @@
     ],
     "sangolli_rayanna_jayanti": [
       {
-        "text": "ಕ್ರಾಂತಿವೀರ ಸಂಗೊಳ್ಳಿ ರಾಯಣ್ಣ ಜಯಂತಿ · ವೀರ ಕನ್ನಡಿಗ 🔥",
+        "text": "ಕ್ರಾಂತಿವೀರ ಸಂಗೊಳ್ಳಿ ರಾಯಣ್ಣ ಜಯಂತಿ · ವೀರ ಕನ್ನಡಿಗ",
         "font": "KarnataGTNExtraBold",
         "weight": 800,
         "color": "#FB923C"
@@ -1912,7 +1912,7 @@
     ],
     "milad_un_nabi": [
       {
-        "text": "ಈದ್-ಎ-ಮಿಲಾದ್ ಶುಭಾಶಯಗಳು · ಶಾಂತಿ ಮತ್ತು ಕರುಣೆ 🌙",
+        "text": "ಈದ್-ಎ-ಮಿಲಾದ್ ಶುಭಾಶಯಗಳು · ಶಾಂತಿ ಮತ್ತು ಕರುಣೆ",
         "font": "TiroKannadaRegular",
         "weight": 700,
         "color": "#34D399"
@@ -1920,13 +1920,13 @@
     ],
     "raksha_bandhan": [
       {
-        "text": "ರಕ್ಷಾ ಬಂಧನದ ಶುಭಾಶಯಗಳು 🧵",
+        "text": "ರಕ್ಷಾ ಬಂಧನದ ಶುಭಾಶಯಗಳು",
         "font": "ಕನ್ನಡ ಕೈ ಬರಹ",
         "weight": 700,
         "color": "#F472B6"
       },
       {
-        "text": "ಅಣ್ಣ ತಂಗಿಯರ ಅಮರ ಬಾಂಧವ್ಯ ❤️",
+        "text": "ಅಣ್ಣ ತಂಗಿಯರ ಅಮರ ಬಾಂಧವ್ಯ",
         "font": "Narasimha",
         "weight": 700,
         "color": "#FDE68A"
@@ -1934,7 +1934,7 @@
     ],
     "bhyrappa_jayanti": [
       {
-        "text": "ಸರಸ್ವತಿ ಸಮ್ಮಾನ್ ಪುರಸ್ಕೃತ ಎಸ್.ಎಲ್. ಭೈರಪ್ಪ ಜಯಂತಿ 🙏",
+        "text": "ಸರಸ್ವತಿ ಸಮ್ಮಾನ್ ಪುರಸ್ಕೃತ ಎಸ್.ಎಲ್. ಭೈರಪ್ಪ ಜಯಂತಿ",
         "font": "NotoSerifKannadaBlack",
         "weight": 800,
         "color": "#FDE68A"
@@ -1942,13 +1942,13 @@
     ],
     "janmashtami": [
       {
-        "text": "ಶ್ರೀ ಕೃಷ್ಣ ಜನ್ಮಾಷ್ಟಮಿಯ ಶುಭಾಶಯಗಳು 🦚",
+        "text": "ಶ್ರೀ ಕೃಷ್ಣ ಜನ್ಮಾಷ್ಟಮಿಯ ಶುಭಾಶಯಗಳು",
         "font": "SRIRAJU_Bold",
         "weight": 800,
         "color": "#38BDF8"
       },
       {
-        "text": "ನಂದಗೋಕುಲದ ಕಂದನಿಗೆ ನಮನ · ಉಡುಪಿ ಕೃಷ್ಣ 🙏",
+        "text": "ನಂದಗೋಕುಲದ ಕಂದನಿಗೆ ನಮನ · ಉಡುಪಿ ಕೃಷ್ಣ",
         "font": "AnchuKannadaRegular",
         "weight": 700,
         "color": "#FACC15"
@@ -1956,7 +1956,7 @@
     ],
     "triveni_jayanti": [
       {
-        "text": "ಮನೋವೈಜ್ಞಾನಿಕ ಕಾದಂಬರಿಕಾರ್ತಿ ತ್ರಿವೇಣಿ ಜಯಂತಿ 🙏",
+        "text": "ಮನೋವೈಜ್ಞಾನಿಕ ಕಾದಂಬರಿಕಾರ್ತಿ ತ್ರಿವೇಣಿ ಜಯಂತಿ",
         "font": "BenneRegular",
         "weight": 700,
         "color": "#F472B6"
@@ -1964,13 +1964,13 @@
     ],
     "gowri_habba": [
       {
-        "text": "ಸ್ವರ್ಣ ಗೌರಿ ಹಬ್ಬದ ಹಾರ್ದಿಕ ಶುಭಾಶಯಗಳು 🌸🪔",
+        "text": "ಸ್ವರ್ಣ ಗೌರಿ ಹಬ್ಬದ ಹಾರ್ದಿಕ ಶುಭಾಶಯಗಳು",
         "font": "Padyakke",
         "weight": 800,
         "color": "#FACC15"
       },
       {
-        "text": "ಬಾಗಿನ ಸಂಭ್ರಮ · ತಾಯಿ ಗೌರಿ ಅನುಗ್ರಹ 🙏",
+        "text": "ಬಾಗಿನ ಸಂಭ್ರಮ · ತಾಯಿ ಗೌರಿ ಅನುಗ್ರಹ",
         "font": "TiroKannadaRegular",
         "weight": 700,
         "color": "#FDE68A"
@@ -1978,7 +1978,7 @@
     ],
     "kailpodh": [
       {
-        "text": "ಕೊಡಗು ಕೈಲ್‌ಪೊದ್ ಹಬ್ಬದ ಶುಭಾಶಯಗಳು · ಕೊಡವ ಸಂಸ್ಕೃತಿ 🌿",
+        "text": "ಕೊಡಗು ಕೈಲ್‌ಪೊದ್ ಹಬ್ಬದ ಶುಭಾಶಯಗಳು · ಕೊಡವ ಸಂಸ್ಕೃತಿ",
         "font": "BandipurOne",
         "weight": 800,
         "color": "#34D399"
@@ -1986,19 +1986,19 @@
     ],
     "ganesha_chaturthi": [
       {
-        "text": "ಗಣಪತಿ ಬಪ್ಪ ಮೋರೆಯಾ 🐘",
+        "text": "ಗಣಪತಿ ಬಪ್ಪ ಮೋರೆಯಾ",
         "font": "KarnataGTNBlack",
         "weight": 800,
         "color": "#FB923C"
       },
       {
-        "text": "ಗೌರಿ ಗಣೇಶ ಹಬ್ಬದ ಹಾರ್ದಿಕ ಶುಭಾಶಯಗಳು 🙏",
+        "text": "ಗೌರಿ ಗಣೇಶ ಹಬ್ಬದ ಹಾರ್ದಿಕ ಶುಭಾಶಯಗಳು",
         "font": "Padyakke",
         "weight": 800,
         "color": "#FACC15"
       },
       {
-        "text": "ವಿಘ್ನ ವಿನಾಯಕನ ಕೃಪೆ ಸದಾ ಇರಲಿ ✨",
+        "text": "ವಿಘ್ನ ವಿನಾಯಕನ ಕೃಪೆ ಸದಾ ಇರಲಿ",
         "font": "SRIRAJU_Bold",
         "weight": 700,
         "color": "#FFFFFF"
@@ -2006,13 +2006,13 @@
     ],
     "teachers_day": [
       {
-        "text": "ಗುರು ಬ್ರಹ್ಮ ಗುರು ವಿಷ್ಣು · ಶಿಕ್ಷಕರ ದಿನ ನಮನ 🙏",
+        "text": "ಗುರು ಬ್ರಹ್ಮ ಗುರು ವಿಷ್ಣು · ಶಿಕ್ಷಕರ ದಿನ ನಮನ",
         "font": "TiroKannadaRegular",
         "weight": 700,
         "color": "#FACC15"
       },
       {
-        "text": "ಜ್ಞಾನ ದೀಪ ಬೆಳಗಿದ ಗುರುಗಳಿಗೆ ಶುಭಾಶಯಗಳು ✨",
+        "text": "ಜ್ಞಾನ ದೀಪ ಬೆಳಗಿದ ಗುರುಗಳಿಗೆ ಶುಭಾಶಯಗಳು",
         "font": "Anek-Bold",
         "weight": 700,
         "color": "#FFFFFF"
@@ -2020,7 +2020,7 @@
     ],
     "tejaswi_jayanti": [
       {
-        "text": "ಪ್ರಕೃತಿ, ಸಾಹಿತ್ಯ ಪ್ರೇಮಿ ಪೂರ್ಣಚಂದ್ರ ತೇಜಸ್ವಿ ಜಯಂತಿ 🌿📸",
+        "text": "ಪ್ರಕೃತಿ, ಸಾಹಿತ್ಯ ಪ್ರೇಮಿ ಪೂರ್ಣಚಂದ್ರ ತೇಜಸ್ವಿ ಜಯಂತಿ",
         "font": "Puchamthe",
         "weight": 800,
         "color": "#34D399"
@@ -2034,7 +2034,7 @@
     ],
     "onam": [
       {
-        "text": "ಹ್ಯಾಪಿ ಓಣಂ · ಸಮೃದ್ಧಿ ಮತ್ತು ಸಂತೋಷದ ಪೂಕಳಂ 🌸✨",
+        "text": "ಹ್ಯಾಪಿ ಓಣಂ · ಸಮೃದ್ಧಿ ಮತ್ತು ಸಂತೋಷದ ಪೂಕಳಂ",
         "font": "Akaya",
         "weight": 700,
         "color": "#FACC15"
@@ -2042,7 +2042,7 @@
     ],
     "visvesvaraya_jayanti": [
       {
-        "text": "ಭಾರತ ರತ್ನ ಸರ್ ಎಂ. ವಿಶ್ವೇಶ್ವರಯ್ಯ ಜಯಂತಿ · ಎಂಜಿನಿಯರ್ಸ್ ದಿನ ⚙️",
+        "text": "ಭಾರತ ರತ್ನ ಸರ್ ಎಂ. ವಿಶ್ವೇಶ್ವರಯ್ಯ ಜಯಂತಿ · ಎಂಜಿನಿಯರ್ಸ್ ದಿನ",
         "font": "ATSSquareBold",
         "weight": 700,
         "color": "#38BDF8"
@@ -2050,7 +2050,7 @@
     ],
     "vishwakarma_jayanti": [
       {
-        "text": "ಸೃಷ್ಟಿ ಶಿಲ್ಪಿ ಶ್ರೀ ವಿಶ್ವಕರ್ಮ ಜಯಂತಿಯ ಶುಭಾಶಯಗಳು 🙏",
+        "text": "ಸೃಷ್ಟಿ ಶಿಲ್ಪಿ ಶ್ರೀ ವಿಶ್ವಕರ್ಮ ಜಯಂತಿಯ ಶುಭಾಶಯಗಳು",
         "font": "Kanishka",
         "weight": 700,
         "color": "#FACC15"
@@ -2058,7 +2058,7 @@
     ],
     "mahalaya_amavasye": [
       {
-        "text": "ಮಹಾಲಯ ಅಮಾವಾಸ್ಯೆ · ಪಿತೃ ದೇವೋ ಭವ 🙏",
+        "text": "ಮಹಾಲಯ ಅಮಾವಾಸ್ಯೆ · ಪಿತೃ ದೇವೋ ಭವ",
         "font": "AnchuKannadaRegular",
         "weight": 700,
         "color": "#E2E8F0"
@@ -2066,7 +2066,7 @@
     ],
     "navratri_start": [
       {
-        "text": "ಶರನ್ನವರಾತ್ರಿ ಶುಭಾಶಯಗಳು · ತಾಯಿ ದುರ್ಗೆ ಕೃಪೆ 🪔",
+        "text": "ಶರನ್ನವರಾತ್ರಿ ಶುಭಾಶಯಗಳು · ತಾಯಿ ದುರ್ಗೆ ಕೃಪೆ",
         "font": "SRIRAJU_Bold",
         "weight": 800,
         "color": "#FB923C"
@@ -2074,7 +2074,7 @@
     ],
     "gandhi_jayanti": [
       {
-        "text": "ಸತ್ಯ ಮತ್ತು ಅಹಿಂಸೆಯ ಹಾದಿ · ಗಾಂಧಿ ಜಯಂತಿ 🕊️",
+        "text": "ಸತ್ಯ ಮತ್ತು ಅಹಿಂಸೆಯ ಹಾದಿ · ಗಾಂಧಿ ಜಯಂತಿ",
         "font": "TiroKannadaRegular",
         "weight": 700,
         "color": "#FFFFFF"
@@ -2082,7 +2082,7 @@
     ],
     "ayudha_pooja": [
       {
-        "text": "ಆಯುಧ ಪೂಜೆ · ಕಾಯಕಕ್ಕೆ ಗೌರವ, ನಾಡಿಗೆ ಮಂಗಳ 🌸🪔",
+        "text": "ಆಯುಧ ಪೂಜೆ · ಕಾಯಕಕ್ಕೆ ಗೌರವ, ನಾಡಿಗೆ ಮಂಗಳ",
         "font": "KarnataGTNBlack",
         "weight": 800,
         "color": "#FACC15"
@@ -2090,19 +2090,19 @@
     ],
     "dasara": [
       {
-        "text": "ಮೈಸೂರು ದಸರಾ ಮಹೋತ್ಸವದ ಶುಭಾಶಯಗಳು 👑",
+        "text": "ಮೈಸೂರು ದಸರಾ ಮಹೋತ್ಸವದ ಶುಭಾಶಯಗಳು",
         "font": "KarnataGTNBlack",
         "weight": 800,
         "color": "#FACC15"
       },
       {
-        "text": "ನಾಡಹಬ್ಬ ದಸರಾ · ತಾಯಿ ಚಾಮುಂಡೇಶ್ವರಿ ಕೃಪೆ 🪔",
+        "text": "ನಾಡಹಬ್ಬ ದಸರಾ · ತಾಯಿ ಚಾಮುಂಡೇಶ್ವರಿ ಕೃಪೆ",
         "font": "SRIRAJU_Bold",
         "weight": 800,
         "color": "#FB923C"
       },
       {
-        "text": "ವಿಜಯದಶಮಿ ಹಬ್ಬದ ಹಾರ್ದಿಕ ಶುಭಾಶಯಗಳು ✨",
+        "text": "ವಿಜಯದಶಮಿ ಹಬ್ಬದ ಹಾರ್ದಿಕ ಶುಭಾಶಯಗಳು",
         "font": "Padyakke",
         "weight": 800,
         "color": "#FFFFFF"
@@ -2110,7 +2110,7 @@
     ],
     "karanth_jayanti": [
       {
-        "text": "ಕಡಲತೀರದ ಭಾರ್ಗವ ಡಾ. ಶಿವರಾಮ ಕಾರಂತ ಜಯಂತಿ 🌊🙏",
+        "text": "ಕಡಲತೀರದ ಭಾರ್ಗವ ಡಾ. ಶಿವರಾಮ ಕಾರಂತ ಜಯಂತಿ",
         "font": "Karantha",
         "weight": 800,
         "color": "#38BDF8"
@@ -2124,7 +2124,7 @@
     ],
     "valmiki_jayanti": [
       {
-        "text": "ಆದಿಕವಿ ಮಹರ್ಷಿ ವಾಲ್ಮೀಕಿ ಜಯಂತಿಯ ಶುಭಾಶಯಗಳು 🙏",
+        "text": "ಆದಿಕವಿ ಮಹರ್ಷಿ ವಾಲ್ಮೀಕಿ ಜಯಂತಿಯ ಶುಭಾಶಯಗಳು",
         "font": "NotoSerifKannadaBlack",
         "weight": 800,
         "color": "#FACC15"
@@ -2132,7 +2132,7 @@
     ],
     "tula_sankramana": [
       {
-        "text": "ತುಲಾ ಸಂಕ್ರಮಣ · ತಾಯಿ ಕಾವೇರಿ ತೀರ್ಥೋದ್ಭವ ಶುಭಾಶಯಗಳು 🌊🙏",
+        "text": "ತುಲಾ ಸಂಕ್ರಮಣ · ತಾಯಿ ಕಾವೇರಿ ತೀರ್ಥೋದ್ಭವ ಶುಭಾಶಯಗಳು",
         "font": "ATSChikkamagaluru",
         "weight": 700,
         "color": "#38BDF8"
@@ -2140,7 +2140,7 @@
     ],
     "kittur_utsav": [
       {
-        "text": "ಕಿತ್ತೂರು ಉತ್ಸವ · ವೀರರಾಣಿ ಕಿತ್ತೂರು ಚೆನ್ನಮ್ಮ ಜಯಂತಿ 🔥👑",
+        "text": "ಕಿತ್ತೂರು ಉತ್ಸವ · ವೀರರಾಣಿ ಕಿತ್ತೂರು ಚೆನ್ನಮ್ಮ ಜಯಂತಿ",
         "font": "KarnataGTNExtraBold",
         "weight": 800,
         "color": "#FB923C"
@@ -2148,7 +2148,7 @@
     ],
     "naraka_chaturdashi": [
       {
-        "text": "ನರಕ ಚತುರ್ದಶಿ · ಶುಭ ದೀಪಾವಳಿಯ ಮೊದಲ ಬೆಳಕು 🪔",
+        "text": "ನರಕ ಚತುರ್ದಶಿ · ಶುಭ ದೀಪಾವಳಿಯ ಮೊದಲ ಬೆಳಕು",
         "font": "SRIRAJU_Bold",
         "weight": 800,
         "color": "#FACC15"
@@ -2156,19 +2156,19 @@
     ],
     "deepavali": [
       {
-        "text": "ದೀಪಾವಳಿ ಹಬ್ಬದ ಹಾರ್ದಿಕ ಶುಭಾಶಯಗಳು 🪔✨",
+        "text": "ದೀಪಾವಳಿ ಹಬ್ಬದ ಹಾರ್ದಿಕ ಶುಭಾಶಯಗಳು",
         "font": "Padyakke",
         "weight": 800,
         "color": "#FACC15"
       },
       {
-        "text": "ಬೆಳಕಿನ ಹಬ್ಬ ಬದುಕನ್ನು ಬೆಳಗಲಿ 🌟",
+        "text": "ಬೆಳಕಿನ ಹಬ್ಬ ಬದುಕನ್ನು ಬೆಳಗಲಿ",
         "font": "KarnataGTNBlack",
         "weight": 800,
         "color": "#FB923C"
       },
       {
-        "text": "ಕತ್ತಲೆಯಿಂದ ಬೆಳಕಿನೆಡೆಗೆ · ಶುಭ ದೀಪಾವಳಿ 🎆",
+        "text": "ಕತ್ತಲೆಯಿಂದ ಬೆಳಕಿನೆಡೆಗೆ · ಶುಭ ದೀಪಾವಳಿ",
         "font": "TiroKannadaRegular",
         "weight": 700,
         "color": "#FDE68A"
@@ -2176,7 +2176,7 @@
     ],
     "balipadyami": [
       {
-        "text": "ದೀಪಾವಳಿ ಬಲಿಪಾಡ್ಯಮಿ · ಗೋ ಪೂಜೆ, ಮನೆಗೆ ಸಮೃದ್ಧಿ 🪔🐄",
+        "text": "ದೀಪಾವಳಿ ಬಲಿಪಾಡ್ಯಮಿ · ಗೋ ಪೂಜೆ, ಮನೆಗೆ ಸಮೃದ್ಧಿ",
         "font": "AnchuKannadaRegular",
         "weight": 700,
         "color": "#FACC15"
@@ -2184,13 +2184,13 @@
     ],
     "rajyotsava": [
       {
-        "text": "ಸಿರಿಗನ್ನಡಂ ಗೆಲ್ಗೆ · ಸಿರಿಗನ್ನಡಂ ಬಾಳ್ಗೆ 💛❤️",
+        "text": "ಸಿರಿಗನ್ನಡಂ ಗೆಲ್ಗೆ · ಸಿರಿಗನ್ನಡಂ ಬಾಳ್ಗೆ",
         "font": "Kuvempu",
         "weight": 800,
         "color": "#FACC15"
       },
       {
-        "text": "ಕನ್ನಡ ರಾಜ್ಯೋತ್ಸವದ ಹಾರ್ದಿಕ ಶುಭಾಶಯಗಳು 🟨🟥",
+        "text": "ಕನ್ನಡ ರಾಜ್ಯೋತ್ಸವದ ಹಾರ್ದಿಕ ಶುಭಾಶಯಗಳು",
         "font": "KarnataGTNBlack",
         "weight": 800,
         "color": "#FF6B6B"
@@ -2202,7 +2202,7 @@
         "color": "#FFFFFF"
       },
       {
-        "text": "ಹೆಸರಾಯಿತು ಕರ್ನಾಟಕ, ಉಸಿರಾಗಲಿ ಕನ್ನಡ 💛❤️",
+        "text": "ಹೆಸರಾಯಿತು ಕರ್ನಾಟಕ, ಉಸಿರಾಗಲಿ ಕನ್ನಡ",
         "font": "Hubballi",
         "weight": 700,
         "color": "#FDE68A"
@@ -2210,7 +2210,7 @@
     ],
     "karthika_somavara": [
       {
-        "text": "ಕಾರ್ತಿಕ ಸೋಮವಾರದ ಶುಭಾಶಯ · ಹರ ಹರ ಮಹಾದೇವ 🪔🔱",
+        "text": "ಕಾರ್ತಿಕ ಸೋಮವಾರದ ಶುಭಾಶಯ · ಹರ ಹರ ಮಹಾದೇವ",
         "font": "AnchuKannadaRegular",
         "weight": 700,
         "color": "#FDE68A"
@@ -2218,7 +2218,7 @@
     ],
     "hampi_utsava": [
       {
-        "text": "ಹಂಪಿ ಉತ್ಸವ · ವಿಜಯನಗರ ಸಾಮ್ರಾಜ್ಯದ ಗತವೈಭವ 🏛️✨",
+        "text": "ಹಂಪಿ ಉತ್ಸವ · ವಿಜಯನಗರ ಸಾಮ್ರಾಜ್ಯದ ಗತವೈಭವ",
         "font": "Kanishka",
         "weight": 800,
         "color": "#FACC15"
@@ -2226,13 +2226,13 @@
     ],
     "shankarnag_jayanti": [
       {
-        "text": "ಕರಾಟೆ ಕಿಂಗ್, ಕನಸುಗಾರ ಶಂಕರ್ ನಾಗ್ ಜಯಂತಿ 🎬🔥",
+        "text": "ಕರಾಟೆ ಕಿಂಗ್, ಕನಸುಗಾರ ಶಂಕರ್ ನಾಗ್ ಜಯಂತಿ",
         "font": "ATSDotBold",
         "weight": 800,
         "color": "#FACC15"
       },
       {
-        "text": "ಮಾಲ್ಗುಡಿ ಡೇಸ್ ನೆನಪಿನ ಆಟೋ ರಾಜನಿಗೆ ನಮನ 🛺",
+        "text": "ಮಾಲ್ಗುಡಿ ಡೇಸ್ ನೆನಪಿನ ಆಟೋ ರಾಜನಿಗೆ ನಮನ",
         "font": "Anek-ExtraBold",
         "weight": 700,
         "color": "#FFFFFF"
@@ -2240,7 +2240,7 @@
     ],
     "tulsi_vivaha": [
       {
-        "text": "ತುಳಸಿ ವಿವಾಹ · ಕಾರ್ತಿಕ ದೀಪೋತ್ಸವದ ಶುಭಾಶಯ 🌿🪔",
+        "text": "ತುಳಸಿ ವಿವಾಹ · ಕಾರ್ತಿಕ ದೀಪೋತ್ಸವದ ಶುಭಾಶಯ",
         "font": "TiroKannadaRegular",
         "weight": 700,
         "color": "#34D399"
@@ -2248,7 +2248,7 @@
     ],
     "childrens_day": [
       {
-        "text": "ಮಕ್ಕಳ ನಗುವೇ ದೇವರ ನಗು · ಮಕ್ಕಳ ದಿನಾಚರಣೆ 🌟",
+        "text": "ಮಕ್ಕಳ ನಗುವೇ ದೇವರ ನಗು · ಮಕ್ಕಳ ದಿನಾಚರಣೆ",
         "font": "DynaPuffBold",
         "weight": 700,
         "color": "#FACC15"
@@ -2256,7 +2256,7 @@
     ],
     "guru_nanak_jayanti": [
       {
-        "text": "ಗುರು ನಾನಕ್ ಜಯಂತಿ · ಸತ್ ನಾಮ್ ವಾಹೇಗುರು 🙏✨",
+        "text": "ಗುರು ನಾನಕ್ ಜಯಂತಿ · ಸತ್ ನಾಮ್ ವಾಹೇಗುರು",
         "font": "NotoSerifKannadaBold",
         "weight": 700,
         "color": "#FDE68A"
@@ -2264,13 +2264,13 @@
     ],
     "kanaka_jayanti": [
       {
-        "text": "ಕುಲ ಕುಲವೆಂದು ಹೊಡೆದಾಡದಿರಿ · ಕನಕದಾಸ ಜಯಂತಿ 🙏",
+        "text": "ಕುಲ ಕುಲವೆಂದು ಹೊಡೆದಾಡದಿರಿ · ಕನಕದಾಸ ಜಯಂತಿ",
         "font": "AnchuKannadaRegular",
         "weight": 800,
         "color": "#FACC15"
       },
       {
-        "text": "ದಾಸ ಶ್ರೇಷ್ಠ ಕನಕದಾಸರಿಗೆ ಶತ ನಮನ 🎶🪔",
+        "text": "ದಾಸ ಶ್ರೇಷ್ಠ ಕನಕದಾಸರಿಗೆ ಶತ ನಮನ",
         "font": "KarnataGTNBold",
         "weight": 700,
         "color": "#FDE68A"
@@ -2278,13 +2278,13 @@
     ],
     "kadalekai_parishe": [
       {
-        "text": "ಬಸವನಗುಡಿ ಕಡಲೆಕಾಯಿ ಪರಿಷೆ · ಬೆಂಗಳೂರಿನ ಹಬ್ಬ 🥜✨",
+        "text": "ಬಸವನಗುಡಿ ಕಡಲೆಕಾಯಿ ಪರಿಷೆ · ಬೆಂಗಳೂರಿನ ಹಬ್ಬ",
         "font": "ATSSmooth",
         "weight": 800,
         "color": "#FACC15"
       },
       {
-        "text": "ಕಡೆ ಕಾರ್ತಿಕ ಸೋಮವಾರದ ದೀಪೋತ್ಸವ 🪔",
+        "text": "ಕಡೆ ಕಾರ್ತಿಕ ಸೋಮವಾರದ ದೀಪೋತ್ಸವ",
         "font": "TiroKannadaRegular",
         "weight": 700,
         "color": "#FDE68A"
@@ -2292,7 +2292,7 @@
     ],
     "puttanna_jayanti": [
       {
-        "text": "ಚಿತ್ರಬ್ರಹ್ಮ ಪುಟ್ಟಣ್ಣ ಕಣಗಾಲ್ ಜಯಂತಿ 🎬✨",
+        "text": "ಚಿತ್ರಬ್ರಹ್ಮ ಪುಟ್ಟಣ್ಣ ಕಣಗಾಲ್ ಜಯಂತಿ",
         "font": "SRIRAJU_Bold",
         "weight": 800,
         "color": "#FACC15"
@@ -2300,7 +2300,7 @@
     ],
     "ananthamurthy_jayanti": [
       {
-        "text": "ಜ್ಞಾನಪೀಠಿ ಯು.ಆರ್. ಅನಂತಮೂರ್ತಿ ಜಯಂತಿ 🙏",
+        "text": "ಜ್ಞಾನಪೀಠಿ ಯು.ಆರ್. ಅನಂತಮೂರ್ತಿ ಜಯಂತಿ",
         "font": "NotoSerifKannadaBold",
         "weight": 700,
         "color": "#FDE68A"
@@ -2308,19 +2308,19 @@
     ],
     "morning": [
       {
-        "text": "ಶುಭೋದಯ ☀️ ಹೊಸ ದಿನ, ಹೊಸ ಬೆಳಕು",
+        "text": "ಶುಭೋದಯ ಹೊಸ ದಿನ, ಹೊಸ ಬೆಳಕು",
         "font": "KarnataGTNBold",
         "weight": 700,
         "color": "#FACC15"
       },
       {
-        "text": "ಬಿಸಿ ಕಾಫಿ, ಸಿಹಿ ಮುಂಜಾನೆ ☕",
+        "text": "ಬಿಸಿ ಕಾಫಿ, ಸಿಹಿ ಮುಂಜಾನೆ",
         "font": "ATSChikkamagaluru",
         "weight": 700,
         "color": "#FDE68A"
       },
       {
-        "text": "ಹೊಸ ಕನಸುಗಳೊಂದಿಗೆ ಶುಭ ದಿನ ✨",
+        "text": "ಹೊಸ ಕನಸುಗಳೊಂದಿಗೆ ಶುಭ ದಿನ",
         "font": "Anek-Bold",
         "weight": 700,
         "color": "#FFFFFF"
@@ -2332,7 +2332,7 @@
         "color": "#A7F3D0"
       },
       {
-        "text": "Good Morning · Fresh Beginnings ☀️",
+        "text": "Good Morning · Fresh Beginnings",
         "font": "BerkshireSwashRegular",
         "weight": 700,
         "color": "#FACC15"
@@ -2340,13 +2340,13 @@
     ],
     "afternoon": [
       {
-        "text": "ಶುಭ ಮಧ್ಯಾಹ್ನ · ಮನಸು ತಂಪಿರಲಿ 🌤️",
+        "text": "ಶುಭ ಮಧ್ಯಾಹ್ನ · ಮನಸು ತಂಪಿರಲಿ",
         "font": "Anek-SemiBold",
         "weight": 700,
         "color": "#FDE68A"
       },
       {
-        "text": "ಕೆಲಸದಲ್ಲಿ ಶ್ರದ್ಧೆ, ಮುಖದಲ್ಲಿ ನಗು ✨",
+        "text": "ಕೆಲಸದಲ್ಲಿ ಶ್ರದ್ಧೆ, ಮುಖದಲ್ಲಿ ನಗು",
         "font": "BenneRegular",
         "weight": 600,
         "color": "#FFFFFF"
@@ -2366,19 +2366,19 @@
     ],
     "evening": [
       {
-        "text": "ಶುಭ ಸಂಜೆ · ಹೊಂಬಣ್ಣದ ಆಕಾಶ 🌅",
+        "text": "ಶುಭ ಸಂಜೆ · ಹೊಂಬಣ್ಣದ ಆಕಾಶ",
         "font": "Bendre",
         "weight": 700,
         "color": "#FB923C"
       },
       {
-        "text": "ಒಂದು ಕಪ್ ಟೀ, ಒಂದಷ್ಟು ಸವಿ ನೆನಪು ☕",
+        "text": "ಒಂದು ಕಪ್ ಟೀ, ಒಂದಷ್ಟು ಸವಿ ನೆನಪು",
         "font": "ಕನ್ನಡ ಕೈ ಬರಹ",
         "weight": 600,
         "color": "#FDE68A"
       },
       {
-        "text": "ಸಂಜೆಯ ತಂಪು ಗಾಳಿ, ಸಿಹಿ ಮಾತು ✨",
+        "text": "ಸಂಜೆಯ ತಂಪು ಗಾಳಿ, ಸಿಹಿ ಮಾತು",
         "font": "Narasimha",
         "weight": 600,
         "color": "#FFFFFF"
@@ -2392,25 +2392,25 @@
     ],
     "night": [
       {
-        "text": "ಶುಭ ರಾತ್ರಿ 🌙 ಸಿಹಿ ಕನಸುಗಳು",
+        "text": "ಶುಭ ರಾತ್ರಿ ಸಿಹಿ ಕನಸುಗಳು",
         "font": "BenneRegular",
         "weight": 700,
         "color": "#BAE6FD"
       },
       {
-        "text": "ನಕ್ಷತ್ರಗಳ ಕೆಳಗೆ ನಿರಾಳ ನಿದ್ರೆ ✨",
+        "text": "ನಕ್ಷತ್ರಗಳ ಕೆಳಗೆ ನಿರಾಳ ನಿದ್ರೆ",
         "font": "ಕನ್ನಡ ಕೈ ಬರಹ",
         "weight": 600,
         "color": "#F8FAFC"
       },
       {
-        "text": "ತಿಂಗಳ ಬೆಳಕು, ಮನಕೆ ಶಾಂತಿ 🌙",
+        "text": "ತಿಂಗಳ ಬೆಳಕು, ಮನಕೆ ಶಾಂತಿ",
         "font": "TiroKannadaRegular",
         "weight": 600,
         "color": "#C084FC"
       },
       {
-        "text": "Good Night · Dream Big ✨",
+        "text": "Good Night · Dream Big",
         "font": "BerkshireSwashRegular",
         "weight": 700,
         "color": "#FACC15"
@@ -2418,7 +2418,7 @@
     ],
     "poets_quotes": [
       {
-        "text": "ಓ ನನ್ನ ಚೇತನ, ಆಗು ನೀ ಅನಿಕೇತನ · ಕುವೆಂಪು ✨",
+        "text": "ಓ ನನ್ನ ಚೇತನ, ಆಗು ನೀ ಅನಿಕೇತನ · ಕುವೆಂಪು",
         "font": "Kuvempu",
         "weight": 800,
         "color": "#FACC15"
@@ -2436,13 +2436,13 @@
         "color": "#FFFFFF"
       },
       {
-        "text": "ಕಾಯಕವೇ ಕೈಲಾಸ · ವಿಶ್ವಗುರು ಬಸವಣ್ಣ 🙏",
+        "text": "ಕಾಯಕವೇ ಕೈಲಾಸ · ವಿಶ್ವಗುರು ಬಸವಣ್ಣ",
         "font": "AnchuKannadaRegular",
         "weight": 700,
         "color": "#A7F3D0"
       },
       {
-        "text": "ಸಹನೆಗಿಂತ ದೊಡ್ಡ ತಪಸ್ಸಿಲ್ಲ · ಸರ್ವಜ್ಞ ✨",
+        "text": "ಸಹನೆಗಿಂತ ದೊಡ್ಡ ತಪಸ್ಸಿಲ್ಲ · ಸರ್ವಜ್ಞ",
         "font": "TiroKannadaRegular",
         "weight": 700,
         "color": "#FB923C"
@@ -2450,49 +2450,49 @@
     ],
     "regional_karnataka": [
       {
-        "text": "ನಮ್ಮ ಬೆಂಗಳೂರು · ಗಾರ್ಡನ್ ಸಿಟಿ ವೈಬ್ಸ್ 🌳",
+        "text": "ನಮ್ಮ ಬೆಂಗಳೂರು · ಗಾರ್ಡನ್ ಸಿಟಿ ವೈಬ್ಸ್",
         "font": "ATSSmooth",
         "weight": 700,
         "color": "#34D399"
       },
       {
-        "text": "ಸಾಂಸ್ಕೃತಿಕ ನಗರಿ ಮೈಸೂರು ಅರಮನೆ 👑",
+        "text": "ಸಾಂಸ್ಕೃತಿಕ ನಗರಿ ಮೈಸೂರು ಅರಮನೆ",
         "font": "Kanishka",
         "weight": 800,
         "color": "#FACC15"
       },
       {
-        "text": "ಉತ್ತರ ಕರ್ನಾಟಕದ ಗತ್ತು, ಜೋಳದ ರೊಟ್ಟಿ ಗಮ್ಮತ್ತು ❤️",
+        "text": "ಉತ್ತರ ಕರ್ನಾಟಕದ ಗತ್ತು, ಜೋಳದ ರೊಟ್ಟಿ ಗಮ್ಮತ್ತು",
         "font": "Hubballi",
         "weight": 800,
         "color": "#FB923C"
       },
       {
-        "text": "ಕರಾವಳಿ ಕಡಲ ತೀರ, ಯಕ್ಷಗಾನ ತಾಳ 🌊🎭",
+        "text": "ಕರಾವಳಿ ಕಡಲ ತೀರ, ಯಕ್ಷಗಾನ ತಾಳ",
         "font": "Karantha",
         "weight": 700,
         "color": "#38BDF8"
       },
       {
-        "text": "ಕಾಫಿ ನಾಡು ಚಿಕ್ಕಮಗಳೂರು, ಮಲೆನಾಡ ಸೊಬಗು ☕🌿",
+        "text": "ಕಾಫಿ ನಾಡು ಚಿಕ್ಕಮಗಳೂರು, ಮಲೆನಾಡ ಸೊಬಗು",
         "font": "ATSChikkamagaluru",
         "weight": 700,
         "color": "#A7F3D0"
       },
       {
-        "text": "ಕೊಡಗಿನ ಮಂಜು, ಕಾವೇರಿ ತವರು 🏔️",
+        "text": "ಕೊಡಗಿನ ಮಂಜು, ಕಾವೇರಿ ತವರು",
         "font": "BandipurOne",
         "weight": 700,
         "color": "#BAE6FD"
       },
       {
-        "text": "ಕಂಬಳ ಓಟ · ತುಳುನಾಡಿನ ಜಾನಪದ ಶಕ್ತಿ 🐃🔥",
+        "text": "ಕಂಬಳ ಓಟ · ತುಳುನಾಡಿನ ಜಾನಪದ ಶಕ್ತಿ",
         "font": "SRIRAJU_Bold",
         "weight": 800,
         "color": "#FACC15"
       },
       {
-        "text": "ಹಂಪಿ ಕಲ್ಲುಗಳೂ ಮಾತನಾಡುವ ಚರಿತ್ರೆ 🏛️",
+        "text": "ಹಂಪಿ ಕಲ್ಲುಗಳೂ ಮಾತನಾಡುವ ಚರಿತ್ರೆ",
         "font": "Ambarisha2",
         "weight": 700,
         "color": "#FDE68A"
@@ -2500,49 +2500,49 @@
     ],
     "general": [
       {
-        "text": "ಕನ್ನಡವೇ ಸತ್ಯ, ಕನ್ನಡವೇ ನಿತ್ಯ 💛❤️",
+        "text": "ಕನ್ನಡವೇ ಸತ್ಯ, ಕನ್ನಡವೇ ನಿತ್ಯ",
         "font": "Kuvempu",
         "weight": 800,
         "color": "#FACC15"
       },
       {
-        "text": "ನಮ್ಮೂರು ನಮ್ಮ ಹೆಮ್ಮೆ ✨",
+        "text": "ನಮ್ಮೂರು ನಮ್ಮ ಹೆಮ್ಮೆ",
         "font": "KarnataGTNBlack",
         "weight": 800,
         "color": "#FFFFFF"
       },
       {
-        "text": "ಹಸಿರು ಸಿರಿ ಕನ್ನಡ ನಾಡು 🌿",
+        "text": "ಹಸಿರು ಸಿರಿ ಕನ್ನಡ ನಾಡು",
         "font": "ATSBandipura",
         "weight": 700,
         "color": "#34D399"
       },
       {
-        "text": "ನಗುವೇ ಬದುಕಿನ ಸಂಗೀತ ✨",
+        "text": "ನಗುವೇ ಬದುಕಿನ ಸಂಗೀತ",
         "font": "Akaya",
         "weight": 700,
         "color": "#FDE68A"
       },
       {
-        "text": "ಸಣ್ಣ ಕ್ಷಣ, ದೊಡ್ಡ ಖುಷಿ ❤️",
+        "text": "ಸಣ್ಣ ಕ್ಷಣ, ದೊಡ್ಡ ಖುಷಿ",
         "font": "ಕನ್ನಡ ಕೈ ಬರಹ",
         "weight": 600,
         "color": "#F472B6"
       },
       {
-        "text": "ನೆನಪುಗಳೇ ಬದುಕಿನ ನಿಜವಾದ ಆಸ್ತಿ 📸",
+        "text": "ನೆನಪುಗಳೇ ಬದುಕಿನ ನಿಜವಾದ ಆಸ್ತಿ",
         "font": "BenneRegular",
         "weight": 600,
         "color": "#FFFFFF"
       },
       {
-        "text": "ಕನಸು ನನಸಾಗುವ ಸಮಯ 🔥",
+        "text": "ಕನಸು ನನಸಾಗುವ ಸಮಯ",
         "font": "Anek-ExtraBold",
         "weight": 800,
         "color": "#FB923C"
       },
       {
-        "text": "ನನ್ನ ದಾರಿ, ನನ್ನ ಹೆಜ್ಜೆ 💪",
+        "text": "ನನ್ನ ದಾರಿ, ನನ್ನ ಹೆಜ್ಜೆ",
         "font": "SRIRAJU_Bold",
         "weight": 800,
         "color": "#38BDF8"
@@ -2554,49 +2554,49 @@
         "color": "#C084FC"
       },
       {
-        "text": "ನಿನ್ನ ನಗುವೇ ನನ್ನ ಜಗತ್ತು ❤️",
+        "text": "ನಿನ್ನ ನಗುವೇ ನನ್ನ ಜಗತ್ತು",
         "font": "Narasimha",
         "weight": 700,
         "color": "#FF6B6B"
       },
       {
-        "text": "ಗೆಳೆಯರೇ ಜೀವನದ ನಿಜವಾದ ಬೆಳಕು 🤝",
+        "text": "ಗೆಳೆಯರೇ ಜೀವನದ ನಿಜವಾದ ಬೆಳಕು",
         "font": "Malige",
         "weight": 700,
         "color": "#FACC15"
       },
       {
-        "text": "ಕ್ಯಾಮೆರಾ ಕಣ್ಣಲ್ಲಿ ಸೆರೆಯಾದ ಕ್ಷಣ 📸",
+        "text": "ಕ್ಯಾಮೆರಾ ಕಣ್ಣಲ್ಲಿ ಸೆರೆಯಾದ ಕ್ಷಣ",
         "font": "ATSPixelBold",
         "weight": 700,
         "color": "#38BDF8"
       },
       {
-        "text": "ಹುಟ್ಟುಹಬ್ಬದ ಹಾರ್ದಿಕ ಶುಭಾಶಯಗಳು 🎂🎉",
+        "text": "ಹುಟ್ಟುಹಬ್ಬದ ಹಾರ್ದಿಕ ಶುಭಾಶಯಗಳು",
         "font": "DynaPuffBold",
         "weight": 800,
         "color": "#FACC15"
       },
       {
-        "text": "ಶುಭ ವಿವಾಹ · ನವಜೋಡಿಗೆ ಶುಭಾಶಯ 💐",
+        "text": "ಶುಭ ವಿವಾಹ · ನವಜೋಡಿಗೆ ಶುಭಾಶಯ",
         "font": "Padyakke",
         "weight": 800,
         "color": "#FDE68A"
       },
       {
-        "text": "ಹೃದಯಪೂರ್ವಕ ಅಭಿನಂದನೆಗಳು 🌟",
+        "text": "ಹೃದಯಪೂರ್ವಕ ಅಭಿನಂದನೆಗಳು",
         "font": "Nishchaya",
         "weight": 700,
         "color": "#34D399"
       },
       {
-        "text": "Chasing Golden Light ✨",
+        "text": "Chasing Golden Light",
         "font": "BerkshireSwashRegular",
         "weight": 700,
         "color": "#FACC15"
       },
       {
-        "text": "Captured in Time 📸",
+        "text": "Captured in Time",
         "font": "CroissantOneRegular",
         "weight": 700,
         "color": "#FFFFFF"
