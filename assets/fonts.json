@@ -35,7 +35,8 @@
                     "label": "Mysuru Banner",
                     "value": "MysuruBanner",
                     "file": "https://raw.githubusercontent.com/Solflyy/AcchuKannada-V2/main/assets/fonts/MysuruBanner-Regular.ttf",
-                    "isPremium": true
+                    "isPremium": true,
+                    "enabled": false
                 },
                 {
                     "label": "Vajra Brush",
