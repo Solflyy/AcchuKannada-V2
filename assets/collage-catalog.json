@@ -1,0 +1,3807 @@
+{
+    "packs": [
+        {
+            "id": "core_grids",
+            "name": "Grids",
+            "knName": "ಗ್ರಿಡ್‌ಗಳು"
+        },
+        {
+            "id": "custom_shapes",
+            "name": "Custom Shapes",
+            "knName": "ವಿನ್ಯಾಸ ಆಕಾರಗಳು",
+            "isPro": true
+        },
+        {
+            "id": "editorial_pro",
+            "name": "Editorial Pro",
+            "knName": "ಎಡಿಟೋರಿಯಲ್ ಪ್ರೊ",
+            "isPro": true
+        }
+    ],
+    "presets": [
+        {
+            "id": "c1_full",
+            "name": "Full Frame",
+            "photoCount": 1,
+            "packId": "core_grids"
+        },
+        {
+            "id": "p1_arch",
+            "name": "Arch Window",
+            "photoCount": 1,
+            "isPro": true,
+            "customCells": [
+                {
+                    "slotIndex": 0,
+                    "leftFrac": 0.04,
+                    "topFrac": 0.03,
+                    "rightFrac": 0.96,
+                    "bottomFrac": 0.97,
+                    "shape": "ARCH_TOP"
+                }
+            ],
+            "packId": "custom_shapes"
+        },
+        {
+            "id": "p1_scallop",
+            "name": "Flower Badge",
+            "photoCount": 1,
+            "isPro": true,
+            "customCells": [
+                {
+                    "slotIndex": 0,
+                    "leftFrac": 0.05,
+                    "topFrac": 0.05,
+                    "rightFrac": 0.95,
+                    "bottomFrac": 0.95,
+                    "shape": "SCALLOP"
+                }
+            ],
+            "packId": "custom_shapes"
+        },
+        {
+            "id": "p1_heart",
+            "name": "Heart Frame",
+            "photoCount": 1,
+            "isPro": true,
+            "customCells": [
+                {
+                    "slotIndex": 0,
+                    "leftFrac": 0.05,
+                    "topFrac": 0.06,
+                    "rightFrac": 0.95,
+                    "bottomFrac": 0.94,
+                    "shape": "HEART"
+                }
+            ],
+            "packId": "custom_shapes"
+        },
+        {
+            "id": "p1_leaf",
+            "name": "Organic Leaf",
+            "photoCount": 1,
+            "isPro": true,
+            "customCells": [
+                {
+                    "slotIndex": 0,
+                    "leftFrac": 0.04,
+                    "topFrac": 0.04,
+                    "rightFrac": 0.96,
+                    "bottomFrac": 0.96,
+                    "shape": "LEAF"
+                }
+            ],
+            "packId": "custom_shapes"
+        },
+        {
+            "id": "p1_tilt",
+            "name": "Polaroid Tilt",
+            "photoCount": 1,
+            "isPro": true,
+            "customCells": [
+                {
+                    "slotIndex": 0,
+                    "leftFrac": 0.08,
+                    "topFrac": 0.08,
+                    "rightFrac": 0.92,
+                    "bottomFrac": 0.92,
+                    "rotationDeg": -3.5
+                }
+            ],
+            "packId": "custom_shapes"
+        },
+        {
+            "id": "c2_lr",
+            "name": "Side By Side",
+            "photoCount": 2,
+            "root": {
+                "type": "split",
+                "splitId": "s0",
+                "axis": "HORIZONTAL",
+                "defaultRatio": 0.5,
+                "first": {
+                    "type": "leaf",
+                    "slotIndex": 0
+                },
+                "second": {
+                    "type": "leaf",
+                    "slotIndex": 1
+                }
+            },
+            "packId": "core_grids"
+        },
+        {
+            "id": "c2_tb",
+            "name": "Top / Bottom",
+            "photoCount": 2,
+            "root": {
+                "type": "split",
+                "splitId": "s0",
+                "axis": "VERTICAL",
+                "defaultRatio": 0.5,
+                "first": {
+                    "type": "leaf",
+                    "slotIndex": 0
+                },
+                "second": {
+                    "type": "leaf",
+                    "slotIndex": 1
+                }
+            },
+            "packId": "core_grids"
+        },
+        {
+            "id": "c2_hero_l",
+            "name": "Hero Left",
+            "photoCount": 2,
+            "root": {
+                "type": "split",
+                "splitId": "s0",
+                "axis": "HORIZONTAL",
+                "defaultRatio": 0.65,
+                "first": {
+                    "type": "leaf",
+                    "slotIndex": 0
+                },
+                "second": {
+                    "type": "leaf",
+                    "slotIndex": 1
+                }
+            },
+            "packId": "core_grids"
+        },
+        {
+            "id": "c2_hero_t",
+            "name": "Hero Top",
+            "photoCount": 2,
+            "root": {
+                "type": "split",
+                "splitId": "s0",
+                "axis": "VERTICAL",
+                "defaultRatio": 0.65,
+                "first": {
+                    "type": "leaf",
+                    "slotIndex": 0
+                },
+                "second": {
+                    "type": "leaf",
+                    "slotIndex": 1
+                }
+            },
+            "packId": "core_grids"
+        },
+        {
+            "id": "c2_hero_r",
+            "name": "Hero Right",
+            "photoCount": 2,
+            "root": {
+                "type": "split",
+                "splitId": "s0",
+                "axis": "HORIZONTAL",
+                "defaultRatio": 0.35,
+                "first": {
+                    "type": "leaf",
+                    "slotIndex": 0
+                },
+                "second": {
+                    "type": "leaf",
+                    "slotIndex": 1
+                }
+            },
+            "packId": "core_grids"
+        },
+        {
+            "id": "p2_arches",
+            "name": "Duo Arches",
+            "photoCount": 2,
+            "isPro": true,
+            "customCells": [
+                {
+                    "slotIndex": 0,
+                    "leftFrac": 0.02,
+                    "topFrac": 0.04,
+                    "rightFrac": 0.49,
+                    "bottomFrac": 0.96,
+                    "shape": "ARCH_TOP"
+                },
+                {
+                    "slotIndex": 1,
+                    "leftFrac": 0.51,
+                    "topFrac": 0.04,
+                    "rightFrac": 0.98,
+                    "bottomFrac": 0.96,
+                    "shape": "ARCH_BOTTOM"
+                }
+            ],
+            "packId": "custom_shapes"
+        },
+        {
+            "id": "p2_pip_circle",
+            "name": "Story PIP",
+            "photoCount": 2,
+            "isPro": true,
+            "customCells": [
+                {
+                    "slotIndex": 0,
+                    "leftFrac": 0.0,
+                    "topFrac": 0.0,
+                    "rightFrac": 0.94,
+                    "bottomFrac": 0.92
+                },
+                {
+                    "slotIndex": 1,
+                    "leftFrac": 0.54,
+                    "topFrac": 0.54,
+                    "rightFrac": 0.98,
+                    "bottomFrac": 0.98,
+                    "shape": "CIRCLE"
+                }
+            ],
+            "packId": "custom_shapes"
+        },
+        {
+            "id": "p2_hearts",
+            "name": "Duo Hearts",
+            "photoCount": 2,
+            "isPro": true,
+            "customCells": [
+                {
+                    "slotIndex": 0,
+                    "leftFrac": 0.04,
+                    "topFrac": 0.06,
+                    "rightFrac": 0.54,
+                    "bottomFrac": 0.62,
+                    "shape": "HEART",
+                    "rotationDeg": -5.0
+                },
+                {
+                    "slotIndex": 1,
+                    "leftFrac": 0.44,
+                    "topFrac": 0.36,
+                    "rightFrac": 0.96,
+                    "bottomFrac": 0.94,
+                    "shape": "HEART",
+                    "rotationDeg": 5.0
+                }
+            ],
+            "packId": "custom_shapes"
+        },
+        {
+            "id": "p2_polaroids",
+            "name": "Scrapbook 2",
+            "photoCount": 2,
+            "isPro": true,
+            "customCells": [
+                {
+                    "slotIndex": 0,
+                    "leftFrac": 0.06,
+                    "topFrac": 0.06,
+                    "rightFrac": 0.66,
+                    "bottomFrac": 0.72,
+                    "rotationDeg": -5.5
+                },
+                {
+                    "slotIndex": 1,
+                    "leftFrac": 0.34,
+                    "topFrac": 0.28,
+                    "rightFrac": 0.94,
+                    "bottomFrac": 0.94,
+                    "rotationDeg": 5.0
+                }
+            ],
+            "packId": "custom_shapes"
+        },
+        {
+            "id": "p2_botanical",
+            "name": "Leaf & Flower",
+            "photoCount": 2,
+            "isPro": true,
+            "customCells": [
+                {
+                    "slotIndex": 0,
+                    "leftFrac": 0.03,
+                    "topFrac": 0.04,
+                    "rightFrac": 0.6,
+                    "bottomFrac": 0.8,
+                    "shape": "LEAF"
+                },
+                {
+                    "slotIndex": 1,
+                    "leftFrac": 0.46,
+                    "topFrac": 0.44,
+                    "rightFrac": 0.97,
+                    "bottomFrac": 0.96,
+                    "shape": "SCALLOP"
+                }
+            ],
+            "packId": "custom_shapes"
+        },
+        {
+            "id": "c3_hero_l",
+            "name": "Hero Left",
+            "photoCount": 3,
+            "root": {
+                "type": "split",
+                "splitId": "s0",
+                "axis": "HORIZONTAL",
+                "defaultRatio": 0.55,
+                "first": {
+                    "type": "leaf",
+                    "slotIndex": 0
+                },
+                "second": {
+                    "type": "split",
+                    "splitId": "s1",
+                    "axis": "VERTICAL",
+                    "defaultRatio": 0.5,
+                    "first": {
+                        "type": "leaf",
+                        "slotIndex": 1
+                    },
+                    "second": {
+                        "type": "leaf",
+                        "slotIndex": 2
+                    }
+                }
+            },
+            "packId": "core_grids"
+        },
+        {
+            "id": "c3_hero_t",
+            "name": "Hero Top",
+            "photoCount": 3,
+            "root": {
+                "type": "split",
+                "splitId": "s0",
+                "axis": "VERTICAL",
+                "defaultRatio": 0.56,
+                "first": {
+                    "type": "leaf",
+                    "slotIndex": 0
+                },
+                "second": {
+                    "type": "split",
+                    "splitId": "s1",
+                    "axis": "HORIZONTAL",
+                    "defaultRatio": 0.5,
+                    "first": {
+                        "type": "leaf",
+                        "slotIndex": 1
+                    },
+                    "second": {
+                        "type": "leaf",
+                        "slotIndex": 2
+                    }
+                }
+            },
+            "packId": "core_grids"
+        },
+        {
+            "id": "c3_cols",
+            "name": "3 Columns",
+            "photoCount": 3,
+            "root": {
+                "type": "split",
+                "splitId": "c3c_0",
+                "axis": "HORIZONTAL",
+                "defaultRatio": 0.33333334,
+                "first": {
+                    "type": "leaf",
+                    "slotIndex": 0
+                },
+                "second": {
+                    "type": "split",
+                    "splitId": "c3c_1",
+                    "axis": "HORIZONTAL",
+                    "defaultRatio": 0.5,
+                    "first": {
+                        "type": "leaf",
+                        "slotIndex": 1
+                    },
+                    "second": {
+                        "type": "leaf",
+                        "slotIndex": 2
+                    }
+                }
+            },
+            "packId": "core_grids"
+        },
+        {
+            "id": "c3_rows",
+            "name": "3 Film Strip",
+            "photoCount": 3,
+            "root": {
+                "type": "split",
+                "splitId": "c3r_0",
+                "axis": "VERTICAL",
+                "defaultRatio": 0.33333334,
+                "first": {
+                    "type": "leaf",
+                    "slotIndex": 0
+                },
+                "second": {
+                    "type": "split",
+                    "splitId": "c3r_1",
+                    "axis": "VERTICAL",
+                    "defaultRatio": 0.5,
+                    "first": {
+                        "type": "leaf",
+                        "slotIndex": 1
+                    },
+                    "second": {
+                        "type": "leaf",
+                        "slotIndex": 2
+                    }
+                }
+            },
+            "packId": "core_grids"
+        },
+        {
+            "id": "c3_hero_r",
+            "name": "Hero Right",
+            "photoCount": 3,
+            "root": {
+                "type": "split",
+                "splitId": "s0",
+                "axis": "HORIZONTAL",
+                "defaultRatio": 0.45,
+                "first": {
+                    "type": "split",
+                    "splitId": "s1",
+                    "axis": "VERTICAL",
+                    "defaultRatio": 0.5,
+                    "first": {
+                        "type": "leaf",
+                        "slotIndex": 0
+                    },
+                    "second": {
+                        "type": "leaf",
+                        "slotIndex": 1
+                    }
+                },
+                "second": {
+                    "type": "leaf",
+                    "slotIndex": 2
+                }
+            },
+            "packId": "core_grids"
+        },
+        {
+            "id": "c3_hero_b",
+            "name": "Wide Bottom",
+            "photoCount": 3,
+            "root": {
+                "type": "split",
+                "splitId": "s0",
+                "axis": "VERTICAL",
+                "defaultRatio": 0.44,
+                "first": {
+                    "type": "split",
+                    "splitId": "s1",
+                    "axis": "HORIZONTAL",
+                    "defaultRatio": 0.5,
+                    "first": {
+                        "type": "leaf",
+                        "slotIndex": 0
+                    },
+                    "second": {
+                        "type": "leaf",
+                        "slotIndex": 1
+                    }
+                },
+                "second": {
+                    "type": "leaf",
+                    "slotIndex": 2
+                }
+            },
+            "packId": "core_grids"
+        },
+        {
+            "id": "p3_google_trio",
+            "name": "Studio Shapes 3",
+            "photoCount": 3,
+            "isPro": true,
+            "customCells": [
+                {
+                    "slotIndex": 0,
+                    "leftFrac": 0.02,
+                    "topFrac": 0.03,
+                    "rightFrac": 0.56,
+                    "bottomFrac": 0.97,
+                    "shape": "ARCH_TOP"
+                },
+                {
+                    "slotIndex": 1,
+                    "leftFrac": 0.58,
+                    "topFrac": 0.03,
+                    "rightFrac": 0.98,
+                    "bottomFrac": 0.48,
+                    "shape": "CIRCLE"
+                },
+                {
+                    "slotIndex": 2,
+                    "leftFrac": 0.58,
+                    "topFrac": 0.52,
+                    "rightFrac": 0.98,
+                    "bottomFrac": 0.97,
+                    "shape": "SCALLOP"
+                }
+            ],
+            "packId": "custom_shapes"
+        },
+        {
+            "id": "p3_scrapbook",
+            "name": "Polaroid Trio",
+            "photoCount": 3,
+            "isPro": true,
+            "customCells": [
+                {
+                    "slotIndex": 0,
+                    "leftFrac": 0.04,
+                    "topFrac": 0.05,
+                    "rightFrac": 0.62,
+                    "bottomFrac": 0.6,
+                    "rotationDeg": -5.0
+                },
+                {
+                    "slotIndex": 1,
+                    "leftFrac": 0.36,
+                    "topFrac": 0.14,
+                    "rightFrac": 0.96,
+                    "bottomFrac": 0.68,
+                    "rotationDeg": 4.5
+                },
+                {
+                    "slotIndex": 2,
+                    "leftFrac": 0.16,
+                    "topFrac": 0.44,
+                    "rightFrac": 0.8,
+                    "bottomFrac": 0.96,
+                    "rotationDeg": -2.5
+                }
+            ],
+            "packId": "custom_shapes"
+        },
+        {
+            "id": "p3_pip_badges",
+            "name": "Hero + Badges",
+            "photoCount": 3,
+            "isPro": true,
+            "customCells": [
+                {
+                    "slotIndex": 0,
+                    "leftFrac": 0.0,
+                    "topFrac": 0.04,
+                    "rightFrac": 0.88,
+                    "bottomFrac": 0.96,
+                    "shape": "ARCH_TOP"
+                },
+                {
+                    "slotIndex": 1,
+                    "leftFrac": 0.58,
+                    "topFrac": 0.02,
+                    "rightFrac": 0.98,
+                    "bottomFrac": 0.42,
+                    "shape": "HEART",
+                    "rotationDeg": 4.0
+                },
+                {
+                    "slotIndex": 2,
+                    "leftFrac": 0.56,
+                    "topFrac": 0.54,
+                    "rightFrac": 0.99,
+                    "bottomFrac": 0.97,
+                    "shape": "CLOVER"
+                }
+            ],
+            "packId": "custom_shapes"
+        },
+        {
+            "id": "p3_hex_trio",
+            "name": "Hex Hive 3",
+            "photoCount": 3,
+            "isPro": true,
+            "customCells": [
+                {
+                    "slotIndex": 0,
+                    "leftFrac": 0.04,
+                    "topFrac": 0.04,
+                    "rightFrac": 0.56,
+                    "bottomFrac": 0.56,
+                    "shape": "HEXAGON"
+                },
+                {
+                    "slotIndex": 1,
+                    "leftFrac": 0.46,
+                    "topFrac": 0.22,
+                    "rightFrac": 0.98,
+                    "bottomFrac": 0.74,
+                    "shape": "HEXAGON"
+                },
+                {
+                    "slotIndex": 2,
+                    "leftFrac": 0.04,
+                    "topFrac": 0.46,
+                    "rightFrac": 0.56,
+                    "bottomFrac": 0.98,
+                    "shape": "HEXAGON"
+                }
+            ],
+            "packId": "custom_shapes"
+        },
+        {
+            "id": "c4_grid",
+            "name": "2×2 Classic",
+            "photoCount": 4,
+            "root": {
+                "type": "split",
+                "splitId": "c4g_v0",
+                "axis": "VERTICAL",
+                "defaultRatio": 0.5,
+                "first": {
+                    "type": "split",
+                    "splitId": "c4g_r0_0",
+                    "axis": "HORIZONTAL",
+                    "defaultRatio": 0.5,
+                    "first": {
+                        "type": "leaf",
+                        "slotIndex": 0
+                    },
+                    "second": {
+                        "type": "leaf",
+                        "slotIndex": 1
+                    }
+                },
+                "second": {
+                    "type": "split",
+                    "splitId": "c4g_r1_0",
+                    "axis": "HORIZONTAL",
+                    "defaultRatio": 0.5,
+                    "first": {
+                        "type": "leaf",
+                        "slotIndex": 2
+                    },
+                    "second": {
+                        "type": "leaf",
+                        "slotIndex": 3
+                    }
+                }
+            },
+            "packId": "core_grids"
+        },
+        {
+            "id": "c4_bento",
+            "name": "Bento Offset",
+            "photoCount": 4,
+            "root": {
+                "type": "split",
+                "splitId": "s0",
+                "axis": "VERTICAL",
+                "defaultRatio": 0.5,
+                "first": {
+                    "type": "split",
+                    "splitId": "s1",
+                    "axis": "HORIZONTAL",
+                    "defaultRatio": 0.62,
+                    "first": {
+                        "type": "leaf",
+                        "slotIndex": 0
+                    },
+                    "second": {
+                        "type": "leaf",
+                        "slotIndex": 1
+                    }
+                },
+                "second": {
+                    "type": "split",
+                    "splitId": "s2",
+                    "axis": "HORIZONTAL",
+                    "defaultRatio": 0.38,
+                    "first": {
+                        "type": "leaf",
+                        "slotIndex": 2
+                    },
+                    "second": {
+                        "type": "leaf",
+                        "slotIndex": 3
+                    }
+                }
+            },
+            "packId": "core_grids"
+        },
+        {
+            "id": "c4_hero_t",
+            "name": "Hero Top + 3",
+            "photoCount": 4,
+            "root": {
+                "type": "split",
+                "splitId": "s0",
+                "axis": "VERTICAL",
+                "defaultRatio": 0.6,
+                "first": {
+                    "type": "leaf",
+                    "slotIndex": 0
+                },
+                "second": {
+                    "type": "split",
+                    "splitId": "b3_0",
+                    "axis": "HORIZONTAL",
+                    "defaultRatio": 0.33333334,
+                    "first": {
+                        "type": "leaf",
+                        "slotIndex": 1
+                    },
+                    "second": {
+                        "type": "split",
+                        "splitId": "b3_1",
+                        "axis": "HORIZONTAL",
+                        "defaultRatio": 0.5,
+                        "first": {
+                            "type": "leaf",
+                            "slotIndex": 2
+                        },
+                        "second": {
+                            "type": "leaf",
+                            "slotIndex": 3
+                        }
+                    }
+                }
+            },
+            "packId": "core_grids"
+        },
+        {
+            "id": "c4_hero_l",
+            "name": "Hero Left + 3",
+            "photoCount": 4,
+            "root": {
+                "type": "split",
+                "splitId": "s0",
+                "axis": "HORIZONTAL",
+                "defaultRatio": 0.58,
+                "first": {
+                    "type": "leaf",
+                    "slotIndex": 0
+                },
+                "second": {
+                    "type": "split",
+                    "splitId": "r3_0",
+                    "axis": "VERTICAL",
+                    "defaultRatio": 0.33333334,
+                    "first": {
+                        "type": "leaf",
+                        "slotIndex": 1
+                    },
+                    "second": {
+                        "type": "split",
+                        "splitId": "r3_1",
+                        "axis": "VERTICAL",
+                        "defaultRatio": 0.5,
+                        "first": {
+                            "type": "leaf",
+                            "slotIndex": 2
+                        },
+                        "second": {
+                            "type": "leaf",
+                            "slotIndex": 3
+                        }
+                    }
+                }
+            },
+            "packId": "core_grids"
+        },
+        {
+            "id": "c4_cols",
+            "name": "4 Strips",
+            "photoCount": 4,
+            "root": {
+                "type": "split",
+                "splitId": "c4c_0",
+                "axis": "HORIZONTAL",
+                "defaultRatio": 0.25,
+                "first": {
+                    "type": "leaf",
+                    "slotIndex": 0
+                },
+                "second": {
+                    "type": "split",
+                    "splitId": "c4c_1",
+                    "axis": "HORIZONTAL",
+                    "defaultRatio": 0.33333334,
+                    "first": {
+                        "type": "leaf",
+                        "slotIndex": 1
+                    },
+                    "second": {
+                        "type": "split",
+                        "splitId": "c4c_2",
+                        "axis": "HORIZONTAL",
+                        "defaultRatio": 0.5,
+                        "first": {
+                            "type": "leaf",
+                            "slotIndex": 2
+                        },
+                        "second": {
+                            "type": "leaf",
+                            "slotIndex": 3
+                        }
+                    }
+                }
+            },
+            "packId": "core_grids"
+        },
+        {
+            "id": "c4_rows",
+            "name": "4 Cinema",
+            "photoCount": 4,
+            "root": {
+                "type": "split",
+                "splitId": "c4r_0",
+                "axis": "VERTICAL",
+                "defaultRatio": 0.25,
+                "first": {
+                    "type": "leaf",
+                    "slotIndex": 0
+                },
+                "second": {
+                    "type": "split",
+                    "splitId": "c4r_1",
+                    "axis": "VERTICAL",
+                    "defaultRatio": 0.33333334,
+                    "first": {
+                        "type": "leaf",
+                        "slotIndex": 1
+                    },
+                    "second": {
+                        "type": "split",
+                        "splitId": "c4r_2",
+                        "axis": "VERTICAL",
+                        "defaultRatio": 0.5,
+                        "first": {
+                            "type": "leaf",
+                            "slotIndex": 2
+                        },
+                        "second": {
+                            "type": "leaf",
+                            "slotIndex": 3
+                        }
+                    }
+                }
+            },
+            "packId": "core_grids"
+        },
+        {
+            "id": "p4_material_mix",
+            "name": "Material Mix 4",
+            "photoCount": 4,
+            "isPro": true,
+            "customCells": [
+                {
+                    "slotIndex": 0,
+                    "leftFrac": 0.02,
+                    "topFrac": 0.02,
+                    "rightFrac": 0.48,
+                    "bottomFrac": 0.48,
+                    "shape": "ARCH_TOP"
+                },
+                {
+                    "slotIndex": 1,
+                    "leftFrac": 0.52,
+                    "topFrac": 0.02,
+                    "rightFrac": 0.98,
+                    "bottomFrac": 0.48,
+                    "shape": "CIRCLE"
+                },
+                {
+                    "slotIndex": 2,
+                    "leftFrac": 0.02,
+                    "topFrac": 0.52,
+                    "rightFrac": 0.48,
+                    "bottomFrac": 0.98,
+                    "shape": "CLOVER"
+                },
+                {
+                    "slotIndex": 3,
+                    "leftFrac": 0.52,
+                    "topFrac": 0.52,
+                    "rightFrac": 0.98,
+                    "bottomFrac": 0.98,
+                    "shape": "LEAF"
+                }
+            ],
+            "packId": "custom_shapes"
+        },
+        {
+            "id": "p4_scrapbook",
+            "name": "Scrapbook 4",
+            "photoCount": 4,
+            "isPro": true,
+            "customCells": [
+                {
+                    "slotIndex": 0,
+                    "leftFrac": 0.04,
+                    "topFrac": 0.04,
+                    "rightFrac": 0.54,
+                    "bottomFrac": 0.52,
+                    "rotationDeg": -5.0
+                },
+                {
+                    "slotIndex": 1,
+                    "leftFrac": 0.44,
+                    "topFrac": 0.05,
+                    "rightFrac": 0.96,
+                    "bottomFrac": 0.53,
+                    "rotationDeg": 4.0
+                },
+                {
+                    "slotIndex": 2,
+                    "leftFrac": 0.06,
+                    "topFrac": 0.45,
+                    "rightFrac": 0.56,
+                    "bottomFrac": 0.95,
+                    "rotationDeg": 3.5
+                },
+                {
+                    "slotIndex": 3,
+                    "leftFrac": 0.45,
+                    "topFrac": 0.46,
+                    "rightFrac": 0.95,
+                    "bottomFrac": 0.95,
+                    "rotationDeg": -4.0
+                }
+            ],
+            "packId": "custom_shapes"
+        },
+        {
+            "id": "p4_gallery_pip",
+            "name": "Arch + 3 Badges",
+            "photoCount": 4,
+            "isPro": true,
+            "customCells": [
+                {
+                    "slotIndex": 0,
+                    "leftFrac": 0.02,
+                    "topFrac": 0.02,
+                    "rightFrac": 0.72,
+                    "bottomFrac": 0.98,
+                    "shape": "ARCH_TOP"
+                },
+                {
+                    "slotIndex": 1,
+                    "leftFrac": 0.62,
+                    "topFrac": 0.04,
+                    "rightFrac": 0.98,
+                    "bottomFrac": 0.36,
+                    "shape": "CIRCLE"
+                },
+                {
+                    "slotIndex": 2,
+                    "leftFrac": 0.62,
+                    "topFrac": 0.35,
+                    "rightFrac": 0.98,
+                    "bottomFrac": 0.67,
+                    "shape": "SCALLOP"
+                },
+                {
+                    "slotIndex": 3,
+                    "leftFrac": 0.62,
+                    "topFrac": 0.66,
+                    "rightFrac": 0.98,
+                    "bottomFrac": 0.98,
+                    "shape": "HEART"
+                }
+            ],
+            "packId": "custom_shapes"
+        },
+        {
+            "id": "p4_hex_cluster",
+            "name": "Hex Cluster 4",
+            "photoCount": 4,
+            "isPro": true,
+            "customCells": [
+                {
+                    "slotIndex": 0,
+                    "leftFrac": 0.27,
+                    "topFrac": 0.01,
+                    "rightFrac": 0.73,
+                    "bottomFrac": 0.45,
+                    "shape": "HEXAGON"
+                },
+                {
+                    "slotIndex": 1,
+                    "leftFrac": 0.03,
+                    "topFrac": 0.27,
+                    "rightFrac": 0.49,
+                    "bottomFrac": 0.71,
+                    "shape": "HEXAGON"
+                },
+                {
+                    "slotIndex": 2,
+                    "leftFrac": 0.51,
+                    "topFrac": 0.27,
+                    "rightFrac": 0.97,
+                    "bottomFrac": 0.71,
+                    "shape": "HEXAGON"
+                },
+                {
+                    "slotIndex": 3,
+                    "leftFrac": 0.27,
+                    "topFrac": 0.54,
+                    "rightFrac": 0.73,
+                    "bottomFrac": 0.98,
+                    "shape": "HEXAGON"
+                }
+            ],
+            "packId": "custom_shapes"
+        },
+        {
+            "id": "c5_2_3",
+            "name": "2 Top + 3",
+            "photoCount": 5,
+            "root": {
+                "type": "split",
+                "splitId": "s0",
+                "axis": "VERTICAL",
+                "defaultRatio": 0.52,
+                "first": {
+                    "type": "split",
+                    "splitId": "t2",
+                    "axis": "HORIZONTAL",
+                    "defaultRatio": 0.5,
+                    "first": {
+                        "type": "leaf",
+                        "slotIndex": 0
+                    },
+                    "second": {
+                        "type": "leaf",
+                        "slotIndex": 1
+                    }
+                },
+                "second": {
+                    "type": "split",
+                    "splitId": "b3_0",
+                    "axis": "HORIZONTAL",
+                    "defaultRatio": 0.33333334,
+                    "first": {
+                        "type": "leaf",
+                        "slotIndex": 2
+                    },
+                    "second": {
+                        "type": "split",
+                        "splitId": "b3_1",
+                        "axis": "HORIZONTAL",
+                        "defaultRatio": 0.5,
+                        "first": {
+                            "type": "leaf",
+                            "slotIndex": 3
+                        },
+                        "second": {
+                            "type": "leaf",
+                            "slotIndex": 4
+                        }
+                    }
+                }
+            },
+            "packId": "core_grids"
+        },
+        {
+            "id": "c5_3_2",
+            "name": "3 Top + 2",
+            "photoCount": 5,
+            "root": {
+                "type": "split",
+                "splitId": "s0",
+                "axis": "VERTICAL",
+                "defaultRatio": 0.48,
+                "first": {
+                    "type": "split",
+                    "splitId": "t3_0",
+                    "axis": "HORIZONTAL",
+                    "defaultRatio": 0.33333334,
+                    "first": {
+                        "type": "leaf",
+                        "slotIndex": 0
+                    },
+                    "second": {
+                        "type": "split",
+                        "splitId": "t3_1",
+                        "axis": "HORIZONTAL",
+                        "defaultRatio": 0.5,
+                        "first": {
+                            "type": "leaf",
+                            "slotIndex": 1
+                        },
+                        "second": {
+                            "type": "leaf",
+                            "slotIndex": 2
+                        }
+                    }
+                },
+                "second": {
+                    "type": "split",
+                    "splitId": "b2",
+                    "axis": "HORIZONTAL",
+                    "defaultRatio": 0.5,
+                    "first": {
+                        "type": "leaf",
+                        "slotIndex": 3
+                    },
+                    "second": {
+                        "type": "leaf",
+                        "slotIndex": 4
+                    }
+                }
+            },
+            "packId": "core_grids"
+        },
+        {
+            "id": "c5_hero_l",
+            "name": "Hero Left + 4",
+            "photoCount": 5,
+            "root": {
+                "type": "split",
+                "splitId": "s0",
+                "axis": "HORIZONTAL",
+                "defaultRatio": 0.52,
+                "first": {
+                    "type": "leaf",
+                    "slotIndex": 0
+                },
+                "second": {
+                    "type": "split",
+                    "splitId": "g4_v0",
+                    "axis": "VERTICAL",
+                    "defaultRatio": 0.5,
+                    "first": {
+                        "type": "split",
+                        "splitId": "g4_r0_0",
+                        "axis": "HORIZONTAL",
+                        "defaultRatio": 0.5,
+                        "first": {
+                            "type": "leaf",
+                            "slotIndex": 1
+                        },
+                        "second": {
+                            "type": "leaf",
+                            "slotIndex": 2
+                        }
+                    },
+                    "second": {
+                        "type": "split",
+                        "splitId": "g4_r1_0",
+                        "axis": "HORIZONTAL",
+                        "defaultRatio": 0.5,
+                        "first": {
+                            "type": "leaf",
+                            "slotIndex": 3
+                        },
+                        "second": {
+                            "type": "leaf",
+                            "slotIndex": 4
+                        }
+                    }
+                }
+            },
+            "packId": "core_grids"
+        },
+        {
+            "id": "c5_hero_t",
+            "name": "Hero Top + 4",
+            "photoCount": 5,
+            "root": {
+                "type": "split",
+                "splitId": "s0",
+                "axis": "VERTICAL",
+                "defaultRatio": 0.5,
+                "first": {
+                    "type": "leaf",
+                    "slotIndex": 0
+                },
+                "second": {
+                    "type": "split",
+                    "splitId": "g4_v0",
+                    "axis": "VERTICAL",
+                    "defaultRatio": 0.5,
+                    "first": {
+                        "type": "split",
+                        "splitId": "g4_r0_0",
+                        "axis": "HORIZONTAL",
+                        "defaultRatio": 0.5,
+                        "first": {
+                            "type": "leaf",
+                            "slotIndex": 1
+                        },
+                        "second": {
+                            "type": "leaf",
+                            "slotIndex": 2
+                        }
+                    },
+                    "second": {
+                        "type": "split",
+                        "splitId": "g4_r1_0",
+                        "axis": "HORIZONTAL",
+                        "defaultRatio": 0.5,
+                        "first": {
+                            "type": "leaf",
+                            "slotIndex": 3
+                        },
+                        "second": {
+                            "type": "leaf",
+                            "slotIndex": 4
+                        }
+                    }
+                }
+            },
+            "packId": "core_grids"
+        },
+        {
+            "id": "c5_editorial",
+            "name": "1 + 2 + 2",
+            "photoCount": 5,
+            "root": {
+                "type": "split",
+                "splitId": "s0",
+                "axis": "HORIZONTAL",
+                "defaultRatio": 0.56,
+                "first": {
+                    "type": "split",
+                    "splitId": "l2",
+                    "axis": "VERTICAL",
+                    "defaultRatio": 0.55,
+                    "first": {
+                        "type": "leaf",
+                        "slotIndex": 0
+                    },
+                    "second": {
+                        "type": "leaf",
+                        "slotIndex": 1
+                    }
+                },
+                "second": {
+                    "type": "split",
+                    "splitId": "r3_0",
+                    "axis": "VERTICAL",
+                    "defaultRatio": 0.33333334,
+                    "first": {
+                        "type": "leaf",
+                        "slotIndex": 2
+                    },
+                    "second": {
+                        "type": "split",
+                        "splitId": "r3_1",
+                        "axis": "VERTICAL",
+                        "defaultRatio": 0.5,
+                        "first": {
+                            "type": "leaf",
+                            "slotIndex": 3
+                        },
+                        "second": {
+                            "type": "leaf",
+                            "slotIndex": 4
+                        }
+                    }
+                }
+            },
+            "packId": "core_grids"
+        },
+        {
+            "id": "p5_center_heart",
+            "name": "Center Heart",
+            "photoCount": 5,
+            "isPro": true,
+            "customCells": [
+                {
+                    "slotIndex": 0,
+                    "leftFrac": 0.01,
+                    "topFrac": 0.01,
+                    "rightFrac": 0.49,
+                    "bottomFrac": 0.49
+                },
+                {
+                    "slotIndex": 1,
+                    "leftFrac": 0.51,
+                    "topFrac": 0.01,
+                    "rightFrac": 0.99,
+                    "bottomFrac": 0.49,
+                    "zOrder": 0
+                },
+                {
+                    "slotIndex": 2,
+                    "leftFrac": 0.01,
+                    "topFrac": 0.51,
+                    "rightFrac": 0.49,
+                    "bottomFrac": 0.99,
+                    "zOrder": 0
+                },
+                {
+                    "slotIndex": 3,
+                    "leftFrac": 0.51,
+                    "topFrac": 0.51,
+                    "rightFrac": 0.99,
+                    "bottomFrac": 0.99,
+                    "zOrder": 0
+                },
+                {
+                    "slotIndex": 4,
+                    "leftFrac": 0.28,
+                    "topFrac": 0.28,
+                    "rightFrac": 0.72,
+                    "bottomFrac": 0.72,
+                    "shape": "HEART",
+                    "zOrder": 2
+                }
+            ],
+            "packId": "custom_shapes"
+        },
+        {
+            "id": "p5_center_scallop",
+            "name": "Flower Medal 5",
+            "photoCount": 5,
+            "isPro": true,
+            "customCells": [
+                {
+                    "slotIndex": 0,
+                    "leftFrac": 0.01,
+                    "topFrac": 0.01,
+                    "rightFrac": 0.49,
+                    "bottomFrac": 0.49,
+                    "shape": "LEAF"
+                },
+                {
+                    "slotIndex": 1,
+                    "leftFrac": 0.51,
+                    "topFrac": 0.01,
+                    "rightFrac": 0.99,
+                    "bottomFrac": 0.49,
+                    "shape": "ARCH_TOP",
+                    "zOrder": 0
+                },
+                {
+                    "slotIndex": 2,
+                    "leftFrac": 0.01,
+                    "topFrac": 0.51,
+                    "rightFrac": 0.49,
+                    "bottomFrac": 0.99,
+                    "shape": "ARCH_BOTTOM",
+                    "zOrder": 0
+                },
+                {
+                    "slotIndex": 3,
+                    "leftFrac": 0.51,
+                    "topFrac": 0.51,
+                    "rightFrac": 0.99,
+                    "bottomFrac": 0.99,
+                    "shape": "CLOVER",
+                    "zOrder": 0
+                },
+                {
+                    "slotIndex": 4,
+                    "leftFrac": 0.28,
+                    "topFrac": 0.28,
+                    "rightFrac": 0.72,
+                    "bottomFrac": 0.72,
+                    "shape": "SCALLOP",
+                    "zOrder": 2
+                }
+            ],
+            "packId": "custom_shapes"
+        },
+        {
+            "id": "p5_moodboard",
+            "name": "Moodboard 5",
+            "photoCount": 5,
+            "isPro": true,
+            "customCells": [
+                {
+                    "slotIndex": 0,
+                    "leftFrac": 0.02,
+                    "topFrac": 0.03,
+                    "rightFrac": 0.58,
+                    "bottomFrac": 0.64,
+                    "shape": "ARCH_TOP"
+                },
+                {
+                    "slotIndex": 1,
+                    "leftFrac": 0.56,
+                    "topFrac": 0.02,
+                    "rightFrac": 0.98,
+                    "bottomFrac": 0.42,
+                    "shape": "CIRCLE"
+                },
+                {
+                    "slotIndex": 2,
+                    "leftFrac": 0.6,
+                    "topFrac": 0.44,
+                    "rightFrac": 0.98,
+                    "bottomFrac": 0.97,
+                    "shape": "CAPSULE",
+                    "zOrder": 1
+                },
+                {
+                    "slotIndex": 3,
+                    "leftFrac": 0.02,
+                    "topFrac": 0.66,
+                    "rightFrac": 0.3,
+                    "bottomFrac": 0.98,
+                    "shape": "SCALLOP",
+                    "zOrder": 2
+                },
+                {
+                    "slotIndex": 4,
+                    "leftFrac": 0.32,
+                    "topFrac": 0.66,
+                    "rightFrac": 0.58,
+                    "bottomFrac": 0.98,
+                    "shape": "HEART",
+                    "zOrder": 2
+                }
+            ],
+            "packId": "custom_shapes"
+        },
+        {
+            "id": "p5_hex",
+            "name": "Honeycomb 5",
+            "photoCount": 5,
+            "isPro": true,
+            "customCells": [
+                {
+                    "slotIndex": 0,
+                    "leftFrac": 0.06,
+                    "topFrac": 0.04,
+                    "rightFrac": 0.48,
+                    "bottomFrac": 0.46,
+                    "shape": "HEXAGON"
+                },
+                {
+                    "slotIndex": 1,
+                    "leftFrac": 0.52,
+                    "topFrac": 0.04,
+                    "rightFrac": 0.94,
+                    "bottomFrac": 0.46,
+                    "shape": "HEXAGON",
+                    "zOrder": 0
+                },
+                {
+                    "slotIndex": 2,
+                    "leftFrac": 0.29,
+                    "topFrac": 0.29,
+                    "rightFrac": 0.71,
+                    "bottomFrac": 0.71,
+                    "shape": "HEXAGON",
+                    "zOrder": 1
+                },
+                {
+                    "slotIndex": 3,
+                    "leftFrac": 0.06,
+                    "topFrac": 0.54,
+                    "rightFrac": 0.48,
+                    "bottomFrac": 0.96,
+                    "shape": "HEXAGON",
+                    "zOrder": 0
+                },
+                {
+                    "slotIndex": 4,
+                    "leftFrac": 0.52,
+                    "topFrac": 0.54,
+                    "rightFrac": 0.94,
+                    "bottomFrac": 0.96,
+                    "shape": "HEXAGON",
+                    "zOrder": 0
+                }
+            ],
+            "packId": "custom_shapes"
+        },
+        {
+            "id": "c6_2x3",
+            "name": "2×3 Grid",
+            "photoCount": 6,
+            "root": {
+                "type": "split",
+                "splitId": "c6_23_v0",
+                "axis": "VERTICAL",
+                "defaultRatio": 0.33333334,
+                "first": {
+                    "type": "split",
+                    "splitId": "c6_23_r0_0",
+                    "axis": "HORIZONTAL",
+                    "defaultRatio": 0.5,
+                    "first": {
+                        "type": "leaf",
+                        "slotIndex": 0
+                    },
+                    "second": {
+                        "type": "leaf",
+                        "slotIndex": 1
+                    }
+                },
+                "second": {
+                    "type": "split",
+                    "splitId": "c6_23_v1",
+                    "axis": "VERTICAL",
+                    "defaultRatio": 0.5,
+                    "first": {
+                        "type": "split",
+                        "splitId": "c6_23_r1_0",
+                        "axis": "HORIZONTAL",
+                        "defaultRatio": 0.5,
+                        "first": {
+                            "type": "leaf",
+                            "slotIndex": 2
+                        },
+                        "second": {
+                            "type": "leaf",
+                            "slotIndex": 3
+                        }
+                    },
+                    "second": {
+                        "type": "split",
+                        "splitId": "c6_23_r2_0",
+                        "axis": "HORIZONTAL",
+                        "defaultRatio": 0.5,
+                        "first": {
+                            "type": "leaf",
+                            "slotIndex": 4
+                        },
+                        "second": {
+                            "type": "leaf",
+                            "slotIndex": 5
+                        }
+                    }
+                }
+            },
+            "packId": "core_grids"
+        },
+        {
+            "id": "c6_3x2",
+            "name": "3×2 Grid",
+            "photoCount": 6,
+            "root": {
+                "type": "split",
+                "splitId": "c6_32_v0",
+                "axis": "VERTICAL",
+                "defaultRatio": 0.5,
+                "first": {
+                    "type": "split",
+                    "splitId": "c6_32_r0_0",
+                    "axis": "HORIZONTAL",
+                    "defaultRatio": 0.33333334,
+                    "first": {
+                        "type": "leaf",
+                        "slotIndex": 0
+                    },
+                    "second": {
+                        "type": "split",
+                        "splitId": "c6_32_r0_1",
+                        "axis": "HORIZONTAL",
+                        "defaultRatio": 0.5,
+                        "first": {
+                            "type": "leaf",
+                            "slotIndex": 1
+                        },
+                        "second": {
+                            "type": "leaf",
+                            "slotIndex": 2
+                        }
+                    }
+                },
+                "second": {
+                    "type": "split",
+                    "splitId": "c6_32_r1_0",
+                    "axis": "HORIZONTAL",
+                    "defaultRatio": 0.33333334,
+                    "first": {
+                        "type": "leaf",
+                        "slotIndex": 3
+                    },
+                    "second": {
+                        "type": "split",
+                        "splitId": "c6_32_r1_1",
+                        "axis": "HORIZONTAL",
+                        "defaultRatio": 0.5,
+                        "first": {
+                            "type": "leaf",
+                            "slotIndex": 4
+                        },
+                        "second": {
+                            "type": "leaf",
+                            "slotIndex": 5
+                        }
+                    }
+                }
+            },
+            "packId": "core_grids"
+        },
+        {
+            "id": "c6_hero_tl",
+            "name": "Featured Hero",
+            "photoCount": 6,
+            "root": {
+                "type": "split",
+                "splitId": "s0",
+                "axis": "HORIZONTAL",
+                "defaultRatio": 0.64,
+                "first": {
+                    "type": "split",
+                    "splitId": "l",
+                    "axis": "VERTICAL",
+                    "defaultRatio": 0.65,
+                    "first": {
+                        "type": "leaf",
+                        "slotIndex": 0
+                    },
+                    "second": {
+                        "type": "split",
+                        "splitId": "lb",
+                        "axis": "HORIZONTAL",
+                        "defaultRatio": 0.5,
+                        "first": {
+                            "type": "leaf",
+                            "slotIndex": 1
+                        },
+                        "second": {
+                            "type": "leaf",
+                            "slotIndex": 2
+                        }
+                    }
+                },
+                "second": {
+                    "type": "split",
+                    "splitId": "r3_0",
+                    "axis": "VERTICAL",
+                    "defaultRatio": 0.33333334,
+                    "first": {
+                        "type": "leaf",
+                        "slotIndex": 3
+                    },
+                    "second": {
+                        "type": "split",
+                        "splitId": "r3_1",
+                        "axis": "VERTICAL",
+                        "defaultRatio": 0.5,
+                        "first": {
+                            "type": "leaf",
+                            "slotIndex": 4
+                        },
+                        "second": {
+                            "type": "leaf",
+                            "slotIndex": 5
+                        }
+                    }
+                }
+            },
+            "packId": "core_grids"
+        },
+        {
+            "id": "c6_1_2_3",
+            "name": "1 + 2 + 3",
+            "photoCount": 6,
+            "root": {
+                "type": "split",
+                "splitId": "s0",
+                "axis": "VERTICAL",
+                "defaultRatio": 0.42,
+                "first": {
+                    "type": "leaf",
+                    "slotIndex": 0
+                },
+                "second": {
+                    "type": "split",
+                    "splitId": "s1",
+                    "axis": "VERTICAL",
+                    "defaultRatio": 0.5,
+                    "first": {
+                        "type": "split",
+                        "splitId": "m2",
+                        "axis": "HORIZONTAL",
+                        "defaultRatio": 0.5,
+                        "first": {
+                            "type": "leaf",
+                            "slotIndex": 1
+                        },
+                        "second": {
+                            "type": "leaf",
+                            "slotIndex": 2
+                        }
+                    },
+                    "second": {
+                        "type": "split",
+                        "splitId": "b3_0",
+                        "axis": "HORIZONTAL",
+                        "defaultRatio": 0.33333334,
+                        "first": {
+                            "type": "leaf",
+                            "slotIndex": 3
+                        },
+                        "second": {
+                            "type": "split",
+                            "splitId": "b3_1",
+                            "axis": "HORIZONTAL",
+                            "defaultRatio": 0.5,
+                            "first": {
+                                "type": "leaf",
+                                "slotIndex": 4
+                            },
+                            "second": {
+                                "type": "leaf",
+                                "slotIndex": 5
+                            }
+                        }
+                    }
+                }
+            },
+            "packId": "core_grids"
+        },
+        {
+            "id": "c6_bento",
+            "name": "Magazine Bento",
+            "photoCount": 6,
+            "root": {
+                "type": "split",
+                "splitId": "s0",
+                "axis": "VERTICAL",
+                "defaultRatio": 0.52,
+                "first": {
+                    "type": "split",
+                    "splitId": "t",
+                    "axis": "HORIZONTAL",
+                    "defaultRatio": 0.6,
+                    "first": {
+                        "type": "leaf",
+                        "slotIndex": 0
+                    },
+                    "second": {
+                        "type": "split",
+                        "splitId": "tr",
+                        "axis": "VERTICAL",
+                        "defaultRatio": 0.5,
+                        "first": {
+                            "type": "leaf",
+                            "slotIndex": 1
+                        },
+                        "second": {
+                            "type": "leaf",
+                            "slotIndex": 2
+                        }
+                    }
+                },
+                "second": {
+                    "type": "split",
+                    "splitId": "b",
+                    "axis": "HORIZONTAL",
+                    "defaultRatio": 0.4,
+                    "first": {
+                        "type": "split",
+                        "splitId": "bl",
+                        "axis": "VERTICAL",
+                        "defaultRatio": 0.5,
+                        "first": {
+                            "type": "leaf",
+                            "slotIndex": 3
+                        },
+                        "second": {
+                            "type": "leaf",
+                            "slotIndex": 4
+                        }
+                    },
+                    "second": {
+                        "type": "leaf",
+                        "slotIndex": 5
+                    }
+                }
+            },
+            "packId": "core_grids"
+        },
+        {
+            "id": "p6_shapes",
+            "name": "Google Mix 6",
+            "photoCount": 6,
+            "isPro": true,
+            "customCells": [
+                {
+                    "slotIndex": 0,
+                    "leftFrac": 0.02,
+                    "topFrac": 0.02,
+                    "rightFrac": 0.49,
+                    "bottomFrac": 0.34,
+                    "shape": "ARCH_TOP"
+                },
+                {
+                    "slotIndex": 1,
+                    "leftFrac": 0.51,
+                    "topFrac": 0.02,
+                    "rightFrac": 0.98,
+                    "bottomFrac": 0.34,
+                    "shape": "CIRCLE"
+                },
+                {
+                    "slotIndex": 2,
+                    "leftFrac": 0.02,
+                    "topFrac": 0.36,
+                    "rightFrac": 0.49,
+                    "bottomFrac": 0.66,
+                    "shape": "CLOVER"
+                },
+                {
+                    "slotIndex": 3,
+                    "leftFrac": 0.51,
+                    "topFrac": 0.36,
+                    "rightFrac": 0.98,
+                    "bottomFrac": 0.66,
+                    "shape": "SCALLOP"
+                },
+                {
+                    "slotIndex": 4,
+                    "leftFrac": 0.02,
+                    "topFrac": 0.68,
+                    "rightFrac": 0.49,
+                    "bottomFrac": 0.98,
+                    "shape": "LEAF"
+                },
+                {
+                    "slotIndex": 5,
+                    "leftFrac": 0.51,
+                    "topFrac": 0.68,
+                    "rightFrac": 0.98,
+                    "bottomFrac": 0.98,
+                    "shape": "HEART"
+                }
+            ],
+            "packId": "custom_shapes"
+        },
+        {
+            "id": "p6_scrapbook",
+            "name": "Scrapbook 6",
+            "photoCount": 6,
+            "isPro": true,
+            "customCells": [
+                {
+                    "slotIndex": 0,
+                    "leftFrac": 0.03,
+                    "topFrac": 0.03,
+                    "rightFrac": 0.48,
+                    "bottomFrac": 0.42,
+                    "rotationDeg": -5.0
+                },
+                {
+                    "slotIndex": 1,
+                    "leftFrac": 0.44,
+                    "topFrac": 0.02,
+                    "rightFrac": 0.97,
+                    "bottomFrac": 0.4,
+                    "rotationDeg": 4.0
+                },
+                {
+                    "slotIndex": 2,
+                    "leftFrac": 0.02,
+                    "topFrac": 0.34,
+                    "rightFrac": 0.52,
+                    "bottomFrac": 0.68,
+                    "rotationDeg": 3.5
+                },
+                {
+                    "slotIndex": 3,
+                    "leftFrac": 0.46,
+                    "topFrac": 0.33,
+                    "rightFrac": 0.98,
+                    "bottomFrac": 0.67,
+                    "rotationDeg": -4.0
+                },
+                {
+                    "slotIndex": 4,
+                    "leftFrac": 0.04,
+                    "topFrac": 0.6,
+                    "rightFrac": 0.54,
+                    "bottomFrac": 0.97,
+                    "rotationDeg": -3.0
+                },
+                {
+                    "slotIndex": 5,
+                    "leftFrac": 0.47,
+                    "topFrac": 0.61,
+                    "rightFrac": 0.97,
+                    "bottomFrac": 0.97,
+                    "rotationDeg": 4.5
+                }
+            ],
+            "packId": "custom_shapes"
+        },
+        {
+            "id": "p6_hex",
+            "name": "Hex Hive 6",
+            "photoCount": 6,
+            "isPro": true,
+            "customCells": [
+                {
+                    "slotIndex": 0,
+                    "leftFrac": 0.03,
+                    "topFrac": 0.04,
+                    "rightFrac": 0.35,
+                    "bottomFrac": 0.44,
+                    "shape": "HEXAGON"
+                },
+                {
+                    "slotIndex": 1,
+                    "leftFrac": 0.34,
+                    "topFrac": 0.04,
+                    "rightFrac": 0.66,
+                    "bottomFrac": 0.44,
+                    "shape": "HEXAGON"
+                },
+                {
+                    "slotIndex": 2,
+                    "leftFrac": 0.65,
+                    "topFrac": 0.04,
+                    "rightFrac": 0.97,
+                    "bottomFrac": 0.44,
+                    "shape": "HEXAGON"
+                },
+                {
+                    "slotIndex": 3,
+                    "leftFrac": 0.18,
+                    "topFrac": 0.36,
+                    "rightFrac": 0.5,
+                    "bottomFrac": 0.76,
+                    "shape": "HEXAGON",
+                    "zOrder": 1
+                },
+                {
+                    "slotIndex": 4,
+                    "leftFrac": 0.5,
+                    "topFrac": 0.36,
+                    "rightFrac": 0.82,
+                    "bottomFrac": 0.76,
+                    "shape": "HEXAGON",
+                    "zOrder": 1
+                },
+                {
+                    "slotIndex": 5,
+                    "leftFrac": 0.34,
+                    "topFrac": 0.59,
+                    "rightFrac": 0.66,
+                    "bottomFrac": 0.98,
+                    "shape": "HEXAGON",
+                    "zOrder": 2
+                }
+            ],
+            "packId": "custom_shapes"
+        },
+        {
+            "id": "c7_3_4",
+            "name": "3 Top + 4",
+            "photoCount": 7,
+            "root": {
+                "type": "split",
+                "splitId": "s0",
+                "axis": "VERTICAL",
+                "defaultRatio": 0.48,
+                "first": {
+                    "type": "split",
+                    "splitId": "t3_0",
+                    "axis": "HORIZONTAL",
+                    "defaultRatio": 0.33333334,
+                    "first": {
+                        "type": "leaf",
+                        "slotIndex": 0
+                    },
+                    "second": {
+                        "type": "split",
+                        "splitId": "t3_1",
+                        "axis": "HORIZONTAL",
+                        "defaultRatio": 0.5,
+                        "first": {
+                            "type": "leaf",
+                            "slotIndex": 1
+                        },
+                        "second": {
+                            "type": "leaf",
+                            "slotIndex": 2
+                        }
+                    }
+                },
+                "second": {
+                    "type": "split",
+                    "splitId": "b4_v0",
+                    "axis": "VERTICAL",
+                    "defaultRatio": 0.5,
+                    "first": {
+                        "type": "split",
+                        "splitId": "b4_r0_0",
+                        "axis": "HORIZONTAL",
+                        "defaultRatio": 0.5,
+                        "first": {
+                            "type": "leaf",
+                            "slotIndex": 3
+                        },
+                        "second": {
+                            "type": "leaf",
+                            "slotIndex": 4
+                        }
+                    },
+                    "second": {
+                        "type": "split",
+                        "splitId": "b4_r1_0",
+                        "axis": "HORIZONTAL",
+                        "defaultRatio": 0.5,
+                        "first": {
+                            "type": "leaf",
+                            "slotIndex": 5
+                        },
+                        "second": {
+                            "type": "leaf",
+                            "slotIndex": 6
+                        }
+                    }
+                }
+            },
+            "packId": "core_grids"
+        },
+        {
+            "id": "c7_hero_t",
+            "name": "Hero Top + 6",
+            "photoCount": 7,
+            "root": {
+                "type": "split",
+                "splitId": "s0",
+                "axis": "VERTICAL",
+                "defaultRatio": 0.46,
+                "first": {
+                    "type": "leaf",
+                    "slotIndex": 0
+                },
+                "second": {
+                    "type": "split",
+                    "splitId": "g6_v0",
+                    "axis": "VERTICAL",
+                    "defaultRatio": 0.5,
+                    "first": {
+                        "type": "split",
+                        "splitId": "g6_r0_0",
+                        "axis": "HORIZONTAL",
+                        "defaultRatio": 0.33333334,
+                        "first": {
+                            "type": "leaf",
+                            "slotIndex": 1
+                        },
+                        "second": {
+                            "type": "split",
+                            "splitId": "g6_r0_1",
+                            "axis": "HORIZONTAL",
+                            "defaultRatio": 0.5,
+                            "first": {
+                                "type": "leaf",
+                                "slotIndex": 2
+                            },
+                            "second": {
+                                "type": "leaf",
+                                "slotIndex": 3
+                            }
+                        }
+                    },
+                    "second": {
+                        "type": "split",
+                        "splitId": "g6_r1_0",
+                        "axis": "HORIZONTAL",
+                        "defaultRatio": 0.33333334,
+                        "first": {
+                            "type": "leaf",
+                            "slotIndex": 4
+                        },
+                        "second": {
+                            "type": "split",
+                            "splitId": "g6_r1_1",
+                            "axis": "HORIZONTAL",
+                            "defaultRatio": 0.5,
+                            "first": {
+                                "type": "leaf",
+                                "slotIndex": 5
+                            },
+                            "second": {
+                                "type": "leaf",
+                                "slotIndex": 6
+                            }
+                        }
+                    }
+                }
+            },
+            "packId": "core_grids"
+        },
+        {
+            "id": "c7_2_3_2",
+            "name": "2 + 3 + 2",
+            "photoCount": 7,
+            "root": {
+                "type": "split",
+                "splitId": "s0",
+                "axis": "VERTICAL",
+                "defaultRatio": 0.33,
+                "first": {
+                    "type": "split",
+                    "splitId": "r0",
+                    "axis": "HORIZONTAL",
+                    "defaultRatio": 0.5,
+                    "first": {
+                        "type": "leaf",
+                        "slotIndex": 0
+                    },
+                    "second": {
+                        "type": "leaf",
+                        "slotIndex": 1
+                    }
+                },
+                "second": {
+                    "type": "split",
+                    "splitId": "s1",
+                    "axis": "VERTICAL",
+                    "defaultRatio": 0.5,
+                    "first": {
+                        "type": "split",
+                        "splitId": "r1_0",
+                        "axis": "HORIZONTAL",
+                        "defaultRatio": 0.33333334,
+                        "first": {
+                            "type": "leaf",
+                            "slotIndex": 2
+                        },
+                        "second": {
+                            "type": "split",
+                            "splitId": "r1_1",
+                            "axis": "HORIZONTAL",
+                            "defaultRatio": 0.5,
+                            "first": {
+                                "type": "leaf",
+                                "slotIndex": 3
+                            },
+                            "second": {
+                                "type": "leaf",
+                                "slotIndex": 4
+                            }
+                        }
+                    },
+                    "second": {
+                        "type": "split",
+                        "splitId": "r2",
+                        "axis": "HORIZONTAL",
+                        "defaultRatio": 0.5,
+                        "first": {
+                            "type": "leaf",
+                            "slotIndex": 5
+                        },
+                        "second": {
+                            "type": "leaf",
+                            "slotIndex": 6
+                        }
+                    }
+                }
+            },
+            "packId": "core_grids"
+        },
+        {
+            "id": "c7_hero_l",
+            "name": "Hero Left + 6",
+            "photoCount": 7,
+            "root": {
+                "type": "split",
+                "splitId": "s0",
+                "axis": "HORIZONTAL",
+                "defaultRatio": 0.46,
+                "first": {
+                    "type": "leaf",
+                    "slotIndex": 0
+                },
+                "second": {
+                    "type": "split",
+                    "splitId": "r6_v0",
+                    "axis": "VERTICAL",
+                    "defaultRatio": 0.33333334,
+                    "first": {
+                        "type": "split",
+                        "splitId": "r6_r0_0",
+                        "axis": "HORIZONTAL",
+                        "defaultRatio": 0.5,
+                        "first": {
+                            "type": "leaf",
+                            "slotIndex": 1
+                        },
+                        "second": {
+                            "type": "leaf",
+                            "slotIndex": 2
+                        }
+                    },
+                    "second": {
+                        "type": "split",
+                        "splitId": "r6_v1",
+                        "axis": "VERTICAL",
+                        "defaultRatio": 0.5,
+                        "first": {
+                            "type": "split",
+                            "splitId": "r6_r1_0",
+                            "axis": "HORIZONTAL",
+                            "defaultRatio": 0.5,
+                            "first": {
+                                "type": "leaf",
+                                "slotIndex": 3
+                            },
+                            "second": {
+                                "type": "leaf",
+                                "slotIndex": 4
+                            }
+                        },
+                        "second": {
+                            "type": "split",
+                            "splitId": "r6_r2_0",
+                            "axis": "HORIZONTAL",
+                            "defaultRatio": 0.5,
+                            "first": {
+                                "type": "leaf",
+                                "slotIndex": 5
+                            },
+                            "second": {
+                                "type": "leaf",
+                                "slotIndex": 6
+                            }
+                        }
+                    }
+                }
+            },
+            "packId": "core_grids"
+        },
+        {
+            "id": "p7_center_bloom",
+            "name": "Center Bloom 7",
+            "photoCount": 7,
+            "isPro": true,
+            "customCells": [
+                {
+                    "slotIndex": 0,
+                    "leftFrac": 0.02,
+                    "topFrac": 0.02,
+                    "rightFrac": 0.49,
+                    "bottomFrac": 0.33
+                },
+                {
+                    "slotIndex": 1,
+                    "leftFrac": 0.51,
+                    "topFrac": 0.02,
+                    "rightFrac": 0.98,
+                    "bottomFrac": 0.33
+                },
+                {
+                    "slotIndex": 2,
+                    "leftFrac": 0.02,
+                    "topFrac": 0.35,
+                    "rightFrac": 0.49,
+                    "bottomFrac": 0.65
+                },
+                {
+                    "slotIndex": 3,
+                    "leftFrac": 0.51,
+                    "topFrac": 0.35,
+                    "rightFrac": 0.98,
+                    "bottomFrac": 0.65
+                },
+                {
+                    "slotIndex": 4,
+                    "leftFrac": 0.02,
+                    "topFrac": 0.67,
+                    "rightFrac": 0.49,
+                    "bottomFrac": 0.98
+                },
+                {
+                    "slotIndex": 5,
+                    "leftFrac": 0.51,
+                    "topFrac": 0.67,
+                    "rightFrac": 0.98,
+                    "bottomFrac": 0.98
+                },
+                {
+                    "slotIndex": 6,
+                    "leftFrac": 0.28,
+                    "topFrac": 0.28,
+                    "rightFrac": 0.72,
+                    "bottomFrac": 0.72,
+                    "shape": "SCALLOP",
+                    "zOrder": 3
+                }
+            ],
+            "packId": "custom_shapes"
+        },
+        {
+            "id": "p7_hex_flower",
+            "name": "Hex Flower 7",
+            "photoCount": 7,
+            "isPro": true,
+            "customCells": [
+                {
+                    "slotIndex": 0,
+                    "leftFrac": 0.19,
+                    "topFrac": 0.04,
+                    "rightFrac": 0.49,
+                    "bottomFrac": 0.36,
+                    "shape": "HEXAGON"
+                },
+                {
+                    "slotIndex": 1,
+                    "leftFrac": 0.51,
+                    "topFrac": 0.04,
+                    "rightFrac": 0.81,
+                    "bottomFrac": 0.36,
+                    "shape": "HEXAGON"
+                },
+                {
+                    "slotIndex": 2,
+                    "leftFrac": 0.03,
+                    "topFrac": 0.34,
+                    "rightFrac": 0.33,
+                    "bottomFrac": 0.66,
+                    "shape": "HEXAGON"
+                },
+                {
+                    "slotIndex": 3,
+                    "leftFrac": 0.35,
+                    "topFrac": 0.34,
+                    "rightFrac": 0.65,
+                    "bottomFrac": 0.66,
+                    "shape": "HEXAGON",
+                    "zOrder": 2
+                },
+                {
+                    "slotIndex": 4,
+                    "leftFrac": 0.67,
+                    "topFrac": 0.34,
+                    "rightFrac": 0.97,
+                    "bottomFrac": 0.66,
+                    "shape": "HEXAGON"
+                },
+                {
+                    "slotIndex": 5,
+                    "leftFrac": 0.19,
+                    "topFrac": 0.64,
+                    "rightFrac": 0.49,
+                    "bottomFrac": 0.96,
+                    "shape": "HEXAGON"
+                },
+                {
+                    "slotIndex": 6,
+                    "leftFrac": 0.51,
+                    "topFrac": 0.64,
+                    "rightFrac": 0.81,
+                    "bottomFrac": 0.96,
+                    "shape": "HEXAGON"
+                }
+            ],
+            "packId": "custom_shapes"
+        },
+        {
+            "id": "c8_2x4",
+            "name": "2×4 Grid",
+            "photoCount": 8,
+            "root": {
+                "type": "split",
+                "splitId": "c8_24_v0",
+                "axis": "VERTICAL",
+                "defaultRatio": 0.25,
+                "first": {
+                    "type": "split",
+                    "splitId": "c8_24_r0_0",
+                    "axis": "HORIZONTAL",
+                    "defaultRatio": 0.5,
+                    "first": {
+                        "type": "leaf",
+                        "slotIndex": 0
+                    },
+                    "second": {
+                        "type": "leaf",
+                        "slotIndex": 1
+                    }
+                },
+                "second": {
+                    "type": "split",
+                    "splitId": "c8_24_v1",
+                    "axis": "VERTICAL",
+                    "defaultRatio": 0.33333334,
+                    "first": {
+                        "type": "split",
+                        "splitId": "c8_24_r1_0",
+                        "axis": "HORIZONTAL",
+                        "defaultRatio": 0.5,
+                        "first": {
+                            "type": "leaf",
+                            "slotIndex": 2
+                        },
+                        "second": {
+                            "type": "leaf",
+                            "slotIndex": 3
+                        }
+                    },
+                    "second": {
+                        "type": "split",
+                        "splitId": "c8_24_v2",
+                        "axis": "VERTICAL",
+                        "defaultRatio": 0.5,
+                        "first": {
+                            "type": "split",
+                            "splitId": "c8_24_r2_0",
+                            "axis": "HORIZONTAL",
+                            "defaultRatio": 0.5,
+                            "first": {
+                                "type": "leaf",
+                                "slotIndex": 4
+                            },
+                            "second": {
+                                "type": "leaf",
+                                "slotIndex": 5
+                            }
+                        },
+                        "second": {
+                            "type": "split",
+                            "splitId": "c8_24_r3_0",
+                            "axis": "HORIZONTAL",
+                            "defaultRatio": 0.5,
+                            "first": {
+                                "type": "leaf",
+                                "slotIndex": 6
+                            },
+                            "second": {
+                                "type": "leaf",
+                                "slotIndex": 7
+                            }
+                        }
+                    }
+                }
+            },
+            "packId": "core_grids"
+        },
+        {
+            "id": "c8_4x2",
+            "name": "4×2 Grid",
+            "photoCount": 8,
+            "root": {
+                "type": "split",
+                "splitId": "c8_42_v0",
+                "axis": "VERTICAL",
+                "defaultRatio": 0.5,
+                "first": {
+                    "type": "split",
+                    "splitId": "c8_42_r0_0",
+                    "axis": "HORIZONTAL",
+                    "defaultRatio": 0.25,
+                    "first": {
+                        "type": "leaf",
+                        "slotIndex": 0
+                    },
+                    "second": {
+                        "type": "split",
+                        "splitId": "c8_42_r0_1",
+                        "axis": "HORIZONTAL",
+                        "defaultRatio": 0.33333334,
+                        "first": {
+                            "type": "leaf",
+                            "slotIndex": 1
+                        },
+                        "second": {
+                            "type": "split",
+                            "splitId": "c8_42_r0_2",
+                            "axis": "HORIZONTAL",
+                            "defaultRatio": 0.5,
+                            "first": {
+                                "type": "leaf",
+                                "slotIndex": 2
+                            },
+                            "second": {
+                                "type": "leaf",
+                                "slotIndex": 3
+                            }
+                        }
+                    }
+                },
+                "second": {
+                    "type": "split",
+                    "splitId": "c8_42_r1_0",
+                    "axis": "HORIZONTAL",
+                    "defaultRatio": 0.25,
+                    "first": {
+                        "type": "leaf",
+                        "slotIndex": 4
+                    },
+                    "second": {
+                        "type": "split",
+                        "splitId": "c8_42_r1_1",
+                        "axis": "HORIZONTAL",
+                        "defaultRatio": 0.33333334,
+                        "first": {
+                            "type": "leaf",
+                            "slotIndex": 5
+                        },
+                        "second": {
+                            "type": "split",
+                            "splitId": "c8_42_r1_2",
+                            "axis": "HORIZONTAL",
+                            "defaultRatio": 0.5,
+                            "first": {
+                                "type": "leaf",
+                                "slotIndex": 6
+                            },
+                            "second": {
+                                "type": "leaf",
+                                "slotIndex": 7
+                            }
+                        }
+                    }
+                }
+            },
+            "packId": "core_grids"
+        },
+        {
+            "id": "c8_3_2_3",
+            "name": "3 + 2 + 3",
+            "photoCount": 8,
+            "root": {
+                "type": "split",
+                "splitId": "s0",
+                "axis": "VERTICAL",
+                "defaultRatio": 0.33,
+                "first": {
+                    "type": "split",
+                    "splitId": "r0_0",
+                    "axis": "HORIZONTAL",
+                    "defaultRatio": 0.33333334,
+                    "first": {
+                        "type": "leaf",
+                        "slotIndex": 0
+                    },
+                    "second": {
+                        "type": "split",
+                        "splitId": "r0_1",
+                        "axis": "HORIZONTAL",
+                        "defaultRatio": 0.5,
+                        "first": {
+                            "type": "leaf",
+                            "slotIndex": 1
+                        },
+                        "second": {
+                            "type": "leaf",
+                            "slotIndex": 2
+                        }
+                    }
+                },
+                "second": {
+                    "type": "split",
+                    "splitId": "s1",
+                    "axis": "VERTICAL",
+                    "defaultRatio": 0.5,
+                    "first": {
+                        "type": "split",
+                        "splitId": "r1",
+                        "axis": "HORIZONTAL",
+                        "defaultRatio": 0.5,
+                        "first": {
+                            "type": "leaf",
+                            "slotIndex": 3
+                        },
+                        "second": {
+                            "type": "leaf",
+                            "slotIndex": 4
+                        }
+                    },
+                    "second": {
+                        "type": "split",
+                        "splitId": "r2_0",
+                        "axis": "HORIZONTAL",
+                        "defaultRatio": 0.33333334,
+                        "first": {
+                            "type": "leaf",
+                            "slotIndex": 5
+                        },
+                        "second": {
+                            "type": "split",
+                            "splitId": "r2_1",
+                            "axis": "HORIZONTAL",
+                            "defaultRatio": 0.5,
+                            "first": {
+                                "type": "leaf",
+                                "slotIndex": 6
+                            },
+                            "second": {
+                                "type": "leaf",
+                                "slotIndex": 7
+                            }
+                        }
+                    }
+                }
+            },
+            "packId": "core_grids"
+        },
+        {
+            "id": "c8_hero_t",
+            "name": "Hero + 4 + 3",
+            "photoCount": 8,
+            "root": {
+                "type": "split",
+                "splitId": "s0",
+                "axis": "VERTICAL",
+                "defaultRatio": 0.38,
+                "first": {
+                    "type": "leaf",
+                    "slotIndex": 0
+                },
+                "second": {
+                    "type": "split",
+                    "splitId": "s1",
+                    "axis": "VERTICAL",
+                    "defaultRatio": 0.5,
+                    "first": {
+                        "type": "split",
+                        "splitId": "m4_0",
+                        "axis": "HORIZONTAL",
+                        "defaultRatio": 0.25,
+                        "first": {
+                            "type": "leaf",
+                            "slotIndex": 1
+                        },
+                        "second": {
+                            "type": "split",
+                            "splitId": "m4_1",
+                            "axis": "HORIZONTAL",
+                            "defaultRatio": 0.33333334,
+                            "first": {
+                                "type": "leaf",
+                                "slotIndex": 2
+                            },
+                            "second": {
+                                "type": "split",
+                                "splitId": "m4_2",
+                                "axis": "HORIZONTAL",
+                                "defaultRatio": 0.5,
+                                "first": {
+                                    "type": "leaf",
+                                    "slotIndex": 3
+                                },
+                                "second": {
+                                    "type": "leaf",
+                                    "slotIndex": 4
+                                }
+                            }
+                        }
+                    },
+                    "second": {
+                        "type": "split",
+                        "splitId": "b3_0",
+                        "axis": "HORIZONTAL",
+                        "defaultRatio": 0.33333334,
+                        "first": {
+                            "type": "leaf",
+                            "slotIndex": 5
+                        },
+                        "second": {
+                            "type": "split",
+                            "splitId": "b3_1",
+                            "axis": "HORIZONTAL",
+                            "defaultRatio": 0.5,
+                            "first": {
+                                "type": "leaf",
+                                "slotIndex": 6
+                            },
+                            "second": {
+                                "type": "leaf",
+                                "slotIndex": 7
+                            }
+                        }
+                    }
+                }
+            },
+            "packId": "core_grids"
+        },
+        {
+            "id": "p8_moodboard",
+            "name": "Shapes Mosaic 8",
+            "photoCount": 8,
+            "isPro": true,
+            "customCells": [
+                {
+                    "slotIndex": 0,
+                    "leftFrac": 0.02,
+                    "topFrac": 0.02,
+                    "rightFrac": 0.49,
+                    "bottomFrac": 0.25,
+                    "shape": "CAPSULE"
+                },
+                {
+                    "slotIndex": 1,
+                    "leftFrac": 0.51,
+                    "topFrac": 0.02,
+                    "rightFrac": 0.98,
+                    "bottomFrac": 0.25,
+                    "shape": "ARCH_TOP"
+                },
+                {
+                    "slotIndex": 2,
+                    "leftFrac": 0.02,
+                    "topFrac": 0.27,
+                    "rightFrac": 0.49,
+                    "bottomFrac": 0.5,
+                    "shape": "CIRCLE"
+                },
+                {
+                    "slotIndex": 3,
+                    "leftFrac": 0.51,
+                    "topFrac": 0.27,
+                    "rightFrac": 0.98,
+                    "bottomFrac": 0.5,
+                    "shape": "CLOVER"
+                },
+                {
+                    "slotIndex": 4,
+                    "leftFrac": 0.02,
+                    "topFrac": 0.52,
+                    "rightFrac": 0.49,
+                    "bottomFrac": 0.75,
+                    "shape": "SCALLOP"
+                },
+                {
+                    "slotIndex": 5,
+                    "leftFrac": 0.51,
+                    "topFrac": 0.52,
+                    "rightFrac": 0.98,
+                    "bottomFrac": 0.75,
+                    "shape": "DIAMOND"
+                },
+                {
+                    "slotIndex": 6,
+                    "leftFrac": 0.02,
+                    "topFrac": 0.77,
+                    "rightFrac": 0.49,
+                    "bottomFrac": 0.98,
+                    "shape": "LEAF"
+                },
+                {
+                    "slotIndex": 7,
+                    "leftFrac": 0.51,
+                    "topFrac": 0.77,
+                    "rightFrac": 0.98,
+                    "bottomFrac": 0.98,
+                    "shape": "HEART"
+                }
+            ],
+            "packId": "custom_shapes"
+        },
+        {
+            "id": "p8_hex",
+            "name": "Hex Hive 8",
+            "photoCount": 8,
+            "isPro": true,
+            "customCells": [
+                {
+                    "slotIndex": 0,
+                    "leftFrac": 0.03,
+                    "topFrac": 0.03,
+                    "rightFrac": 0.34,
+                    "bottomFrac": 0.36,
+                    "shape": "HEXAGON"
+                },
+                {
+                    "slotIndex": 1,
+                    "leftFrac": 0.35,
+                    "topFrac": 0.03,
+                    "rightFrac": 0.65,
+                    "bottomFrac": 0.36,
+                    "shape": "HEXAGON"
+                },
+                {
+                    "slotIndex": 2,
+                    "leftFrac": 0.66,
+                    "topFrac": 0.03,
+                    "rightFrac": 0.97,
+                    "bottomFrac": 0.36,
+                    "shape": "HEXAGON"
+                },
+                {
+                    "slotIndex": 3,
+                    "leftFrac": 0.18,
+                    "topFrac": 0.33,
+                    "rightFrac": 0.49,
+                    "bottomFrac": 0.66,
+                    "shape": "HEXAGON",
+                    "zOrder": 1
+                },
+                {
+                    "slotIndex": 4,
+                    "leftFrac": 0.51,
+                    "topFrac": 0.33,
+                    "rightFrac": 0.82,
+                    "bottomFrac": 0.66,
+                    "shape": "HEXAGON",
+                    "zOrder": 1
+                },
+                {
+                    "slotIndex": 5,
+                    "leftFrac": 0.03,
+                    "topFrac": 0.64,
+                    "rightFrac": 0.34,
+                    "bottomFrac": 0.97,
+                    "shape": "HEXAGON",
+                    "zOrder": 2
+                },
+                {
+                    "slotIndex": 6,
+                    "leftFrac": 0.35,
+                    "topFrac": 0.64,
+                    "rightFrac": 0.65,
+                    "bottomFrac": 0.97,
+                    "shape": "HEXAGON",
+                    "zOrder": 2
+                },
+                {
+                    "slotIndex": 7,
+                    "leftFrac": 0.66,
+                    "topFrac": 0.64,
+                    "rightFrac": 0.97,
+                    "bottomFrac": 0.97,
+                    "shape": "HEXAGON",
+                    "zOrder": 2
+                }
+            ],
+            "packId": "custom_shapes"
+        },
+        {
+            "id": "c9_3x3",
+            "name": "3×3 Classic",
+            "photoCount": 9,
+            "root": {
+                "type": "split",
+                "splitId": "c9_33_v0",
+                "axis": "VERTICAL",
+                "defaultRatio": 0.33333334,
+                "first": {
+                    "type": "split",
+                    "splitId": "c9_33_r0_0",
+                    "axis": "HORIZONTAL",
+                    "defaultRatio": 0.33333334,
+                    "first": {
+                        "type": "leaf",
+                        "slotIndex": 0
+                    },
+                    "second": {
+                        "type": "split",
+                        "splitId": "c9_33_r0_1",
+                        "axis": "HORIZONTAL",
+                        "defaultRatio": 0.5,
+                        "first": {
+                            "type": "leaf",
+                            "slotIndex": 1
+                        },
+                        "second": {
+                            "type": "leaf",
+                            "slotIndex": 2
+                        }
+                    }
+                },
+                "second": {
+                    "type": "split",
+                    "splitId": "c9_33_v1",
+                    "axis": "VERTICAL",
+                    "defaultRatio": 0.5,
+                    "first": {
+                        "type": "split",
+                        "splitId": "c9_33_r1_0",
+                        "axis": "HORIZONTAL",
+                        "defaultRatio": 0.33333334,
+                        "first": {
+                            "type": "leaf",
+                            "slotIndex": 3
+                        },
+                        "second": {
+                            "type": "split",
+                            "splitId": "c9_33_r1_1",
+                            "axis": "HORIZONTAL",
+                            "defaultRatio": 0.5,
+                            "first": {
+                                "type": "leaf",
+                                "slotIndex": 4
+                            },
+                            "second": {
+                                "type": "leaf",
+                                "slotIndex": 5
+                            }
+                        }
+                    },
+                    "second": {
+                        "type": "split",
+                        "splitId": "c9_33_r2_0",
+                        "axis": "HORIZONTAL",
+                        "defaultRatio": 0.33333334,
+                        "first": {
+                            "type": "leaf",
+                            "slotIndex": 6
+                        },
+                        "second": {
+                            "type": "split",
+                            "splitId": "c9_33_r2_1",
+                            "axis": "HORIZONTAL",
+                            "defaultRatio": 0.5,
+                            "first": {
+                                "type": "leaf",
+                                "slotIndex": 7
+                            },
+                            "second": {
+                                "type": "leaf",
+                                "slotIndex": 8
+                            }
+                        }
+                    }
+                }
+            },
+            "packId": "core_grids"
+        },
+        {
+            "id": "c9_center",
+            "name": "Center Focus",
+            "photoCount": 9,
+            "root": {
+                "type": "split",
+                "splitId": "s0",
+                "axis": "VERTICAL",
+                "defaultRatio": 0.28,
+                "first": {
+                    "type": "split",
+                    "splitId": "r0_0",
+                    "axis": "HORIZONTAL",
+                    "defaultRatio": 0.33333334,
+                    "first": {
+                        "type": "leaf",
+                        "slotIndex": 0
+                    },
+                    "second": {
+                        "type": "split",
+                        "splitId": "r0_1",
+                        "axis": "HORIZONTAL",
+                        "defaultRatio": 0.5,
+                        "first": {
+                            "type": "leaf",
+                            "slotIndex": 1
+                        },
+                        "second": {
+                            "type": "leaf",
+                            "slotIndex": 2
+                        }
+                    }
+                },
+                "second": {
+                    "type": "split",
+                    "splitId": "s1",
+                    "axis": "VERTICAL",
+                    "defaultRatio": 0.61,
+                    "first": {
+                        "type": "split",
+                        "splitId": "ml",
+                        "axis": "HORIZONTAL",
+                        "defaultRatio": 0.25,
+                        "first": {
+                            "type": "leaf",
+                            "slotIndex": 3
+                        },
+                        "second": {
+                            "type": "split",
+                            "splitId": "mr",
+                            "axis": "HORIZONTAL",
+                            "defaultRatio": 0.67,
+                            "first": {
+                                "type": "leaf",
+                                "slotIndex": 4
+                            },
+                            "second": {
+                                "type": "leaf",
+                                "slotIndex": 5
+                            }
+                        }
+                    },
+                    "second": {
+                        "type": "split",
+                        "splitId": "r2_0",
+                        "axis": "HORIZONTAL",
+                        "defaultRatio": 0.33333334,
+                        "first": {
+                            "type": "leaf",
+                            "slotIndex": 6
+                        },
+                        "second": {
+                            "type": "split",
+                            "splitId": "r2_1",
+                            "axis": "HORIZONTAL",
+                            "defaultRatio": 0.5,
+                            "first": {
+                                "type": "leaf",
+                                "slotIndex": 7
+                            },
+                            "second": {
+                                "type": "leaf",
+                                "slotIndex": 8
+                            }
+                        }
+                    }
+                }
+            },
+            "packId": "core_grids"
+        },
+        {
+            "id": "c9_hero_t",
+            "name": "Hero + 4×2",
+            "photoCount": 9,
+            "root": {
+                "type": "split",
+                "splitId": "s0",
+                "axis": "VERTICAL",
+                "defaultRatio": 0.4,
+                "first": {
+                    "type": "leaf",
+                    "slotIndex": 0
+                },
+                "second": {
+                    "type": "split",
+                    "splitId": "b8_v0",
+                    "axis": "VERTICAL",
+                    "defaultRatio": 0.5,
+                    "first": {
+                        "type": "split",
+                        "splitId": "b8_r0_0",
+                        "axis": "HORIZONTAL",
+                        "defaultRatio": 0.25,
+                        "first": {
+                            "type": "leaf",
+                            "slotIndex": 1
+                        },
+                        "second": {
+                            "type": "split",
+                            "splitId": "b8_r0_1",
+                            "axis": "HORIZONTAL",
+                            "defaultRatio": 0.33333334,
+                            "first": {
+                                "type": "leaf",
+                                "slotIndex": 2
+                            },
+                            "second": {
+                                "type": "split",
+                                "splitId": "b8_r0_2",
+                                "axis": "HORIZONTAL",
+                                "defaultRatio": 0.5,
+                                "first": {
+                                    "type": "leaf",
+                                    "slotIndex": 3
+                                },
+                                "second": {
+                                    "type": "leaf",
+                                    "slotIndex": 4
+                                }
+                            }
+                        }
+                    },
+                    "second": {
+                        "type": "split",
+                        "splitId": "b8_r1_0",
+                        "axis": "HORIZONTAL",
+                        "defaultRatio": 0.25,
+                        "first": {
+                            "type": "leaf",
+                            "slotIndex": 5
+                        },
+                        "second": {
+                            "type": "split",
+                            "splitId": "b8_r1_1",
+                            "axis": "HORIZONTAL",
+                            "defaultRatio": 0.33333334,
+                            "first": {
+                                "type": "leaf",
+                                "slotIndex": 6
+                            },
+                            "second": {
+                                "type": "split",
+                                "splitId": "b8_r1_2",
+                                "axis": "HORIZONTAL",
+                                "defaultRatio": 0.5,
+                                "first": {
+                                    "type": "leaf",
+                                    "slotIndex": 7
+                                },
+                                "second": {
+                                    "type": "leaf",
+                                    "slotIndex": 8
+                                }
+                            }
+                        }
+                    }
+                }
+            },
+            "packId": "core_grids"
+        },
+        {
+            "id": "c9_2_3_4",
+            "name": "2 + 3 + 4",
+            "photoCount": 9,
+            "root": {
+                "type": "split",
+                "splitId": "s0",
+                "axis": "VERTICAL",
+                "defaultRatio": 0.34,
+                "first": {
+                    "type": "split",
+                    "splitId": "r0",
+                    "axis": "HORIZONTAL",
+                    "defaultRatio": 0.5,
+                    "first": {
+                        "type": "leaf",
+                        "slotIndex": 0
+                    },
+                    "second": {
+                        "type": "leaf",
+                        "slotIndex": 1
+                    }
+                },
+                "second": {
+                    "type": "split",
+                    "splitId": "s1",
+                    "axis": "VERTICAL",
+                    "defaultRatio": 0.5,
+                    "first": {
+                        "type": "split",
+                        "splitId": "r1_0",
+                        "axis": "HORIZONTAL",
+                        "defaultRatio": 0.33333334,
+                        "first": {
+                            "type": "leaf",
+                            "slotIndex": 2
+                        },
+                        "second": {
+                            "type": "split",
+                            "splitId": "r1_1",
+                            "axis": "HORIZONTAL",
+                            "defaultRatio": 0.5,
+                            "first": {
+                                "type": "leaf",
+                                "slotIndex": 3
+                            },
+                            "second": {
+                                "type": "leaf",
+                                "slotIndex": 4
+                            }
+                        }
+                    },
+                    "second": {
+                        "type": "split",
+                        "splitId": "r2_0",
+                        "axis": "HORIZONTAL",
+                        "defaultRatio": 0.25,
+                        "first": {
+                            "type": "leaf",
+                            "slotIndex": 5
+                        },
+                        "second": {
+                            "type": "split",
+                            "splitId": "r2_1",
+                            "axis": "HORIZONTAL",
+                            "defaultRatio": 0.33333334,
+                            "first": {
+                                "type": "leaf",
+                                "slotIndex": 6
+                            },
+                            "second": {
+                                "type": "split",
+                                "splitId": "r2_2",
+                                "axis": "HORIZONTAL",
+                                "defaultRatio": 0.5,
+                                "first": {
+                                    "type": "leaf",
+                                    "slotIndex": 7
+                                },
+                                "second": {
+                                    "type": "leaf",
+                                    "slotIndex": 8
+                                }
+                            }
+                        }
+                    }
+                }
+            },
+            "packId": "core_grids"
+        },
+        {
+            "id": "c9_bento",
+            "name": "Mosaic Bento",
+            "photoCount": 9,
+            "root": {
+                "type": "split",
+                "splitId": "s0",
+                "axis": "HORIZONTAL",
+                "defaultRatio": 0.52,
+                "first": {
+                    "type": "split",
+                    "splitId": "l",
+                    "axis": "VERTICAL",
+                    "defaultRatio": 0.55,
+                    "first": {
+                        "type": "leaf",
+                        "slotIndex": 0
+                    },
+                    "second": {
+                        "type": "split",
+                        "splitId": "lb_v0",
+                        "axis": "VERTICAL",
+                        "defaultRatio": 0.5,
+                        "first": {
+                            "type": "split",
+                            "splitId": "lb_r0_0",
+                            "axis": "HORIZONTAL",
+                            "defaultRatio": 0.5,
+                            "first": {
+                                "type": "leaf",
+                                "slotIndex": 1
+                            },
+                            "second": {
+                                "type": "leaf",
+                                "slotIndex": 2
+                            }
+                        },
+                        "second": {
+                            "type": "split",
+                            "splitId": "lb_r1_0",
+                            "axis": "HORIZONTAL",
+                            "defaultRatio": 0.5,
+                            "first": {
+                                "type": "leaf",
+                                "slotIndex": 3
+                            },
+                            "second": {
+                                "type": "leaf",
+                                "slotIndex": 4
+                            }
+                        }
+                    }
+                },
+                "second": {
+                    "type": "split",
+                    "splitId": "r_v0",
+                    "axis": "VERTICAL",
+                    "defaultRatio": 0.5,
+                    "first": {
+                        "type": "split",
+                        "splitId": "r_r0_0",
+                        "axis": "HORIZONTAL",
+                        "defaultRatio": 0.5,
+                        "first": {
+                            "type": "leaf",
+                            "slotIndex": 5
+                        },
+                        "second": {
+                            "type": "leaf",
+                            "slotIndex": 6
+                        }
+                    },
+                    "second": {
+                        "type": "split",
+                        "splitId": "r_r1_0",
+                        "axis": "HORIZONTAL",
+                        "defaultRatio": 0.5,
+                        "first": {
+                            "type": "leaf",
+                            "slotIndex": 7
+                        },
+                        "second": {
+                            "type": "leaf",
+                            "slotIndex": 8
+                        }
+                    }
+                }
+            },
+            "packId": "core_grids"
+        },
+        {
+            "id": "p9_shape_quilt",
+            "name": "Shape Quilt 9",
+            "photoCount": 9,
+            "isPro": true,
+            "customCells": [
+                {
+                    "slotIndex": 0,
+                    "leftFrac": 0.01,
+                    "topFrac": 0.01,
+                    "rightFrac": 0.32,
+                    "bottomFrac": 0.32,
+                    "shape": "ARCH_TOP"
+                },
+                {
+                    "slotIndex": 1,
+                    "leftFrac": 0.34,
+                    "topFrac": 0.01,
+                    "rightFrac": 0.66,
+                    "bottomFrac": 0.32,
+                    "shape": "CIRCLE"
+                },
+                {
+                    "slotIndex": 2,
+                    "leftFrac": 0.68,
+                    "topFrac": 0.01,
+                    "rightFrac": 0.99,
+                    "bottomFrac": 0.32,
+                    "shape": "LEAF"
+                },
+                {
+                    "slotIndex": 3,
+                    "leftFrac": 0.01,
+                    "topFrac": 0.34,
+                    "rightFrac": 0.32,
+                    "bottomFrac": 0.66,
+                    "shape": "CLOVER"
+                },
+                {
+                    "slotIndex": 4,
+                    "leftFrac": 0.34,
+                    "topFrac": 0.34,
+                    "rightFrac": 0.66,
+                    "bottomFrac": 0.66,
+                    "shape": "HEART"
+                },
+                {
+                    "slotIndex": 5,
+                    "leftFrac": 0.68,
+                    "topFrac": 0.34,
+                    "rightFrac": 0.99,
+                    "bottomFrac": 0.66,
+                    "shape": "SCALLOP"
+                },
+                {
+                    "slotIndex": 6,
+                    "leftFrac": 0.01,
+                    "topFrac": 0.68,
+                    "rightFrac": 0.32,
+                    "bottomFrac": 0.99,
+                    "shape": "CAPSULE"
+                },
+                {
+                    "slotIndex": 7,
+                    "leftFrac": 0.34,
+                    "topFrac": 0.68,
+                    "rightFrac": 0.66,
+                    "bottomFrac": 0.99,
+                    "shape": "DIAMOND"
+                },
+                {
+                    "slotIndex": 8,
+                    "leftFrac": 0.68,
+                    "topFrac": 0.68,
+                    "rightFrac": 0.99,
+                    "bottomFrac": 0.99,
+                    "shape": "ARCH_BOTTOM"
+                }
+            ],
+            "packId": "custom_shapes"
+        },
+        {
+            "id": "p9_circle_stamps",
+            "name": "Medallions 9",
+            "photoCount": 9,
+            "isPro": true,
+            "customCells": [
+                {
+                    "slotIndex": 0,
+                    "leftFrac": 0.02,
+                    "topFrac": 0.02,
+                    "rightFrac": 0.32,
+                    "bottomFrac": 0.32,
+                    "shape": "CIRCLE"
+                },
+                {
+                    "slotIndex": 1,
+                    "leftFrac": 0.35,
+                    "topFrac": 0.02,
+                    "rightFrac": 0.65,
+                    "bottomFrac": 0.32,
+                    "shape": "SCALLOP"
+                },
+                {
+                    "slotIndex": 2,
+                    "leftFrac": 0.68,
+                    "topFrac": 0.02,
+                    "rightFrac": 0.98,
+                    "bottomFrac": 0.32,
+                    "shape": "CIRCLE"
+                },
+                {
+                    "slotIndex": 3,
+                    "leftFrac": 0.02,
+                    "topFrac": 0.35,
+                    "rightFrac": 0.32,
+                    "bottomFrac": 0.65,
+                    "shape": "SCALLOP"
+                },
+                {
+                    "slotIndex": 4,
+                    "leftFrac": 0.35,
+                    "topFrac": 0.35,
+                    "rightFrac": 0.65,
+                    "bottomFrac": 0.65,
+                    "shape": "CIRCLE"
+                },
+                {
+                    "slotIndex": 5,
+                    "leftFrac": 0.68,
+                    "topFrac": 0.35,
+                    "rightFrac": 0.98,
+                    "bottomFrac": 0.65,
+                    "shape": "SCALLOP"
+                },
+                {
+                    "slotIndex": 6,
+                    "leftFrac": 0.02,
+                    "topFrac": 0.68,
+                    "rightFrac": 0.32,
+                    "bottomFrac": 0.98,
+                    "shape": "CIRCLE"
+                },
+                {
+                    "slotIndex": 7,
+                    "leftFrac": 0.35,
+                    "topFrac": 0.68,
+                    "rightFrac": 0.65,
+                    "bottomFrac": 0.98,
+                    "shape": "SCALLOP"
+                },
+                {
+                    "slotIndex": 8,
+                    "leftFrac": 0.68,
+                    "topFrac": 0.68,
+                    "rightFrac": 0.98,
+                    "bottomFrac": 0.98,
+                    "shape": "CIRCLE"
+                }
+            ],
+            "packId": "custom_shapes"
+        },
+        {
+            "id": "p9_hex_beehive",
+            "name": "Hex Grid 9",
+            "photoCount": 9,
+            "isPro": true,
+            "customCells": [
+                {
+                    "slotIndex": 0,
+                    "leftFrac": 0.02,
+                    "topFrac": 0.02,
+                    "rightFrac": 0.33,
+                    "bottomFrac": 0.33,
+                    "shape": "HEXAGON"
+                },
+                {
+                    "slotIndex": 1,
+                    "leftFrac": 0.34,
+                    "topFrac": 0.02,
+                    "rightFrac": 0.66,
+                    "bottomFrac": 0.33,
+                    "shape": "HEXAGON"
+                },
+                {
+                    "slotIndex": 2,
+                    "leftFrac": 0.67,
+                    "topFrac": 0.02,
+                    "rightFrac": 0.98,
+                    "bottomFrac": 0.33,
+                    "shape": "HEXAGON"
+                },
+                {
+                    "slotIndex": 3,
+                    "leftFrac": 0.02,
+                    "topFrac": 0.34,
+                    "rightFrac": 0.33,
+                    "bottomFrac": 0.66,
+                    "shape": "HEXAGON"
+                },
+                {
+                    "slotIndex": 4,
+                    "leftFrac": 0.34,
+                    "topFrac": 0.34,
+                    "rightFrac": 0.66,
+                    "bottomFrac": 0.66,
+                    "shape": "HEXAGON"
+                },
+                {
+                    "slotIndex": 5,
+                    "leftFrac": 0.67,
+                    "topFrac": 0.34,
+                    "rightFrac": 0.98,
+                    "bottomFrac": 0.66,
+                    "shape": "HEXAGON"
+                },
+                {
+                    "slotIndex": 6,
+                    "leftFrac": 0.02,
+                    "topFrac": 0.67,
+                    "rightFrac": 0.33,
+                    "bottomFrac": 0.98,
+                    "shape": "HEXAGON"
+                },
+                {
+                    "slotIndex": 7,
+                    "leftFrac": 0.34,
+                    "topFrac": 0.67,
+                    "rightFrac": 0.66,
+                    "bottomFrac": 0.98,
+                    "shape": "HEXAGON"
+                },
+                {
+                    "slotIndex": 8,
+                    "leftFrac": 0.67,
+                    "topFrac": 0.67,
+                    "rightFrac": 0.98,
+                    "bottomFrac": 0.98,
+                    "shape": "HEXAGON"
+                }
+            ],
+            "packId": "custom_shapes"
+        }
+    ],
+    "themes": [
+        {
+            "id": "botanical_strip",
+            "label": "Herbarium Silk",
+            "knLabel": "ಹರ್ಬೇರಿಯಂ ಸಿಲ್ಕ್",
+            "accentColorHex": "#C99E48",
+            "mode": "strip",
+            "backdropStyle": "radial_grain",
+            "backdropColorsHex": [
+                "#F8F4EC",
+                "#E9DFCE"
+            ],
+            "stripStyle": "gold_ruled_card",
+            "stripCardColorHex": "#FFFDFA",
+            "stripBorderColorHex": "#C99E48",
+            "decorStyle": "herbarium_fern",
+            "primaryColorHex": "#2B4C3F",
+            "secondaryColorHex": "#C99E48",
+            "cornerRadiusFrac": 0.01
+        },
+        {
+            "id": "pinned_film",
+            "label": "Washi Pinboard",
+            "knLabel": "ವಾಶಿ ಪಿನ್‌ಬೋರ್ಡ್",
+            "accentColorHex": "#D98C6C",
+            "mode": "strip",
+            "backdropStyle": "linen_grid",
+            "backdropColorsHex": [
+                "#EDE6DA"
+            ],
+            "stripStyle": "washi_card",
+            "stripCardColorHex": "#FAF7F2",
+            "decorStyle": "washi_tape",
+            "primaryColorHex": "#D98C6C",
+            "secondaryColorHex": "#7A9B8E"
+        },
+        {
+            "id": "brutalist_mat",
+            "label": "Swiss Gridplate",
+            "knLabel": "ಸ್ವಿಸ್ ಗ್ರಿಡ್",
+            "accentColorHex": "#D6453A",
+            "backdropColorsHex": [
+                "#ECECE8"
+            ],
+            "matStyle": "swiss_shadow",
+            "decorStyle": "swiss_index",
+            "primaryColorHex": "#1A1D26",
+            "secondaryColorHex": "#D6453A",
+            "stampText": "// STUDIO 01|■ ARCHIVE EDITION",
+            "padFrac": 0.088,
+            "gapFrac": 0.008
+        },
+        {
+            "id": "daisy_teal",
+            "label": "Marigold Arch",
+            "knLabel": "ಮಾರಿಗೋಲ್ಡ್ ಆರ್ಚ್",
+            "accentColorHex": "#126B66",
+            "backdropStyle": "linear_gradient",
+            "backdropColorsHex": [
+                "#14726B",
+                "#0A4945"
+            ],
+            "gutterColorHex": "#FDF5E6",
+            "stripBorderColorHex": "#E9C46A",
+            "matStyle": "arch_emerald",
+            "decorStyle": "marigold_rosettes",
+            "primaryColorHex": "#F4A261",
+            "secondaryColorHex": "#E76F51",
+            "cornerRadiusFrac": 0.015,
+            "padFrac": 0.098,
+            "gapFrac": 0.014
+        },
+        {
+            "id": "sunny_trail",
+            "label": "Deco Horizon",
+            "knLabel": "ಡೆಕೋ ದಿಗಂತ",
+            "accentColorHex": "#E07A5F",
+            "backdropColorsHex": [
+                "#FBF8F0"
+            ],
+            "decorStyle": "deco_horizon",
+            "primaryColorHex": "#E07A5F",
+            "secondaryColorHex": "#3D405B",
+            "cornerRadiusFrac": 0.028,
+            "padFrac": 0.076,
+            "bottomPadFrac": 0.125,
+            "gapFrac": 0.024
+        },
+        {
+            "id": "offset_ink",
+            "label": "Riso Offset",
+            "knLabel": "ರಿಸೋ ಆಫ್‌ಸೆಟ್",
+            "accentColorHex": "#2E86DE",
+            "backdropColorsHex": [
+                "#FAFAFC"
+            ],
+            "matStyle": "riso_offset",
+            "decorStyle": "riso_cyan_black",
+            "primaryColorHex": "#2E86DE",
+            "secondaryColorHex": "#141418",
+            "padFrac": 0.088,
+            "gapFrac": 0.052
+        },
+        {
+            "id": "tilted_noir_film",
+            "label": "Cinema Gate",
+            "knLabel": "ಸಿನಿಮಾ ಗೇಟ್",
+            "accentColorHex": "#56C3E0",
+            "mode": "strip",
+            "backdropStyle": "radial_grain",
+            "backdropColorsHex": [
+                "#0A0D12",
+                "#162A34"
+            ],
+            "stripStyle": "cinema_sprocket",
+            "stripCardColorHex": "#12161E",
+            "stripBorderColorHex": "#283242",
+            "decorStyle": "cinema_timecode",
+            "primaryColorHex": "#56C3E0",
+            "stampText": "24FPS",
+            "tiltDeg": 2.2
+        },
+        {
+            "id": "coral_sparkle",
+            "label": "Royal Ticket",
+            "knLabel": "ರಾಯಲ್ ಟಿಕೆಟ್",
+            "accentColorHex": "#7A2E4D",
+            "backdropColorsHex": [
+                "#7A2E4D"
+            ],
+            "gutterColorHex": "#1D1518",
+            "matStyle": "ticket_notch",
+            "decorStyle": "ticket_compass",
+            "primaryColorHex": "#F5EFE4",
+            "secondaryColorHex": "#E9C46A",
+            "padFrac": 0.1,
+            "gapFrac": 0.008
+        },
+        {
+            "id": "classic_film_35",
+            "label": "Darkroom Proof",
+            "knLabel": "ಡಾರ್ಕ್‌ರೂಮ್ ಪ್ರೂಫ್",
+            "accentColorHex": "#D96B6B",
+            "mode": "strip",
+            "backdropStyle": "radial_grain",
+            "backdropColorsHex": [
+                "#101216",
+                "#2B1115"
+            ],
+            "stripStyle": "proof_sleeve",
+            "stripCardColorHex": "#15181F",
+            "decorStyle": "darkroom_timecode",
+            "primaryColorHex": "#D96B6B",
+            "stampText": "PROOF"
+        },
+        {
+            "id": "torn_paper",
+            "label": "Kraft Deckle",
+            "knLabel": "ಕ್ರಾಫ್ಟ್ ಕಾಗದ",
+            "accentColorHex": "#E6D6BA",
+            "mode": "strip",
+            "backdropStyle": "radial_grain",
+            "backdropColorsHex": [
+                "#2D333F",
+                "#161920"
+            ],
+            "stripStyle": "torn_kraft",
+            "stripCardColorHex": "#E6D6BA",
+            "altStripCardColorHex": "#F5F0E6",
+            "decorStyle": "kraft_stitch",
+            "primaryColorHex": "#25221E"
+        }
+    ],
+    "backgrounds": [
+        {
+            "id": "black",
+            "label": "OLED",
+            "colorsHex": [
+                "#050507"
+            ]
+        },
+        {
+            "id": "white",
+            "label": "White",
+            "colorsHex": [
+                "#FFFFFF"
+            ]
+        },
+        {
+            "id": "cream",
+            "label": "Cream",
+            "colorsHex": [
+                "#F5EFE4"
+            ]
+        },
+        {
+            "id": "charcoal",
+            "label": "Slate",
+            "colorsHex": [
+                "#16181F"
+            ]
+        },
+        {
+            "id": "crimson",
+            "label": "Crimson",
+            "colorsHex": [
+                "#6B080D"
+            ]
+        },
+        {
+            "id": "gold_dark",
+            "label": "Gold",
+            "colorsHex": [
+                "#241C08"
+            ]
+        },
+        {
+            "id": "grad_sunset",
+            "label": "Sunset",
+            "colorsHex": [
+                "#FF6B6B",
+                "#FFE66D"
+            ]
+        },
+        {
+            "id": "grad_karnataka",
+            "label": "Utsava",
+            "colorsHex": [
+                "#B91C1C",
+                "#FACC15"
+            ]
+        },
+        {
+            "id": "grad_noir",
+            "label": "Noir",
+            "colorsHex": [
+                "#09090B",
+                "#27272A"
+            ]
+        },
+        {
+            "id": "grad_ocean",
+            "label": "Ocean",
+            "colorsHex": [
+                "#0F172A",
+                "#0EA5E9"
+            ]
+        }
+    ]
+}
