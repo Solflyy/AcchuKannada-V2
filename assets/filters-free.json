@@ -814,5 +814,105 @@
             "whites": -0.28,
             "blacks": -0.13
         }
+    },
+    {
+        "id": "portra_400",
+        "label": "ಭಾವಚಿತ್ರ 400",
+        "category": "kodak",
+        "previewColor": "#D9A773",
+        "isPro": false,
+        "tagline": "Warm Portrait Emulsion",
+        "story": "Born for natural skin tones in soft daylight — gently lifts shadows, tames harsh greens, and adds a creamy amber warmth in highlights.",
+        "stockCode": "P400",
+        "curves": {
+            "master": [
+                {
+                    "x": 0.0,
+                    "y": 0.04
+                },
+                {
+                    "x": 0.25,
+                    "y": 0.24
+                },
+                {
+                    "x": 0.72,
+                    "y": 0.78
+                },
+                {
+                    "x": 1.0,
+                    "y": 0.96
+                }
+            ],
+            "red": [
+                {
+                    "x": 0.0,
+                    "y": 0.01
+                },
+                {
+                    "x": 0.5,
+                    "y": 0.52
+                },
+                {
+                    "x": 1.0,
+                    "y": 1.0
+                }
+            ],
+            "blue": [
+                {
+                    "x": 0.0,
+                    "y": 0.05
+                },
+                {
+                    "x": 0.5,
+                    "y": 0.48
+                },
+                {
+                    "x": 1.0,
+                    "y": 0.92
+                }
+            ]
+        },
+        "grading": {
+            "shadows": {
+                "hue": 205.0,
+                "sat": 0.14,
+                "lum": 0.02
+            },
+            "highlights": {
+                "hue": 38.0,
+                "sat": 0.22,
+                "lum": 0.02
+            },
+            "blending": 0.65
+        },
+        "hsl": {
+            "Orange": [
+                4.0,
+                -6.0,
+                6.0
+            ],
+            "Yellow": [
+                -8.0,
+                -10.0,
+                4.0
+            ],
+            "Green": [
+                -18.0,
+                -22.0,
+                -4.0
+            ],
+            "Blue": [
+                -8.0,
+                -12.0,
+                0.0
+            ]
+        },
+        "adjustments": {
+            "vibrance": 0.12,
+            "temp": 0.14,
+            "fade": 0.12,
+            "grain": 0.16,
+            "grainSize": 0.22
+        }
     }
 ]
