@@ -914,5 +914,80 @@
             "grain": 0.16,
             "grainSize": 0.22
         }
+    },
+    {
+        "id": "kodak_gold",
+        "label": "ಚಿನ್ನ 200",
+        "category": "kodak",
+        "previewColor": "#E0A838",
+        "isPro": false,
+        "tagline": "Golden Hour Nostalgia",
+        "story": "Consumer-film warmth from late-afternoon sun — honeyed midtones, rich reds, and nostalgic grain made for street portraits and golden-hour travel.",
+        "stockCode": "G200",
+        "curves": {
+            "master": [
+                {
+                    "x": 0.0,
+                    "y": 0.03
+                },
+                {
+                    "x": 0.22,
+                    "y": 0.19
+                },
+                {
+                    "x": 0.78,
+                    "y": 0.83
+                },
+                {
+                    "x": 1.0,
+                    "y": 0.97
+                }
+            ]
+        },
+        "grading": {
+            "shadows": {
+                "hue": 32.0,
+                "sat": 0.16
+            },
+            "midtones": {
+                "hue": 40.0,
+                "sat": 0.14,
+                "lum": 0.03
+            },
+            "highlights": {
+                "hue": 48.0,
+                "sat": 0.28,
+                "lum": 0.04
+            }
+        },
+        "hsl": {
+            "Red": [
+                6.0,
+                8.0,
+                0.0
+            ],
+            "Yellow": [
+                -10.0,
+                14.0,
+                4.0
+            ],
+            "Green": [
+                -24.0,
+                -14.0,
+                -6.0
+            ],
+            "Blue": [
+                -12.0,
+                -16.0,
+                -6.0
+            ]
+        },
+        "adjustments": {
+            "contrast": 0.14,
+            "saturation": 0.1,
+            "temp": 0.24,
+            "grain": 0.2,
+            "grainSize": 0.26
+        }
     }
 ]
